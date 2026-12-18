@@ -1,0 +1,28 @@
+id: utility_settlement_nebenkosten
+label: Annual utility settlement (Nebenkostenabrechnung)
+match:
+  any:
+  - term: Nebenkostenabrechnung
+    w: 5.5
+  - term: Betriebskostenabrechnung
+    w: 5.5
+  - term: Heizkostenabrechnung
+    w: 5.0
+  - term: Vorauszahlungen
+    w: 3.0
+  - term: Nachzahlung
+    w: 2.5
+  - term: Guthaben
+    w: 2.5
+required_fields:
+- sender
+- period
+- amount
+validators: []
+risk_triggers: []
+action_template: check_utility_or_housing_notice
+consult_hint: tenants_association_or_lawyer
+guidance: Annual operating/heating costs reconciliation; check whether it ends in
+  a back-payment or refund/Guthaben.
+llm_focus: State billing year, total costs minus advances, final back-payment/refund,
+  and new monthly advance.

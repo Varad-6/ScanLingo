@@ -1,0 +1,227 @@
+version: '1.0'
+terms:
+  Ausländerbehörde:
+    en: Foreigners' / Immigration Authority
+    category: immigration_residence
+  Ausländeramt:
+    en: Immigration Office
+    category: immigration_residence
+  Bundesamt für Migration und Flüchtlinge:
+    en: Federal Office for Migration and Refugees (BAMF)
+    category: immigration_residence
+  Einbürgerungsbehörde:
+    en: Naturalization Authority
+    category: immigration_residence
+  Meldebehörde:
+    en: Citizens' Registration Office
+    category: immigration_residence
+  Einwohnermeldeamt:
+    en: Residents' Registration Office
+    category: immigration_residence
+  Bürgerbüro:
+    en: Citizens' Service Desk
+    category: immigration_residence
+  Aufenthaltstitel:
+    en: residence permit title
+    category: immigration_residence
+  Aufenthaltserlaubnis:
+    en: temporary residence permit
+    category: immigration_residence
+  Niederlassungserlaubnis:
+    en: permanent settlement permit
+    category: immigration_residence
+  Daueraufenthalt-EU:
+    en: EU long-term residence permit
+    category: immigration_residence
+  Blaue Karte EU:
+    en: EU Blue Card
+    category: immigration_residence
+  Chancenkarte:
+    en: Opportunity Card work-search visa
+    category: immigration_residence
+  Visum:
+    en: national/Schengen visa
+    category: immigration_residence
+  Fiktionsbescheinigung:
+    en: provisional residence certificate (§ 81 AufenthG)
+    category: immigration_residence
+  Fiktionswirkung:
+    en: statutory continuation of prior permit rights
+    category: immigration_residence
+  Duldung:
+    en: temporary suspension of deportation (toleration stay)
+    category: immigration_residence
+  Aufenthaltsgestattung:
+    en: asylum-seeker temporary residence document
+    category: immigration_residence
+  Elektronischer Aufenthaltstitel:
+    en: electronic residence permit card (eAT)
+    category: immigration_residence
+  PIN-Brief:
+    en: PIN activation letter for eID card
+    category: immigration_residence
+  Erwerbstätigkeit gestattet:
+    en: gainful employment permitted
+    category: immigration_residence
+  Beschäftigung nur mit Erlaubnis:
+    en: employment requires authority approval
+    category: immigration_residence
+  Nebenbestimmung:
+    en: ancillary permit condition / restriction
+    category: immigration_residence
+  Zusatzblatt:
+    en: supplementary green paper sheet to eAT
+    category: immigration_residence
+  Verpflichtungserklärung:
+    en: formal financial sponsorship declaration
+    category: immigration_residence
+  Lebensunterhaltssicherung:
+    en: proof of secure means of subsistence
+    category: immigration_residence
+  Wohnraumnachweis:
+    en: proof of adequate housing
+    category: immigration_residence
+  Sprachnachweis:
+    en: German language proficiency certificate
+    category: immigration_residence
+  Orientierungskurs:
+    en: civic orientation course
+    category: immigration_residence
+  Integrationskurs:
+    en: state integration course
+    category: immigration_residence
+  Berechtigungsschein:
+    en: course authorization voucher
+    category: immigration_residence
+  Teilnahmepflicht:
+    en: mandatory course attendance duty
+    category: immigration_residence
+  Abschlussprüfung:
+    en: final examination
+    category: immigration_residence
+  Einbürgerung:
+    en: naturalization (acquisition of German citizenship)
+    category: immigration_residence
+  Einbürgerungszusicherung:
+    en: formal assurance of naturalization
+    category: immigration_residence
+  Einbürgerungstest:
+    en: citizenship test
+    category: immigration_residence
+  Einbürgerungsurkunde:
+    en: naturalization certificate
+    category: immigration_residence
+  Staatsangehörigkeit:
+    en: citizenship / nationality
+    category: immigration_residence
+  Reisepass:
+    en: passport
+    category: immigration_residence
+  Passersatz:
+    en: substitute travel document
+    category: immigration_residence
+  Passpflicht:
+    en: mandatory passport possession duty
+    category: immigration_residence
+  Ausweispflicht:
+    en: statutory ID requirement
+    category: immigration_residence
+  Personalausweis:
+    en: national identity card
+    category: immigration_residence
+  Abnahme der Fingerabdrücke:
+    en: biometric fingerprint capture
+    category: immigration_residence
+  Biometrisches Passfoto:
+    en: biometric passport photograph
+    category: immigration_residence
+  Vorsprache:
+    en: in-person attendance / appointment
+    category: immigration_residence
+  Persönlich vorzusprechen:
+    en: required to appear in person
+    category: immigration_residence
+  Terminvereinbarung:
+    en: appointment scheduling
+    category: immigration_residence
+  Ausländerzentralregister:
+    en: Central Register of Foreigners (AZR)
+    category: immigration_residence
+  AZR-Nummer:
+    en: Central Register of Foreigners ID
+    category: immigration_residence
+  Familiennachzug:
+    en: family reunification
+    category: immigration_residence
+  Ehegattennachzug:
+    en: spousal reunification
+    category: immigration_residence
+  Asylantrag:
+    en: asylum application
+    category: immigration_residence
+  Anhörung im Asylverfahren:
+    en: BAMF substantive asylum interview
+    category: immigration_residence
+  Schutzstatus:
+    en: international protection status
+    category: immigration_residence
+  Flüchtlingseigenschaft:
+    en: refugee status
+    category: immigration_residence
+  Subsidiärer Schutz:
+    en: subsidiary protection
+    category: immigration_residence
+  Abschiebungsverbot:
+    en: prohibition on deportation
+    category: immigration_residence
+  Ausreisepflicht:
+    en: legal obligation to leave the country
+    category: immigration_residence
+  Grenzübertrittsbescheinigung:
+    en: border-crossing exit confirmation
+    category: immigration_residence
+  Ausweisung:
+    en: administrative expulsion order
+    category: immigration_residence
+  Abschiebung:
+    en: forced removal / deportation
+    category: immigration_residence
+  Einreise- und Aufenthaltsverbot:
+    en: entry and re-residence ban
+    category: immigration_residence
+  Anmeldebestätigung:
+    en: residence registration confirmation
+    category: immigration_residence
+  Meldebescheinigung:
+    en: official certificate of registered address
+    category: immigration_residence
+  Abmeldebestätigung:
+    en: deregistration confirmation
+    category: immigration_residence
+  Wohnungsgeber:
+    en: housing provider / landlord
+    category: immigration_residence
+  Hauptwohnung:
+    en: primary residence
+    category: immigration_residence
+  Nebenwohnung:
+    en: secondary residence
+    category: immigration_residence
+  Einzugsdatum:
+    en: move-in date
+    category: immigration_residence
+  Auszugsdatum:
+    en: move-out date
+    category: immigration_residence
+  Geburtsurkunde:
+    en: birth certificate
+    category: immigration_residence
+  Eheurkunde:
+    en: marriage certificate
+    category: immigration_residence
+  Apostille:
+    en: Hague apostille authentication
+    category: immigration_residence
+  Beglaubigte Übersetzung:
+    en: sworn certified translation
+    category: immigration_residence

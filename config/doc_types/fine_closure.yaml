@@ -1,0 +1,25 @@
+id: fine_closure
+label: Proceeding discontinued / closure notice (Einstellungsbescheid)
+match:
+  any:
+    - {term: "Verfahren wird eingestellt", w: 6.5}
+    - {term: "Einstellung des Verfahrens", w: 6.0}
+    - {term: "Bußgeldverfahren eingestellt", w: 6.0}
+    - {term: "proceeding discontinued", w: 6.0}
+    - {term: "proceedings discontinued", w: 6.0}
+    - {term: "Verfahren eingestellt", w: 5.5}
+    - {term: "§ 46 OWiG i.V.m. § 170", w: 4.5}
+    - {term: "hat sich erledigt", w: 3.5}
+  none:
+    - {term: "Zahlungsaufforderung", w: -4.0}
+    - {term: "Verwarnungsgeld", w: -2.0}
+required_fields: [sender, aktenzeichen, letter_date]
+extract:
+  amounts: []
+  deadlines: []
+validators: []
+risk_triggers: []
+action_template: no_action_closure
+consult_hint: authority_info_line
+guidance: "Proceeding discontinued / closure notice. No further payment or action is required."
+llm_focus: "Confirm closure status cleanly, cite case reference and evidence lines showing no action is required."

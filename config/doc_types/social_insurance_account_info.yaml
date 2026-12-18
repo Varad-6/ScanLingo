@@ -1,0 +1,24 @@
+id: social_insurance_account_info
+label: Health / social insurance account information
+match:
+  any:
+    - {term: "Beitragskonto", w: 4.5}
+    - {term: "Krankenkasse", w: 3.0}
+    - {term: "Kontoinformationen", w: 4.0}
+    - {term: "account information", w: 4.0}
+    - {term: "health insurer", w: 4.0}
+    - {term: "Sozialversicherung", w: 3.0}
+  none:
+    - {term: "Mahnung", w: -3.5}
+    - {term: "Eröffnung eines Beitragskontos", w: -4.0}
+    - {term: "Beitragsrückstand", w: -3.5}
+required_fields: [sender, letter_date]
+extract:
+  amounts: [balance]
+  deadlines: []
+validators: [iban_mod97]
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: authority_info_line
+guidance: "Informational contribution account overview from statutory health/social insurance."
+llm_focus: "Summarize account balance/status, reference IDs, and clarify whether any payment is requested."

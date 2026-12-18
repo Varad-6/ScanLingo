@@ -1,0 +1,26 @@
+id: debt_collection
+label: Collection agency payment request (Inkasso-Zahlungsaufforderung)
+aliases: ["collection_letter"]
+match:
+  any:
+    - {term: "Inkasso", w: 5.0}
+    - {term: "Inkassobüro", w: 5.5}
+    - {term: "final payment request", w: 5.0}
+    - {term: "collection agency", w: 5.0}
+    - {term: "letzte außergerichtliche Zahlungsaufforderung", w: 5.5}
+    - {term: "Hauptforderung", w: 4.0}
+    - {term: "Inkassokosten", w: 4.5}
+    - {term: "Verzugszinsen", w: 3.0}
+  none:
+    - {term: "Mahnbescheid", w: -3.0}
+    - {term: "Finanzamt", w: -4.0}
+required_fields: [sender, aktenzeichen, total_amount, due_date, iban]
+extract:
+  amounts: [principal, fee, interest, total_amount]
+  deadlines: [payment_due]
+validators: [sum_of_parts_equals_total, iban_mod97]
+risk_triggers: [collection_agency, additional_fees]
+action_template: pay_by_deadline_with_reference
+consult_hint: consumer_centre_or_debt_counsel
+guidance: "Debt collection demand. Verify original creditor, principal amount, default interest, and collection fee legality objectively before paying; do not assume validity without verification."
+llm_focus: "Break down principal, collection fees, default interest, creditor/agency, deadline, and payment reference neutrally."

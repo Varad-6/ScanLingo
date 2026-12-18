@@ -1,0 +1,26 @@
+id: family_insurance
+label: Family health insurance check (Familienversicherung)
+match:
+  any:
+  - term: Familienversicherung
+    w: 5.5
+  - term: Bestandsschutzprüfung
+    w: 4.5
+  - term: § 10 SGB V
+    w: 4.5
+  - term: Einkommensgrenze Familienversicherung
+    w: 5.0
+  - term: Fragebogen zur Familienversicherung
+    w: 5.0
+required_fields:
+- sender
+- insurance_number
+- response_deadline
+validators: []
+risk_triggers: []
+action_template: verify_and_respond_hearing
+consult_hint: none
+guidance: Annual income/enrollment check for co-insured family members; return questionnaire
+  on time to avoid back-charges.
+llm_focus: List covered family members, requested income/school proofs, and return
+  deadline.

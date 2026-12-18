@@ -1,0 +1,7 @@
+id: review_informational_or_refund
+title: "Review notice details, dates, and reference numbers against the original scan"
+owner_hint: "Recipient"
+fallback_summary_tpl: "{sender} sent official correspondence ({doc_type_label}). Review all stated reference numbers, dates, and requested actions."
+steps:
+  - "Verify sender identity, reference IDs, and any listed response deadlines."
+  - "Contact the stated case officer using official contact details if clarification is needed."

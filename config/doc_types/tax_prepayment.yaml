@@ -1,0 +1,26 @@
+id: tax_prepayment
+label: Tax advance payment notice (Vorauszahlung)
+match:
+  any:
+  - term: Vorauszahlungsbescheid
+    w: 5.0
+  - term: Einkommensteuer-Vorauszahlung
+    w: 5.0
+  - term: Vorauszahlungen
+    w: 3.5
+  - term: Vorauszahlungstermine
+    w: 4.0
+required_fields:
+- sender
+- steuernummer
+- amount_due
+- due_date
+validators:
+- iban_mod97
+risk_triggers:
+- additional_fees
+action_template: dispute_or_verify_assessment
+consult_hint: tax_advisor_or_consumer_centre
+guidance: Quarterly tax prepayments have been set; apply for adjustment (Herabsetzung)
+  if current income dropped significantly.
+llm_focus: List each quarterly installment amount and due date.

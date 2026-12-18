@@ -1,0 +1,31 @@
+id: customs_notice
+label: Customs / import duty notice (Zoll / Einfuhrabgaben)
+match:
+  any:
+  - term: Hauptzollamt
+    w: 4.5
+  - term: Zollabfertigung
+    w: 5.5
+  - term: Einfuhrabgaben
+    w: 5.5
+  - term: Einfuhrumsatzsteuer
+    w: 5.0
+  - term: Zollanmeldung
+    w: 5.0
+  - term: Sendungsnummer
+    w: 3.5
+  none:
+  - term: Kraftfahrzeugsteuer
+    w: -4.0
+required_fields:
+- sender
+- compliance_deadline
+- amount_due
+validators: []
+risk_triggers: []
+action_template: customs_clearance_or_duty
+consult_hint: none
+guidance: Customs clearance or import VAT assessment; submit order confirmation/invoice
+  or pick up parcel before return deadline.
+llm_focus: Identify tracking/customs reference, assessed import duties, and pickup/storage
+  expiry.

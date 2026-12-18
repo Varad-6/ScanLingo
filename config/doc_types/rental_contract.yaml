@@ -1,0 +1,25 @@
+id: rental_contract
+label: Residential lease agreement (Mietvertrag)
+match:
+  any:
+  - term: Mietvertrag
+    w: 5.5
+  - term: Wohnraummietvertrag
+    w: 5.5
+  - term: Nettokaltmiete
+    w: 4.5
+  - term: Vermieter
+    w: 3.0
+  - term: Mieter
+    w: 3.0
+required_fields:
+- sender
+- recipient
+- amount
+validators: []
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: tenants_association_or_lawyer
+guidance: Lease agreement specifying rent components, utilities advance, and deposit
+  terms.
+llm_focus: List base rent, Nebenkosten advance, deposit (Kaution), and notice periods.

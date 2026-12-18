@@ -1,0 +1,44 @@
+version: "1.0"
+risk_triggers:
+  enforcement:
+    keywords: ["Zwangsvollstreckung", "Vollstreckung", "Pfändung", "vollstreckbar"]
+    severity: "high"
+    label_en: "Compulsory enforcement / seizure risk (Vollstreckung)"
+  compulsory_deregistration:
+    keywords: ["zwangsweise Außerbetriebsetzung", "außer Betrieb zu setzen", "kostenpflichtige zwangsweise"]
+    severity: "high"
+    label_en: "Statutory compulsory vehicle deregistration"
+  additional_fees:
+    keywords: ["Säumniszuschlag", "Mahngebühr", "Verzugszinsen", "Verspätungszuschlag", "Kostenpflichtig"]
+    severity: "high"
+    label_en: "Additional statutory late fees / interest surcharges"
+  administrative_fine:
+    keywords: ["Geldbuße", "Bußgeld", "OWiG", "Verwarnungsgeld", "Fahrverbot"]
+    severity: "high"
+    label_en: "Statutory administrative fine / traffic penalty risk"
+  termination_or_eviction:
+    keywords: ["Kündigung", "Fristlose Kündigung", "Räumungsklage", "Abmahnung"]
+    severity: "high"
+    label_en: "Contract termination or eviction notice"
+  service_suspension:
+    keywords: ["Sperre", "Versorgungsunterbrechung", "Anschlusssperre"]
+    severity: "high"
+    label_en: "Service interruption / utility cut-off warning"
+  immigration_or_criminal:
+    keywords: ["Abschiebung", "Ausweisung", "Strafanzeige", "Haftbefehl"]
+    severity: "high"
+    label_en: "Serious immigration status or criminal enforcement notice"
+  collection_agency:
+    keywords: ["Inkasso", "Mahnbescheid", "Vollstreckungsbescheid", "Gerichtsvollzieher", "SCHUFA"]
+    severity: "high"
+    label_en: "Debt collection, court dunning order, or credit bureau reporting risk"
+consult_hints:
+  tax_advisor_or_consumer_centre: "Informational summary only (not legal/tax advice). Consider consulting a tax advisor (Steuerberater) or consumer advice centre (Verbraucherzentrale) if figures are disputed."
+  traffic_lawyer_or_adac: "Informational summary only (not legal advice). Consider consulting a traffic-law attorney (Fachanwalt für Verkehrsrecht) before making formal admissions."
+  tenants_association_or_lawyer: "Informational summary only (not legal advice). Consider consulting a local tenants' association (Mieterverein) or housing lawyer before deadlines expire."
+  employment_lawyer_or_works_council: "Informational summary only (not legal advice). Note short statutory employment objection windows (3 weeks under KSchG) and consider consulting an employment lawyer or works council."
+  immigration_counsel_or_advisor: "Informational summary only (not legal advice). Consider consulting a specialized immigration counsel or migration advisory service (Migrationsberatung)."
+  consumer_centre_or_debt_counsel: "Informational summary only (not legal advice). Consider contacting a recognized consumer advice centre (Verbraucherzentrale) or debt counseling service (Schuldnerberatung)."
+  consumer_centre: "Informational summary only (not legal advice). Contact the provider's customer service or a recognized consumer advice centre (Verbraucherzentrale) if terms or charges are unclear."
+  authority_info_line: "Informational summary only (not legal advice). Contact the sending authority or its info line directly if you have questions."
+  none: "Informational summary only (not legal advice). Contact the sending authority or its info line directly and verify key dates against the letter."

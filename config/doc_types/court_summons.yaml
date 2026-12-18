@@ -1,0 +1,28 @@
+id: court_summons
+label: Court summons (Ladung / Gerichtstermin)
+match:
+  any:
+  - term: Ladung zum Termin
+    w: 6.0
+  - term: persönliches Erscheinen
+    w: 5.0
+  - term: Amtsgericht
+    w: 3.5
+  - term: Landgericht
+    w: 3.5
+  - term: Sitzungssaal
+    w: 4.5
+  - term: Ordnungsgeld
+    w: 3.5
+required_fields:
+- sender
+- aktenzeichen
+- appointment
+validators: []
+risk_triggers:
+- administrative_fine
+action_template: respond_immigration_appointment
+consult_hint: employment_lawyer_or_works_council
+guidance: Official court summons; verify whether personal attendance is ordered and
+  check courtroom/date.
+llm_focus: Highlight hearing date, time, courtroom, and attendance duty.

@@ -1,0 +1,28 @@
+id: witness_questionnaire
+label: Witness traffic questionnaire (Zeugenfragebogen)
+match:
+  any:
+  - term: Zeugenfragebogen
+    w: 5.5
+  - term: als Zeuge
+    w: 4.0
+  - term: Fahrerbenennung
+    w: 4.0
+  - term: Fahrerermittlung
+    w: 4.0
+  - term: Zeugnisverweigerungsrecht
+    w: 3.5
+required_fields:
+- sender
+- aktenzeichen
+- vehicle_plate
+- response_deadline
+validators: []
+risk_triggers:
+- administrative_fine
+action_template: verify_and_respond_hearing
+consult_hint: traffic_lawyer_or_adac
+guidance: Witness questionnaire seeking who drove the vehicle; note statutory right
+  to refuse testimony regarding close relatives.
+llm_focus: Distinguish witness status vs accused driver and list response deadline/portal
+  login.

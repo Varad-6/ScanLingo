@@ -1,0 +1,29 @@
+id: court_dunning_order
+label: Judicial dunning / enforcement order (Mahnbescheid / Vollstreckungsbescheid)
+match:
+  any:
+  - term: Mahnbescheid
+    w: 6.0
+  - term: Vollstreckungsbescheid
+    w: 6.0
+  - term: Mahngericht
+    w: 5.5
+  - term: Widerspruch innerhalb von zwei Wochen
+    w: 5.0
+  - term: ZPO
+    w: 3.0
+required_fields:
+- sender
+- aktenzeichen
+- total_amount
+- objection_deadline
+validators: []
+risk_triggers:
+- collection_agency
+- enforcement
+action_template: dispute_or_verify_assessment
+consult_hint: consumer_centre_or_debt_counsel
+guidance: URGENT official court dunning order; you have 2 weeks from formal service
+  (Zustellung) to lodge Widerspruch/Einspruch if disputed.
+llm_focus: Emphasize court deadline, formal service date, principal claimed, and objection
+  form.

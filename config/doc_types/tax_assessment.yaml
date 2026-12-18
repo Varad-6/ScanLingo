@@ -1,0 +1,39 @@
+id: tax_assessment
+label: Tax assessment (Steuerbescheid)
+match:
+  any:
+  - term: Steuerbescheid
+    w: 5.0
+  - term: Einkommensteuerbescheid
+    w: 5.0
+  - term: Umsatzsteuerbescheid
+    w: 5.0
+  - term: Bescheid für
+    w: 2.5
+  - term: festgesetzte Steuer
+    w: 3.5
+  - term: Abgabenordnung
+    w: 1.5
+  - term: Einspruchsfrist
+    w: 2.5
+  none:
+  - term: Mahnung
+    w: -3.0
+  - term: Vollstreckungsankündigung
+    w: -3.0
+required_fields:
+- sender
+- steuernummer
+- amount
+- objection_deadline
+validators:
+- sum_of_parts_equals_total
+- iban_mod97
+risk_triggers:
+- additional_fees
+action_template: dispute_or_verify_assessment
+consult_hint: tax_advisor_or_consumer_centre
+guidance: Review whether the tax assessment shows a balance due or a refund and note
+  the 1-month statutory objection (Einspruch) period.
+llm_focus: Clarify assessed tax period, balance payable vs refund/credit, and Rechtsbehelfsbelehrung
+  deadline.

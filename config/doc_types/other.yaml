@@ -1,0 +1,16 @@
+id: other
+label: General German official or business correspondence
+aliases: []
+match:
+  any: []
+  none: []
+required_fields: [sender, letter_date]
+extract:
+  amounts: [amount_due, total]
+  deadlines: [payment_due, compliance_deadline, response_deadline, appointment]
+validators: [iban_mod97]
+risk_triggers: [enforcement, additional_fees, collection_agency, administrative_fine, termination_or_eviction]
+action_template: review_informational_or_refund
+consult_hint: none
+guidance: "Review sender identity, stated reference numbers, amounts or refunds, and any response deadlines carefully."
+llm_focus: "Extract sender, recipient, key dates, amounts/directions, and primary requested actions."

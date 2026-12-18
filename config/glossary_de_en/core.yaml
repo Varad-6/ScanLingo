@@ -1,0 +1,219 @@
+version: "1.0"
+language_pair: "de->en"
+terms:
+  Anhörung im Bußgeldverfahren:
+    en: "hearing in administrative fine proceedings"
+    category: "traffic_legal"
+  Anhörungsbogen:
+    en: "hearing form"
+    category: "traffic_legal"
+  Ordnungswidrigkeit:
+    en: "administrative offence (not a criminal offence)"
+    category: "traffic_legal"
+  Ordnungswidrigkeiten:
+    en: "administrative offences (not criminal offences)"
+    category: "traffic_legal"
+  OWiG:
+    en: "Administrative Offences Act (Gesetz über Ordnungswidrigkeiten)"
+    category: "statute"
+  StVO:
+    en: "Road Traffic Regulations (Straßenverkehrs-Ordnung)"
+    category: "statute"
+  StVG:
+    en: "Road Traffic Act (Straßenverkehrsgesetz)"
+    category: "statute"
+  BKat:
+    en: "fine catalogue (Bußgeldkatalog)"
+    category: "statute"
+  StPO:
+    en: "Code of Criminal Procedure (Strafprozessordnung)"
+    category: "statute"
+  Bußgeld:
+    en: "administrative fine"
+    category: "traffic_legal"
+  Geldbuße:
+    en: "administrative fine"
+    category: "traffic_legal"
+  Verwarnungsgeld:
+    en: "warning fine"
+    category: "traffic_legal"
+  Bußgeldbescheid:
+    en: "fine notice"
+    category: "traffic_legal"
+  Bußgeldstelle:
+    en: "traffic fine office"
+    category: "authority"
+  Einspruch:
+    en: "objection / formal appeal"
+    category: "legal"
+  Stellung nehmen:
+    en: "to comment / respond"
+    category: "legal"
+  Zeuge:
+    en: "witness"
+    category: "legal"
+  Beweismittel:
+    en: "evidence"
+    category: "legal"
+  Halter:
+    en: "registered vehicle keeper"
+    category: "traffic_legal"
+  Fahrer:
+    en: "driver"
+    category: "traffic_legal"
+  Festgestellte Geschwindigkeit:
+    en: "measured speed"
+    category: "traffic_legal"
+  Zulässige Geschwindigkeit:
+    en: "speed limit (permitted speed)"
+    category: "traffic_legal"
+  Toleranzabzug:
+    en: "tolerance deduction"
+    category: "traffic_legal"
+  Mahnung:
+    en: "payment reminder"
+    category: "tax_finance"
+  Säumniszuschlag:
+    en: "late-payment surcharge"
+    category: "tax_finance"
+  Vollstreckung:
+    en: "compulsory enforcement"
+    category: "tax_finance"
+  Vollzugsdienst:
+    en: "enforcement service unit"
+    category: "authority"
+  Zwangsvollstreckung:
+    en: "compulsory execution / enforcement"
+    category: "tax_finance"
+  Finanzkasse:
+    en: "tax office cashier"
+    category: "tax_finance"
+  Finanzamt:
+    en: "tax office"
+    category: "authority"
+  Landratsamt:
+    en: "district administrative office"
+    category: "authority"
+  Umsatzsteuer:
+    en: "VAT (value-added tax)"
+    category: "tax_finance"
+  Abgabenordnung:
+    en: "General Fiscal Code (Abgabenordnung, AO)"
+    category: "statute"
+  AO:
+    en: "General Fiscal Code (Abgabenordnung)"
+    category: "statute"
+  Fälligkeitstag:
+    en: "due date"
+    category: "deadline"
+  Rückstände:
+    en: "arrears / overdue amounts"
+    category: "tax_finance"
+  gegenstandslos:
+    en: "void / moot"
+    category: "legal"
+  Steuerbescheid:
+    en: "tax assessment"
+    category: "tax_finance"
+  Steuernummer:
+    en: "tax number"
+    category: "identifier"
+  Verwendungszweck:
+    en: "payment reference"
+    category: "identifier"
+  Gläubiger-ID:
+    en: "creditor ID"
+    category: "identifier"
+  Aktenzeichen:
+    en: "case reference"
+    category: "identifier"
+  Geschäftszeichen:
+    en: "file reference"
+    category: "identifier"
+  Zugang:
+    en: "receipt of the letter"
+    category: "deadline"
+  Vorwurf:
+    en: "allegation"
+    category: "legal"
+  Beschuldigung:
+    en: "accusation"
+    category: "legal"
+  Rechtsbehelfsbelehrung:
+    en: "notice of right to appeal"
+    category: "legal"
+  Widerspruch:
+    en: "administrative objection"
+    category: "legal"
+  Frist:
+    en: "deadline"
+    category: "deadline"
+  Kündigung:
+    en: "termination"
+    category: "contract"
+  Inkasso:
+    en: "debt collection"
+    category: "tax_finance"
+  Zustellung:
+    en: "formal service"
+    category: "legal"
+  Außerbetriebsetzung:
+    en: "compulsory vehicle deregistration"
+    category: "traffic_legal"
+  Versicherungsschutz:
+    en: "insurance coverage"
+    category: "traffic_legal"
+  Schuldbetrag:
+    en: "principal tax/debt amount"
+    category: "tax_finance"
+  Gesamtbetrag:
+    en: "total amount due"
+    category: "tax_finance"
+  Bearbeiter/in:
+    en: "case officer"
+    category: "authority"
+  Zulassungsbehörde:
+    en: "vehicle registration authority"
+    category: "authority"
+  Kraftfahrzeug-Haftpflichtversicherung:
+    en: "motor third-party liability insurance"
+    category: "insurance"
+  Haftpflichtversicherung:
+    en: "third-party liability insurance"
+    category: "insurance"
+  Versicherungsbestätigung:
+    en: "insurance confirmation"
+    category: "insurance"
+  Fahrzeugpapiere:
+    en: "vehicle documents"
+    category: "vehicle_registration"
+  Kennzeichenschilder:
+    en: "number plates"
+    category: "vehicle_registration"
+  Bankeinzugsbelege:
+    en: "bank direct-debit receipts"
+    category: "payment"
+  Prämienquittungen:
+    en: "premium payment receipts"
+    category: "insurance"
+  amtl. Kennzeichen:
+    en: "official registration plate"
+    category: "vehicle_registration"
+  Fz.z.Pers.bef.b. 8 Spl.:
+    en: "vehicle for passenger transport, up to 8 seats"
+    category: "vehicle_registration"
+  Dienstgebäude:
+    en: "office address"
+    category: "authority"
+  Öffnungszeiten:
+    en: "opening hours"
+    category: "authority"
+  Fahrzeugtyp:
+    en: "vehicle type"
+    category: "vehicle_registration"
+  Fahrzeugart:
+    en: "vehicle class"
+    category: "vehicle_registration"
+  Fabrikat:
+    en: "make / manufacturer"
+    category: "vehicle_registration"

@@ -1,0 +1,22 @@
+id: fine_reminder
+label: Reminder of unpaid warning fine (Erinnerung Verwarnungsgeld)
+match:
+  any:
+    - {term: "Erinnerung", w: 3.5}
+    - {term: "unbezahltes Verwarnungsgeld", w: 5.5}
+    - {term: "Verwarnungsgeld nicht eingegangen", w: 5.5}
+    - {term: "Reminder of a warning fine", w: 5.5}
+    - {term: "weitere Kosten", w: 2.0}
+    - {term: "Bußgeldverfahren wird eingeleitet", w: 3.5}
+  none:
+    - {term: "Verfahren wird eingestellt", w: -6.0}
+required_fields: [sender, aktenzeichen, amount_due, payment_due, iban]
+extract:
+  amounts: [amount_due, fine, fee]
+  deadlines: [payment_due, compliance_deadline]
+validators: [iban_mod97]
+risk_triggers: [administrative_fine, additional_fees]
+action_template: pay_by_deadline_with_reference
+consult_hint: traffic_lawyer_or_adac
+guidance: "Reminder of an unpaid warning fine; additional statutory fees apply if not resolved before a formal fine notice is issued."
+llm_focus: "Identify unpaid amount, added administrative costs, deadline, and case reference."

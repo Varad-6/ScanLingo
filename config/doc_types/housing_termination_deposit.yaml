@@ -1,0 +1,26 @@
+id: housing_termination_deposit
+label: Lease termination or deposit settlement (Wohnungskündigung / Kaution)
+match:
+  any:
+  - term: Kündigung des Mietverhältnisses
+    w: 6.0
+  - term: Mietkaution
+    w: 4.5
+  - term: Kautionsabrechnung
+    w: 5.0
+  - term: Wohnungsübergabe
+    w: 4.5
+  - term: Räumungsfrist
+    w: 4.5
+required_fields:
+- sender
+- recipient
+- effective_date
+validators: []
+risk_triggers:
+- termination_or_eviction
+action_template: check_utility_or_housing_notice
+consult_hint: tenants_association_or_lawyer
+guidance: Tenancy termination or security deposit notice; verify statutory notice
+  periods (§ 573c BGB) and handover protocol.
+llm_focus: Clarify termination/handover date or security deposit payout/deductions.

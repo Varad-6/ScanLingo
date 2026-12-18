@@ -1,0 +1,28 @@
+id: residence_permit
+label: Residence permit card/grant notice (Aufenthaltstitel / Niederlassung)
+match:
+  any:
+  - term: Aufenthaltstitel
+    w: 5.0
+  - term: Aufenthaltserlaubnis
+    w: 5.0
+  - term: Niederlassungserlaubnis
+    w: 5.0
+  - term: elektronischer Aufenthaltstitel
+    w: 5.0
+  - term: Blaue Karte EU
+    w: 4.5
+  - term: eAT
+    w: 3.0
+required_fields:
+- sender
+- aktenzeichen
+- validity
+validators: []
+risk_triggers: []
+action_template: respond_immigration_appointment
+consult_hint: immigration_counsel_or_advisor
+guidance: Decision or PIN/pickup notice regarding an electronic residence permit (eAT);
+  bring passport and biometric fee if collecting.
+llm_focus: Note permit validity, work authorization conditions, and collection/extension
+  deadline.

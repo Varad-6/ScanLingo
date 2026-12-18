@@ -1,0 +1,7 @@
+id: pay_by_deadline_with_reference
+title: "Verify payment status and remit total using stated reference"
+owner_hint: "Recipient / Accounting"
+fallback_summary_tpl: "{sender} sent a payment reminder requesting {total_amount} due {deadline}. Pay {relative_deadline} with payment reference {payment_reference} to avoid compulsory enforcement."
+steps:
+  - "Check bank records to confirm whether the stated amount was already paid."
+  - "If unpaid, transfer the verified total using exact payment reference and IBAN."

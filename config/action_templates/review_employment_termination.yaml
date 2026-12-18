@@ -1,0 +1,8 @@
+id: review_employment_termination
+title: Check notice validity, statutory 3-week KSchG limit, and registration duty
+owner_hint: Employee
+fallback_summary_tpl: "{sender} issued an {doc_label}. Effective/deadline date: {deadline_phrase}. Note short statutory protection and Agency for Work reporting deadlines."
+steps:
+  - "Check the exact receipt date and notice period in your contract."
+  - "Register promptly as job-seeking with Agentur für Arbeit (§ 38 SGB III) to avoid benefit waiting periods."
+  - "Note the 3-week statutory court filing window (KSchG § 4) if contesting termination."

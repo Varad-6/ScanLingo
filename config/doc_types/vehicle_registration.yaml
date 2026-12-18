@@ -1,0 +1,28 @@
+id: vehicle_registration
+label: Vehicle registration / compulsory insurance compliance notice
+aliases: []
+match:
+  any:
+    - {term: "Zulassungsbehörde", w: 4.0}
+    - {term: "Zulassungsstelle", w: 4.0}
+    - {term: "Fahrzeugzulassung", w: 4.0}
+    - {term: "Straßenverkehrsamt", w: 3.0}
+    - {term: "Außerbetriebsetzung", w: 4.0}
+    - {term: "außer Betrieb zu setzen", w: 3.5}
+    - {term: "Fehlender Versicherungsschutz", w: 4.0}
+    - {term: "Versicherungsbestätigung", w: 3.0}
+    - {term: "Kraftfahrzeug-Haftpflichtversicherung", w: 3.0}
+    - {term: "amtl. Kennzeichen", w: 2.5}
+    - {term: "Fahrzeugpapiere", w: 2.0}
+    - {term: "Kennzeichenschilder", w: 2.0}
+  none: []
+required_fields: [aktenzeichen, vehicle_plate, vehicle_make_and_type, letter_date, compliance_deadline, contact_person]
+extract:
+  amounts: []
+  deadlines: [compliance_deadline]
+validators: [iban_mod97]
+risk_triggers: [compulsory_deregistration]
+action_template: prove_or_comply_alternatives
+consult_hint: authority_info_line
+guidance: "This is a vehicle registration authority notice regarding missing liability coverage or registration compliance. Submit valid confirmation or deregister the vehicle before compulsory action occurs."
+llm_focus: "Identify vehicle identifiers, compliance deadline, Option A vs Option B alternatives, excluded payment proofs, and statutory consequence."

@@ -1,0 +1,25 @@
+id: warning_fine_payment
+label: Warning fine with payment offer (Verwarnung mit Verwarnungsgeld)
+aliases: ["Verwarnung mit Verwarnungsgeld"]
+match:
+  any:
+    - {term: "Verwarnung mit Verwarnungsgeld", w: 6.5}
+    - {term: "Verwarnungsgeld", w: 5.5}
+    - {term: "Warning fine", w: 5.0}
+    - {term: "mit Ihrem Einverständnis", w: 3.5}
+    - {term: "Zahlungserleichterung", w: 2.0}
+    - {term: "keine Ratenzahlung", w: 2.0}
+  none:
+    - {term: "Bußgeldbescheid", w: -4.0}
+    - {term: "Verfahren wird eingestellt", w: -6.0}
+    - {term: "Mahnung", w: -2.0}
+required_fields: [sender, aktenzeichen, amount_due, payment_due, iban, payment_reference]
+extract:
+  amounts: [amount_due, fine]
+  deadlines: [payment_due, compliance_deadline]
+validators: [iban_mod97]
+risk_triggers: [administrative_fine, additional_fees]
+action_template: pay_by_deadline_with_reference
+consult_hint: traffic_lawyer_or_adac
+guidance: "Conditional warning fine offer (Verwarnungsgeld): valid only if you agree and pay in full within the deadline (typically no installment relief); otherwise a formal fine notice with additional statutory fees follows."
+llm_focus: "State exact warning fine, conditional consent rule, non-payment fee consequence, case number reference, and GiroCode/IBAN details."

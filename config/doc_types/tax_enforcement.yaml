@@ -1,0 +1,34 @@
+id: tax_enforcement
+label: Tax enforcement notice (Vollstreckung)
+match:
+  any:
+  - term: Vollstreckungsankündigung
+    w: 5.0
+  - term: Zwangsvollstreckung
+    w: 4.5
+  - term: Vollstreckungsstelle
+    w: 4.5
+  - term: Pfändungsankündigung
+    w: 4.5
+  - term: Rückstände
+    w: 2.5
+  - term: Finanzkasse
+    w: 2.5
+required_fields:
+- sender
+- steuernummer
+- total_amount
+- due_date
+- iban
+validators:
+- sum_of_parts_equals_total
+- iban_mod97
+risk_triggers:
+- enforcement
+- additional_fees
+action_template: pay_by_deadline_with_reference
+consult_hint: tax_advisor_or_consumer_centre
+guidance: Urgent enforcement warning before seizure measures; remit overdue tax balance
+  or request an immediate payment stay (Aussetzung der Vollziehung).
+llm_focus: Highlight enforcement threat, exact arrears, Verwendungszweck, and immediate
+  contact number.

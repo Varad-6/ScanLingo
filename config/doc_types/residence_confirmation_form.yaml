@@ -1,0 +1,25 @@
+id: residence_confirmation_form
+label: Residence confirmation form (Wohnungsgeberbestätigung)
+match:
+  any:
+    - {term: "Wohnungsgeberbestätigung", w: 6.5}
+    - {term: "Wohnungsgeber", w: 5.0}
+    - {term: "residence confirmation", w: 5.5}
+    - {term: "Bundesmeldegesetz", w: 5.0}
+    - {term: "§ 19 BMG", w: 5.5}
+    - {term: "Einzugsdatum", w: 4.0}
+    - {term: "move-in date", w: 4.0}
+    - {term: "Eigentümer", w: 2.5}
+  none:
+    - {term: "Mahnung", w: -5.0}
+    - {term: "Zahlungsaufforderung", w: -5.0}
+required_fields: [sender]
+extract:
+  amounts: []
+  deadlines: []
+validators: []
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: authority_info_line
+guidance: "Landlord/owner residence confirmation form (§ 19 BMG) used for municipal address registration; handwritten fields may require manual verification."
+llm_focus: "List landlord/tenant fields, property address, move-in date, checkbox options, and flag handwritten fields."

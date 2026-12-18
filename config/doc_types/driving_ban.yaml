@@ -1,0 +1,27 @@
+id: driving_ban
+label: Driving ban / licence measure (Fahrverbot / Fahrerlaubnis)
+match:
+  any:
+  - term: Fahrverbot
+    w: 5.0
+  - term: Abgabe des Führerscheins
+    w: 5.0
+  - term: Entziehung der Fahrerlaubnis
+    w: 5.0
+  - term: Fahreignungsregister
+    w: 4.0
+  - term: Monate Fahrverbot
+    w: 4.0
+required_fields:
+- sender
+- aktenzeichen
+- compliance_deadline
+validators: []
+risk_triggers:
+- administrative_fine
+action_template: prove_or_comply_alternatives
+consult_hint: traffic_lawyer_or_adac
+guidance: Notice concerning a driving ban or driver's licence surrender; check start
+  timing (4-month rule) and surrender instructions.
+llm_focus: State ban duration, licence surrender office/deadline, and any objection
+  option.

@@ -1,0 +1,33 @@
+id: invoice
+label: Commercial invoice (Rechnung)
+match:
+  any:
+  - term: Rechnung
+    w: 3.5
+  - term: Rechnungsnummer
+    w: 4.5
+  - term: Rechnungsbetrag
+    w: 4.5
+  - term: Mehrwertsteuer
+    w: 3.0
+  - term: zahlbar innerhalb
+    w: 3.5
+  none:
+  - term: Mahnung
+    w: -3.0
+  - term: Finanzamt
+    w: -3.0
+required_fields:
+- sender
+- invoice_number
+- total_amount
+- payment_due
+- iban
+validators:
+- iban_mod97
+risk_triggers: []
+action_template: pay_by_deadline_with_reference
+consult_hint: none
+guidance: Standard commercial invoice; check goods/services delivered and settle using
+  the invoice number as reference.
+llm_focus: List invoice number, net/VAT/gross totals, due date, and bank IBAN.

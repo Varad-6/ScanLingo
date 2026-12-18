@@ -1,0 +1,20 @@
+id: tax_extension
+label: Tax deadline extension notice (Fristverlängerung)
+match:
+  any:
+  - term: Fristverlängerung
+    w: 5.0
+  - term: Antrag auf Fristverlängerung
+    w: 5.0
+  - term: Abgabefrist wird verlängert
+    w: 4.5
+required_fields:
+- sender
+- steuernummer
+- compliance_deadline
+validators: []
+risk_triggers: []
+action_template: dispute_or_verify_assessment
+consult_hint: tax_advisor_or_consumer_centre
+guidance: Filing deadline decision; record the granted final submission date carefully.
+llm_focus: State whether extension was granted or denied and extract the new deadline.

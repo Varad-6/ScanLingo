@@ -1,0 +1,7 @@
+id: customs_clearance_or_duty
+title: Complete customs declaration or remit import duties
+owner_hint: Recipient
+fallback_summary_tpl: "{sender} issued a {doc_label} ({reference}). {amount_summary} Present commercial invoice or settle duties before {deadline_phrase} to avoid return."
+steps:
+  - "Verify shipment tracking, customs value, and calculated import VAT/duty."
+  - "Provide invoice/proof of value or pay assessed duties using the stated reference."

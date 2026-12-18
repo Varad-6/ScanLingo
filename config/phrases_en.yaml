@@ -1,0 +1,63 @@
+version: 1
+language: en
+# English temporal & legal phrase grammars for machine-translated documents
+temporal:
+  inclusive_deadlines:
+    - by no later than
+    - no later than
+    - by
+    - within
+    - until
+    - due on
+    - payable by
+  exclusive_deadlines:
+    - before
+    - prior to
+  relative_anchors:
+    - from receipt
+    - after receipt
+    - upon receipt
+    - of service
+    - from the date of this letter
+obligations:
+  payment:
+    - please transfer
+    - pay within
+    - final payment request
+    - payment reminder
+    - outstanding balance
+    - payment order
+  compliance:
+    - provide proof
+    - submit confirmation
+    - present the vehicle
+    - submit within
+    - defect must be rectified
+    - rectify defects
+  closure:
+    - proceeding discontinued
+    - proceedings discontinued
+    - matter has been closed
+    - no further action required
+    - discontinued pursuant to
+    - closed without further action
+conditions:
+  if_markers:
+    - valid only if
+    - only valid if
+    - if you agree and pay
+    - provided that you pay
+  otherwise_markers:
+    - otherwise a fine notice
+    - otherwise enforcement
+    - otherwise additional fees
+    - if you do not pay
+ui_chrome_noise:
+  - translated with
+  - try it yourself
+  - original language
+  - tap to view
+  - type a message
+  - send a message
+  - delivered
+  - online now

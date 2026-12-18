@@ -1,0 +1,27 @@
+id: vehicle_inspection_tuv
+label: Vehicle technical inspection notice (HU / TÜV / Hauptuntersuchung)
+match:
+  any:
+  - term: Hauptuntersuchung
+    w: 5.0
+  - term: TÜV
+    w: 3.5
+  - term: Abgasuntersuchung
+    w: 4.0
+  - term: erhebliche Mängel
+    w: 4.0
+  - term: Nachuntersuchung
+    w: 4.0
+  - term: Wiedervorführung
+    w: 4.0
+required_fields:
+- sender
+- vehicle_plate
+- compliance_deadline
+validators: []
+risk_triggers: []
+action_template: verify_and_respond_hearing
+consult_hint: none
+guidance: Vehicle inspection or defect remediation notice; complete re-inspection
+  within the 1-month or stated period.
+llm_focus: List inspection defects, re-inspection deadline, and vehicle plate/VIN.

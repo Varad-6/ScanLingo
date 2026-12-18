@@ -1,0 +1,24 @@
+id: tax_reminder
+label: Tax payment reminder
+aliases: ["payment_reminder"]
+match:
+  any:
+    - {term: "Mahnung", w: 4.0}
+    - {term: "Zahlungserinnerung", w: 3.5}
+    - {term: "Finanzamt", w: 3.0}
+    - {term: "Säumniszuschlag", w: 3.5}
+    - {term: "Steuernummer", w: 2.5}
+    - {term: "Finanzkasse", w: 2.5}
+    - {term: "Abgabenordnung", w: 1.5}
+  none:
+    - {term: "Rechnung Nr", w: -1.0}
+required_fields: [steuernummer, payment_reference, tax_amount_and_total, payment_due_or_relative_deadline, iban]
+extract:
+  amounts: [amount_due, late_fee, total]
+  deadlines: [payment_due, compliance_deadline]
+validators: [sum_of_parts_equals_total, iban_mod97, ao_240_late_fee]
+risk_triggers: [enforcement, additional_fees]
+action_template: pay_by_deadline_with_reference
+consult_hint: tax_advisor_or_consumer_centre
+guidance: "This is a tax payment reminder (Mahnung) from the tax authority. Verify whether payment cleared; otherwise remit the exact total with Verwendungszweck promptly."
+llm_focus: "Identify tax type, tax number, period, principal + statutory late fee = total, Verwendungszweck, and payment due date."

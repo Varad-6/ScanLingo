@@ -1,0 +1,8 @@
+id: respond_immigration_appointment
+title: Attend appointment or submit requested residence/permit documents
+owner_hint: Applicant
+fallback_summary_tpl: "{sender} issued a {doc_label} ({reference}). Deadline/appointment: {deadline_phrase}. Bring original passport and requested supporting records."
+steps:
+  - "Confirm date, time, office address, and case reference ({reference})."
+  - "Gather original passport/ID, current permit, and all listed supporting documents."
+  - "Attend on time or notify the authority in writing beforehand if rescheduling is necessary."

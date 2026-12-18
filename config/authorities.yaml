@@ -1,0 +1,30 @@
+version: "1.0"
+authority_categories:
+  tax_authority:
+    patterns: ["Finanzamt", "Oberfinanzdirektion", "Finanzkasse", "Bundeszentralamt für Steuern"]
+  municipal_district:
+    patterns: ["Landratsamt", "Kreisverwaltung", "Stadtverwaltung", "Gemeindeverwaltung", "Magistrat", "Bezirksamt"]
+  vehicle_registration_authority:
+    patterns: ["Straßenverkehrsamt", "Zulassungsbehörde", "Zulassungsstelle", "Fahrzeugzulassungen"]
+  fine_or_police_authority:
+    patterns: ["Bußgeldstelle", "Ordnungsamt", "Zentrale Bußgeldstelle", "Polizeipräsidium", "Kraftfahrt-Bundesamt", "Central Fine Office", "Fine Office", "Regulatory Office", "Police Headquarters"]
+  municipal_legal_office:
+    patterns: ["Ordnungsbehörde", "Bußgeldbehörde", "City Legal Office", "Municipal Fine Authority"]
+  immigration_authority:
+    patterns: ["Ausländerbehörde", "Ausländeramt", "BAMF", "Bundesamt für Migration und Flüchtlinge", "Einbürgerungsbehörde"]
+  registration_office:
+    patterns: ["Meldebehörde", "Einwohnermeldeamt", "Bürgerbüro", "Bürgeramt"]
+  social_or_labor:
+    patterns: ["Jobcenter", "Agentur für Arbeit", "Arbeitsagentur", "Sozialamt", "Familienkasse", "Elterngeldstelle", "Wohngeldstelle", "BAföG-Amt"]
+  health_or_pension_insurance:
+    patterns: ["Krankenkasse", "Gesundheitskasse", "Rentenversicherung", "Deutsche Rentenversicherung", "Pflegekasse", "Berufsgenossenschaft", "Minijob-Zentrale", "Knappschaft", "AOK", "TK", "BARMER", "DAK", "IKK", "Health Insurance", "Minijob Center"]
+  court_or_bailiff:
+    patterns: ["Amtsgericht", "Landgericht", "Oberlandesgericht", "Verwaltungsgericht", "Arbeitsgericht", "Sozialgericht", "Finanzgericht", "Mahngericht", "Gerichtsvollzieher"]
+  customs:
+    patterns: ["Hauptzollamt", "Zollamt", "Generalzolldirektion"]
+  public_fees_and_utilities:
+    patterns: ["Beitragsservice", "Stadtwerke", "Abfallwirtschaft", "Entsorgungsbetrieb"]
+  financial_institutions:
+    patterns: ["Sparkasse", "Volksbank", "Raiffeisenbank", "Bundesbank", "Landesbank", "Commerzbank", "Deutsche Bank", "Postbank", "BW-Bank", "Sparda-Bank", "Creditreform", "SCHUFA"]
+  collection_agencies:
+    patterns: ["Inkasso", "Inkassobüro", "Forderungsmanagement", "Rechtsanwaltskanzlei", "Collection Agency", "Debt Collection", "Receivables Management"]

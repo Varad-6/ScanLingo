@@ -1,0 +1,28 @@
+id: jobcenter_notice
+label: Jobcenter citizen's benefit notice (Jobcenter Bescheid / Bürgergeld)
+match:
+  any:
+  - term: Jobcenter
+    w: 5.5
+  - term: Bürgergeld
+    w: 5.0
+  - term: BG-Nummer
+    w: 4.5
+  - term: Bedarfsgemeinschaft
+    w: 4.5
+  - term: SGB II
+    w: 4.0
+  - term: Mitwirkungspflichten
+    w: 3.0
+required_fields:
+- sender
+- bg_number
+- compliance_deadline
+validators: []
+risk_triggers: []
+action_template: dispute_or_verify_assessment
+consult_hint: authority_info_line
+guidance: Jobcenter benefit, sanction, or cooperation notice; submit requested income/rent
+  records before the deadline.
+llm_focus: Identify BG-Nummer, monthly benefit or sanction/repayment demand, and Widerspruch
+  window.

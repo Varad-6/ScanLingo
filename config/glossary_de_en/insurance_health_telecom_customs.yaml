@@ -1,0 +1,284 @@
+version: '1.0'
+terms:
+  Krankenkasse:
+    en: statutory health insurance fund
+    category: insurance_health_telecom_customs
+  Gesundheitskasse:
+    en: health insurance fund
+    category: insurance_health_telecom_customs
+  Krankenversicherung:
+    en: health insurance
+    category: insurance_health_telecom_customs
+  Pflegeversicherung:
+    en: long-term care insurance
+    category: insurance_health_telecom_customs
+  Familienversicherung:
+    en: non-contributory family health cover
+    category: insurance_health_telecom_customs
+  Freiwillige Versicherung:
+    en: voluntary statutory health cover
+    category: insurance_health_telecom_customs
+  Pflichtversicherung:
+    en: mandatory insurance coverage
+    category: insurance_health_telecom_customs
+  Privatversicherung:
+    en: private insurance
+    category: insurance_health_telecom_customs
+  Versicherungsnummer:
+    en: insurance policy / member number
+    category: insurance_health_telecom_customs
+  Mitgliedsnummer:
+    en: member ID number
+    category: insurance_health_telecom_customs
+  Krankenversichertenkarte:
+    en: electronic health insurance card (eGK)
+    category: insurance_health_telecom_customs
+  Zusatzbeitrag:
+    en: insurer-specific supplementary contribution rate
+    category: insurance_health_telecom_customs
+  Beitragssatz:
+    en: contribution rate percentage
+    category: insurance_health_telecom_customs
+  Beitragsbemessungsgrenze:
+    en: income ceiling for social contributions
+    category: insurance_health_telecom_customs
+  Mindestbemessungsgrundlage:
+    en: minimum assumed assessment income
+    category: insurance_health_telecom_customs
+  Beitragsbescheid:
+    en: contribution assessment notice
+    category: insurance_health_telecom_customs
+  Beitragsrückstand:
+    en: overdue insurance contributions
+    category: insurance_health_telecom_customs
+  Ruhen des Leistungsanspruchs:
+    en: suspension of non-emergency healthcare benefits
+    category: insurance_health_telecom_customs
+  Krankengeld:
+    en: statutory sickness benefit (after 6 weeks)
+    category: insurance_health_telecom_customs
+  Kinderkrankengeld:
+    en: child-care sickness allowance
+    category: insurance_health_telecom_customs
+  Mutterschaftsgeld:
+    en: maternity allowance
+    category: insurance_health_telecom_customs
+  Pflegegrad:
+    en: assessed care-dependency grade (1–5)
+    category: insurance_health_telecom_customs
+  Pflegegeld:
+    en: home-care cash allowance
+    category: insurance_health_telecom_customs
+  Medizinischer Dienst:
+    en: Medical Advisory Service (MD)
+    category: insurance_health_telecom_customs
+  Zuzahlungsbefreiung:
+    en: prescription co-payment exemption
+    category: insurance_health_telecom_customs
+  Heil- und Kostenplan:
+    en: dental treatment cost estimate
+    category: insurance_health_telecom_customs
+  Kostenübernahme:
+    en: insurer cost coverage approval
+    category: insurance_health_telecom_customs
+  Ablehnung der Kostenübernahme:
+    en: denial of treatment reimbursement
+    category: insurance_health_telecom_customs
+  Widerspruchsstelle:
+    en: insurer appeals board
+    category: insurance_health_telecom_customs
+  Versicherungsschein:
+    en: insurance policy certificate
+    category: insurance_health_telecom_customs
+  Versicherungspolice:
+    en: insurance policy document
+    category: insurance_health_telecom_customs
+  Nachtrag zum Versicherungsschein:
+    en: policy endorsement / amendment
+    category: insurance_health_telecom_customs
+  Haftpflichtversicherung:
+    en: third-party liability insurance
+    category: insurance_health_telecom_customs
+  Privathaftpflicht:
+    en: personal liability insurance
+    category: insurance_health_telecom_customs
+  Hausratversicherung:
+    en: household contents insurance
+    category: insurance_health_telecom_customs
+  Rechtsschutzversicherung:
+    en: legal expenses insurance
+    category: insurance_health_telecom_customs
+  Lebensversicherung:
+    en: life insurance
+    category: insurance_health_telecom_customs
+  Berufsunfähigkeitsversicherung:
+    en: occupational disability insurance
+    category: insurance_health_telecom_customs
+  Unfallversicherung:
+    en: personal accident insurance
+    category: insurance_health_telecom_customs
+  Reiseversicherung:
+    en: travel insurance
+    category: insurance_health_telecom_customs
+  Zahnzusatzversicherung:
+    en: supplementary dental insurance
+    category: insurance_health_telecom_customs
+  Deckungssumme:
+    en: maximum insured liability limit
+    category: insurance_health_telecom_customs
+  Selbstbeteiligung:
+    en: policy excess / deductible
+    category: insurance_health_telecom_customs
+  Schadennummer:
+    en: insurance claim reference
+    category: insurance_health_telecom_customs
+  Schadenfall:
+    en: insured loss event / claim
+    category: insurance_health_telecom_customs
+  Schadenmeldung:
+    en: claim notification report
+    category: insurance_health_telecom_customs
+  Schadenregulierung:
+    en: claim settlement process
+    category: insurance_health_telecom_customs
+  Erstattungsbetrag:
+    en: approved reimbursement amount
+    category: insurance_health_telecom_customs
+  Beitragsrechnung:
+    en: insurance premium invoice
+    category: insurance_health_telecom_customs
+  Prämienanpassung:
+    en: annual premium adjustment
+    category: insurance_health_telecom_customs
+  Sonderkündigungsrecht:
+    en: special termination right on price/term changes
+    category: insurance_health_telecom_customs
+  Vertragslaufzeit:
+    en: minimum contract term
+    category: insurance_health_telecom_customs
+  Mindestlaufzeit:
+    en: initial fixed contract duration
+    category: insurance_health_telecom_customs
+  Kündigungsbestätigung:
+    en: written cancellation confirmation
+    category: insurance_health_telecom_customs
+  Telekommunikation:
+    en: telecommunications service
+    category: insurance_health_telecom_customs
+  Mobilfunkvertrag:
+    en: mobile phone contract
+    category: insurance_health_telecom_customs
+  Festnetzanschluss:
+    en: landline / broadband connection
+    category: insurance_health_telecom_customs
+  Mobilfunkrechnung:
+    en: monthly mobile invoice
+    category: insurance_health_telecom_customs
+  Verbindungskosten:
+    en: usage / call charges
+    category: insurance_health_telecom_customs
+  Einzelverbindungsnachweis:
+    en: itemized call/usage log
+    category: insurance_health_telecom_customs
+  Rufnummernmitnahme:
+    en: phone number portability
+    category: insurance_health_telecom_customs
+  Tarifwechsel:
+    en: tariff plan change
+    category: insurance_health_telecom_customs
+  Preisanpassung:
+    en: tariff price adjustment
+    category: insurance_health_telecom_customs
+  AGB-Änderung:
+    en: amendment of General Terms and Conditions
+    category: insurance_health_telecom_customs
+  Zustimmungsfiktion:
+    en: deemed consent clause
+    category: insurance_health_telecom_customs
+  Widerrufsbelehrung:
+    en: consumer statutory 14-day withdrawal right
+    category: insurance_health_telecom_customs
+  Widerrufsrecht:
+    en: right of withdrawal (14 days)
+    category: insurance_health_telecom_customs
+  Hauptzollamt:
+    en: Main Customs Office
+    category: insurance_health_telecom_customs
+  Zollamt:
+    en: local customs post
+    category: insurance_health_telecom_customs
+  Zollabfertigung:
+    en: customs clearance
+    category: insurance_health_telecom_customs
+  Zollanmeldung:
+    en: customs declaration
+    category: insurance_health_telecom_customs
+  Einfuhrabgaben:
+    en: import duties & taxes
+    category: insurance_health_telecom_customs
+  Einfuhrumsatzsteuer:
+    en: import VAT (19% / 7%)
+    category: insurance_health_telecom_customs
+  Zollsatz:
+    en: customs tariff rate
+    category: insurance_health_telecom_customs
+  Warenwert:
+    en: declared customs goods value
+    category: insurance_health_telecom_customs
+  Sendungsnummer:
+    en: parcel tracking number
+    category: insurance_health_telecom_customs
+  Lagerfrist:
+    en: customs parcel holding deadline
+    category: insurance_health_telecom_customs
+  Vernichtung / Rücksendung:
+    en: destruction or return of unclaimed customs parcel
+    category: insurance_health_telecom_customs
+  Hochschule:
+    en: university / college
+    category: insurance_health_telecom_customs
+  Immatrikulation:
+    en: university enrollment
+    category: insurance_health_telecom_customs
+  Exmatrikulation:
+    en: de-registration / removal from university roll
+    category: insurance_health_telecom_customs
+  Rückmeldung:
+    en: semester re-registration
+    category: insurance_health_telecom_customs
+  Semesterbeitrag:
+    en: mandatory semester fee
+    category: insurance_health_telecom_customs
+  Studienbescheinigung:
+    en: official enrollment certificate
+    category: insurance_health_telecom_customs
+  Studierendenwerk:
+    en: student services organization
+    category: insurance_health_telecom_customs
+  BAföG-Amt:
+    en: Student Financial Aid Office
+    category: insurance_health_telecom_customs
+  Förderungsbetrag:
+    en: monthly student grant/loan award
+    category: insurance_health_telecom_customs
+  Rückzahlungsbescheid:
+    en: BAföG loan repayment notice
+    category: insurance_health_telecom_customs
+  Darlehensschuld:
+    en: remaining loan balance
+    category: insurance_health_telecom_customs
+  Freistellungsantrag:
+    en: low-income repayment deferral application
+    category: insurance_health_telecom_customs
+  Leistungsnachweis:
+    en: academic progress certificate
+    category: insurance_health_telecom_customs
+  Sonderangebot:
+    en: promotional marketing offer
+    category: insurance_health_telecom_customs
+  Rabattcode:
+    en: discount promo code
+    category: insurance_health_telecom_customs
+  unverbindliches Angebot:
+    en: non-binding promotional quote
+    category: insurance_health_telecom_customs

@@ -1,0 +1,31 @@
+id: health_reminder
+label: Health insurance payment reminder (Mahnung Krankenkasse)
+match:
+  any:
+  - term: Krankenkasse
+    w: 3.5
+  - term: Mahnung
+    w: 4.0
+  - term: Beitragsrückstand
+    w: 5.0
+  - term: Säumniszuschlag
+    w: 3.0
+  - term: Ruhen des Leistungsanspruchs
+    w: 5.0
+required_fields:
+- sender
+- insurance_number
+- total_amount
+- due_date
+- iban
+validators:
+- iban_mod97
+risk_triggers:
+- additional_fees
+- service_suspension
+- enforcement
+action_template: pay_by_deadline_with_reference
+consult_hint: consumer_centre_or_debt_counsel
+guidance: Overdue statutory health contributions risk benefit suspension (Ruhen der
+  Leistungen); pay or arrange installments immediately.
+llm_focus: Highlight arrears, payment reference, and benefit-suspension warning.

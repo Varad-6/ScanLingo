@@ -1,0 +1,27 @@
+id: marketing_spam
+label: Promotional / marketing mail (Werbung)
+match:
+  any:
+  - term: Sonderangebot
+    w: 4.5
+  - term: Rabattcode
+    w: 5.0
+  - term: unverbindliches Angebot
+    w: 5.0
+  - term: Werbeaktion
+    w: 5.0
+  - term: Jetzt sichern
+    w: 4.0
+  none:
+  - term: Mahnung
+    w: -4.0
+  - term: Bescheid
+    w: -4.0
+required_fields:
+- sender
+validators: []
+risk_triggers: []
+action_template: low_urgency_archive
+consult_hint: none
+guidance: Informational promotional mailing; no statutory deadline or payment obligation.
+llm_focus: Confirm this is optional promotional content with no legal duty.

@@ -1,0 +1,24 @@
+id: minijob_payment_order
+label: Minijob-Zentrale payment order for contributions
+match:
+  any:
+    - {term: "Minijob-Zentrale", w: 6.5}
+    - {term: "Minijob Center", w: 6.0}
+    - {term: "Minijob", w: 4.5}
+    - {term: "Zahlungsaufforderung", w: 3.0}
+    - {term: "payment order", w: 4.5}
+    - {term: "Abgabenordnung", w: 2.0}
+    - {term: "Pauschalbeiträge", w: 4.0}
+    - {term: "contribution", w: 2.0}
+  none:
+    - {term: "Finanzamt", w: -4.0}
+required_fields: [sender, total_amount, due_date, iban, payment_reference]
+extract:
+  amounts: [total_amount, amount_due, balance]
+  deadlines: [payment_due]
+validators: [iban_mod97]
+risk_triggers: [additional_fees, enforcement]
+action_template: pay_by_deadline_with_reference
+consult_hint: tax_advisor_or_consumer_centre
+guidance: "Minijob-Zentrale contribution demand. Distinguish between total claim and remaining balance to pay by the stated due date."
+llm_focus: "Clarify total claim vs net balance payable, contribution periods, due date, and payment reference."

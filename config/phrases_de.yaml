@@ -1,0 +1,128 @@
+version: "1.0"
+number_words:
+  ein: 1
+  eine: 1
+  einer: 1
+  einem: 1
+  einen: 1
+  zwei: 2
+  drei: 3
+  vier: 4
+  fünf: 5
+  sechs: 6
+  sieben: 7
+  acht: 8
+  neun: 9
+  zehn: 10
+  elf: 11
+  zwölf: 12
+  vierzehn: 14
+  fünfzehn: 15
+  zwanzig: 20
+  dreißig: 30
+
+prepositions:
+  inclusive: ["bis zum", "bis spätestens", "spätestens bis", "spätestens am", "bis einschließlich"]
+  exclusive: ["vor dem", "vor Ablauf des"]
+  start: ["ab dem", "ab", "seit"]
+  relative: ["innerhalb von", "innerhalb", "binnen"]
+
+anchors:
+  receipt: ["ab Zugang", "ab Bekanntgabe", "ab Zustellung", "ab Erhalt", "nach Zugang", "nach Erhalt"]
+  letter_date: ["ab Datum des Schreibens", "ab Ausstellungsdatum", "vom Datum"]
+
+immediate_urgency: ["unverzüglich", "umgehend", "sofort", "fristlos"]
+period_deadlines: ["zum Monatsende", "vor Ablauf", "mit Ablauf des"]
+
+directives:
+  action_cues:
+    - "bis zum"
+    - "spätestens"
+    - "innerhalb"
+    - "binnen"
+    - "vor dem"
+    - "müssen"
+    - "sind verpflichtet"
+    - "entweder"
+    - "nicht anerkannt"
+    - "nicht zulässig"
+    - "sofort"
+    - "unverzüglich"
+    - "umgehend"
+  optional_cues:
+    - "steht Ihnen frei"
+    - "auf Wunsch"
+    - "können Sie"
+    - "haben Sie die Möglichkeit"
+  exclusion_cues:
+    - "nicht anerkannt"
+    - "nicht zulässig"
+    - "wird nicht akzeptiert"
+    - "keine Wirkung"
+
+money_directions:
+  receive: ["Erstattung", "Guthaben", "Rückzahlung", "Überzahlung", "Auszahlung", "Vergütung"]
+  pay: ["Zahlung", "Forderung", "Rückstände", "Nachzahlung", "Vorauszahlung", "Bußgeld", "Geldbuße", "Verwarnungsgeld", "Säumniszuschlag", "Mahngebühr", "Gesamtbetrag", "Schuldbetrag", "Beitrag", "Kaution"]
+
+phone_intro_cues:
+  - "unter der Tel.-Nr."
+  - "unter der Rufnummer"
+  - "rufen Sie an"
+  - "erreichen Sie uns unter"
+  - "setzen Sie sich bitte unter"
+  - "telefonisch unter"
+
+required_action_verbs:
+  - "nachweisen"
+  - "vorlegen"
+  - "zahlen"
+  - "überweisen"
+  - "zurücksenden"
+  - "zurückzusenden"
+  - "einreichen"
+  - "beantworten"
+  - "mitteilen"
+  - "außer Betrieb setzen"
+  - "beseitigen"
+  - "entrichten"
+
+negation_tokens:
+  - "nicht"
+  - "kein"
+  - "keine"
+  - "keinen"
+  - "ohne"
+  - "nicht anerkannt"
+  - "nicht zulässig"
+  - "wird nicht akzeptiert"
+
+keyword_stoplist:
+  - "Sehr geehrte"
+  - "Sehr geehrter"
+  - "Sehr geehrte Damen und Herren"
+  - "Mit freundlichen Grüßen"
+  - "Hochachtungsvoll"
+  - "Im Auftrag"
+  - "Herr"
+  - "Herrn"
+  - "Frau"
+  - "Firma"
+  - "Postfach"
+  - "Postanschrift"
+  - "Internet"
+  - "Telefon"
+  - "Telefon-Zentrale"
+  - "Telefax"
+  - "Fax"
+  - "E-Mail"
+  - "Datum"
+  - "Bearbeiter/in"
+  - "Auskunft erteilt"
+  - "Dienstgebäude"
+  - "Öffnungszeiten"
+  - "Bankverbindung"
+  - "Kontoinhaber"
+  - "IBAN"
+  - "BIC"
+  - "Uhr"
+  - "Empfänger"

@@ -1,0 +1,24 @@
+id: social_insurance_reminder
+label: Social / health insurance reminder with enforcement notice
+match:
+  any:
+    - {term: "Krankenkasse", w: 3.0}
+    - {term: "Mahnung", w: 3.5}
+    - {term: "Verwaltungsvollstreckungsgesetz", w: 5.0}
+    - {term: "administrative enforcement", w: 5.0}
+    - {term: "Vollstreckungsankündigung", w: 4.5}
+    - {term: "Beitragsrückstand", w: 4.5}
+    - {term: "payment reminder", w: 3.0}
+  none:
+    - {term: "Finanzamt", w: -4.0}
+    - {term: "Inkasso", w: -4.0}
+required_fields: [sender, total_amount, due_date, iban]
+extract:
+  amounts: [amount_due, fee, total_amount]
+  deadlines: [payment_due]
+validators: [iban_mod97]
+risk_triggers: [enforcement, additional_fees, service_suspension]
+action_template: pay_by_deadline_with_reference
+consult_hint: consumer_centre_or_debt_counsel
+guidance: "Social/health insurance payment reminder citing administrative enforcement law. Verify contribution periods and pay or contact the insurer before deadline."
+llm_focus: "Highlight exact arrears, administrative enforcement law basis, deadline, and IBAN/reference."

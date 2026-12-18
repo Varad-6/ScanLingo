@@ -1,0 +1,28 @@
+id: naturalization_bamf
+label: Naturalization / BAMF integration notice (Einbürgerung / BAMF)
+match:
+  any:
+  - term: Einbürgerung
+    w: 5.5
+  - term: Staatsangehörigkeitsgesetz
+    w: 4.5
+  - term: Einbürgerungszusicherung
+    w: 5.0
+  - term: Bundesamt für Migration und Flüchtlinge
+    w: 5.0
+  - term: Integrationskurs
+    w: 4.0
+  - term: BAMF
+    w: 4.5
+required_fields:
+- sender
+- aktenzeichen
+- azr_number
+validators: []
+risk_triggers:
+- immigration_or_criminal
+action_template: respond_immigration_appointment
+consult_hint: immigration_counsel_or_advisor
+guidance: Naturalization or BAMF notice; note response deadlines and language/civic
+  document requirements.
+llm_focus: Extract AZR/case ID, requested certificates, and response deadline.

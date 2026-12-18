@@ -1,0 +1,32 @@
+id: collection_letter
+label: Debt collection demand (Inkasso)
+match:
+  any:
+  - term: Inkasso
+    w: 5.0
+  - term: Inkassobüro
+    w: 5.5
+  - term: Forderungsaufstellung
+    w: 5.0
+  - term: Hauptforderung
+    w: 4.0
+  - term: Inkassokosten
+    w: 4.5
+  - term: Abtretung
+    w: 3.0
+required_fields:
+- sender
+- aktenzeichen
+- total_amount
+- due_date
+- iban
+validators:
+- iban_mod97
+risk_triggers:
+- collection_agency
+- additional_fees
+action_template: pay_by_deadline_with_reference
+consult_hint: consumer_centre_or_debt_counsel
+guidance: Third-party debt collection notice; verify original creditor and legality
+  of collection fees before paying.
+llm_focus: Break down original principal vs interest vs collection fees and cite deadline.

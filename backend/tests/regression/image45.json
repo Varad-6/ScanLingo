@@ -1,0 +1,42 @@
+{
+  "frozen_today_iso": "2026-12-16",
+  "doc_type": "vehicle_registration",
+  "sender": "Landratsamt Rhein-Neckar-Kreis",
+  "office": "Straßenverkehrsamt, 41.03 Fahrzeugzulassungen, Zulassungsbehörde Wiesloch, Adelsförsterpfad 7, 69168 Wiesloch",
+  "recipient": "Balaram Prasad Pattanaik",
+  "recipient_address": "Zum Mainzern 5, 69190 Walldorf",
+  "letter_date_iso": "2026-10-14",
+  "aktenzeichen": "HD KT430",
+  "vehicle_plate": "HD KT430",
+  "vehicle_make": "OPEL",
+  "vehicle_type": "AAU",
+  "vehicle_class": "Fz.z.Pers.bef.b. 8 Spl.",
+  "contact_person": "Herr Schreiber",
+  "phone_case_officer": "+49 6221 522-4316",
+  "fax_case_officer": "+49 6221 522-4266",
+  "email_case_officer": "Vollzugsdienst@Rhein-Neckar-Kreis.de",
+  "phone_switchboard": "+49 6221 522-0",
+  "fax_central": "+49 6221 522-1477",
+  "email_central": "post@rhein-neckar-kreis.de",
+  "website": "www.rhein-neckar-kreis.de",
+  "opening_hours": "Mo, Di, Do, Fr 07:30-12:00; Mi 07:30-17:00; Termine nach Vereinbarung",
+  "deadline_iso": "2026-10-23",
+  "deadline_role": "compliance_deadline",
+  "deadline_inclusive": true,
+  "days_overdue": 54,
+  "actions_min_alternatives": 2,
+  "constraints_required": [
+    "Bankeinzugsbelege",
+    "Prämienquittungen"
+  ],
+  "risk_severity": "high",
+  "bank_account_holder": "Rhein-Neckar-Kreis",
+  "ibans": [
+    {
+      "iban": "DE10672500200000048038",
+      "bic": "SOLADES1HDB",
+      "bank": "Sparkasse Heidelberg"
+    }
+  ],
+  "amount_due_eur": null
+}

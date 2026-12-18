@@ -1,0 +1,21 @@
+id: fiktionsbescheinigung
+label: Provisional residence certificate (Fiktionsbescheinigung)
+match:
+  any:
+  - term: Fiktionsbescheinigung
+    w: 6.0
+  - term: § 81 Abs.
+    w: 4.0
+  - term: Fiktionswirkung
+    w: 5.0
+required_fields:
+- sender
+- validity
+- aktenzeichen
+validators: []
+risk_triggers: []
+action_template: respond_immigration_appointment
+consult_hint: immigration_counsel_or_advisor
+guidance: Provisional certificate preserving residence rights pending final review
+  (§ 81 AufenthG); check whether § 81(4) allows international travel.
+llm_focus: Verify whether travel/employment remains allowed and record expiry date.

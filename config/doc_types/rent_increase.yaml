@@ -1,0 +1,25 @@
+id: rent_increase
+label: Rent increase request (Mieterhöhung)
+match:
+  any:
+  - term: Mieterhöhung
+    w: 5.5
+  - term: § 558 BGB
+    w: 5.0
+  - term: ortsübliche Vergleichsmiete
+    w: 5.0
+  - term: Mietspiegel
+    w: 4.5
+  - term: Zustimmung zur Mieterhöhung
+    w: 4.5
+required_fields:
+- sender
+- effective_date
+- response_deadline
+validators: []
+risk_triggers: []
+action_template: check_utility_or_housing_notice
+consult_hint: tenants_association_or_lawyer
+guidance: Statutory rent increase demand (§ 558 BGB); you have until the end of the
+  2nd full calendar month to inspect and respond.
+llm_focus: Compare old vs proposed new rent, effective date, and consent deadline.

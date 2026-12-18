@@ -1,0 +1,26 @@
+id: bank_statement
+label: Bank account statement / notice (Kontoauszug / Bank)
+match:
+  any:
+  - term: Kontoauszug
+    w: 5.5
+  - term: Rechnungsabschluss
+    w: 4.5
+  - term: Kontostand
+    w: 3.5
+  - term: Habensaldo
+    w: 4.0
+  - term: Sollsaldo
+    w: 4.0
+required_fields:
+- sender
+- iban
+- statement_date
+validators:
+- iban_mod97
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: none
+guidance: Periodic bank account notice; verify balances and check unfamiliar debits
+  (SEPA direct-debit recall window).
+llm_focus: Report closing balance, statement date, and any bank fee notices.

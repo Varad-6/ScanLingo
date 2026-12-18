@@ -1,0 +1,30 @@
+id: traffic_warning
+label: Traffic warning fine offer (Verwarnung / Verwarnungsgeld)
+match:
+  any:
+  - term: Verwarnungsgeld
+    w: 5.0
+  - term: schriftliche Verwarnung
+    w: 5.0
+  - term: Verwarnung mit Verwarnungsgeldangebot
+    w: 5.0
+  - term: Anhörung
+    w: 1.0
+  none:
+  - term: Bußgeldbescheid
+    w: -4.0
+required_fields:
+- sender
+- aktenzeichen
+- amount_due
+- payment_due
+- iban
+validators:
+- iban_mod97
+risk_triggers:
+- administrative_fine
+action_template: pay_by_deadline_with_reference
+consult_hint: traffic_lawyer_or_adac
+guidance: Warning fine offer (Verwarnungsgeld). Timely payment concludes the minor
+  matter without a formal Bußgeldbescheid.
+llm_focus: State warning fine amount, due date, offence details, and payment reference.

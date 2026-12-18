@@ -1,0 +1,335 @@
+version: '1.0'
+terms:
+  Mietvertrag:
+    en: residential lease agreement
+    category: housing_utilities
+  Wohnraummietvertrag:
+    en: residential tenancy contract
+    category: housing_utilities
+  Vermieter:
+    en: landlord
+    category: housing_utilities
+  Mieter:
+    en: tenant
+    category: housing_utilities
+  Hausverwaltung:
+    en: property management company
+    category: housing_utilities
+  Eigentümergemeinschaft:
+    en: homeowners' association (WEG)
+    category: housing_utilities
+  Mietobjekt:
+    en: rented premises
+    category: housing_utilities
+  Wohnfläche:
+    en: living floor area
+    category: housing_utilities
+  Nettokaltmiete:
+    en: base rent excluding utilities
+    category: housing_utilities
+  Kaltmiete:
+    en: cold / base rent
+    category: housing_utilities
+  Warmmiete:
+    en: total rent including heating/utilities
+    category: housing_utilities
+  Bruttomiete:
+    en: gross rent
+    category: housing_utilities
+  Nebenkosten:
+    en: ancillary operating expenses
+    category: housing_utilities
+  Betriebskosten:
+    en: building operating costs
+    category: housing_utilities
+  Betriebskostenverordnung:
+    en: Operating Costs Ordinance (BetrKV)
+    category: housing_utilities
+  Nebenkostenabrechnung:
+    en: annual utility/operating cost settlement
+    category: housing_utilities
+  Betriebskostenabrechnung:
+    en: annual operating cost statement
+    category: housing_utilities
+  Heizkostenabrechnung:
+    en: annual heating & hot water cost statement
+    category: housing_utilities
+  Heizkostenverordnung:
+    en: Heating Costs Ordinance
+    category: housing_utilities
+  Verteilerschlüssel:
+    en: cost allocation key
+    category: housing_utilities
+  Umlageschlüssel:
+    en: cost-sharing formula
+    category: housing_utilities
+  Personenzahl:
+    en: number of occupants
+    category: housing_utilities
+  Miteigentumsanteil:
+    en: co-ownership share
+    category: housing_utilities
+  Abrechnungszeitraum:
+    en: billing period
+    category: housing_utilities
+  Nutzungszeitraum:
+    en: occupancy period
+    category: housing_utilities
+  Vorauszahlungsbetrag:
+    en: monthly advance installment
+    category: housing_utilities
+  Nachzahlung:
+    en: additional balance payable
+    category: housing_utilities
+  Rückerstattung:
+    en: credit refund
+    category: housing_utilities
+  Belegeinsicht:
+    en: tenant right to inspect underlying invoices
+    category: housing_utilities
+  Wirtschaftlichkeitsgebot:
+    en: landlord duty of cost-efficiency
+    category: housing_utilities
+  Mietkaution:
+    en: tenancy security deposit
+    category: housing_utilities
+  Kautionskonto:
+    en: insolvency-protected deposit trust account
+    category: housing_utilities
+  Kautionsbürgschaft:
+    en: rental deposit guarantee insurance
+    category: housing_utilities
+  Kautionsabrechnung:
+    en: deposit settlement after move-out
+    category: housing_utilities
+  Mieterhöhung:
+    en: rent increase
+    category: housing_utilities
+  Mietspiegel:
+    en: official local rent index
+    category: housing_utilities
+  ortsübliche Vergleichsmiete:
+    en: local comparative market rent
+    category: housing_utilities
+  Kappungsgrenze:
+    en: statutory rent-increase cap
+    category: housing_utilities
+  Mietpreisbremse:
+    en: rent brake cap regulation
+    category: housing_utilities
+  Indexmiete:
+    en: CPI-indexed rent
+    category: housing_utilities
+  Staffelmiete:
+    en: stepped-schedule rent
+    category: housing_utilities
+  Modernisierungserhöhung:
+    en: modernization rent surcharge
+    category: housing_utilities
+  Mietminderung:
+    en: rent reduction due to defects
+    category: housing_utilities
+  Wohnungsmangel:
+    en: housing defect / fault
+    category: housing_utilities
+  Schimmelbefall:
+    en: mould infestation
+    category: housing_utilities
+  Mängelanzeige:
+    en: tenant notice of housing defect
+    category: housing_utilities
+  Wohnungskündigung:
+    en: lease termination notice
+    category: housing_utilities
+  Eigenbedarfskündigung:
+    en: termination for landlord personal/family use
+    category: housing_utilities
+  Kündigungsfrist:
+    en: statutory termination notice period
+    category: housing_utilities
+  Sozialklausel:
+    en: tenant hardship objection clause (§ 574 BGB)
+    category: housing_utilities
+  Wohnungsübergabe:
+    en: apartment handover
+    category: housing_utilities
+  Übergabeprotokoll:
+    en: condition handover protocol
+    category: housing_utilities
+  Schönheitsreparaturen:
+    en: cosmetic decorative repairs
+    category: housing_utilities
+  Untervermietung:
+    en: subletting
+    category: housing_utilities
+  Tierhaltung:
+    en: keeping pets
+    category: housing_utilities
+  Hausordnung:
+    en: building house rules
+    category: housing_utilities
+  Treppenhausreinigung:
+    en: stairwell cleaning
+    category: housing_utilities
+  Winterdienst:
+    en: winter snow/ice clearing
+    category: housing_utilities
+  Grundsteuer:
+    en: municipal property tax
+    category: housing_utilities
+  Wohngebäudeversicherung:
+    en: building insurance
+    category: housing_utilities
+  Straßenreinigung:
+    en: street cleaning fee
+    category: housing_utilities
+  Abwasser:
+    en: wastewater / sewage charge
+    category: housing_utilities
+  Frischwasser:
+    en: fresh water supply
+    category: housing_utilities
+  Warmwasseraufbereitung:
+    en: hot water heating
+    category: housing_utilities
+  Hausmeister:
+    en: caretaker / janitor
+    category: housing_utilities
+  Aufzugskosten:
+    en: elevator maintenance cost
+    category: housing_utilities
+  Müllabfuhr:
+    en: refuse collection
+    category: housing_utilities
+  Räumungsklage:
+    en: eviction lawsuit
+    category: housing_utilities
+  Räumungsfrist:
+    en: court-ordered eviction period
+    category: housing_utilities
+  Schlüsselübergabe:
+    en: key handover
+    category: housing_utilities
+  Nachmieter:
+    en: replacement tenant
+    category: housing_utilities
+  Wohnberechtigungsschein:
+    en: subsidized housing eligibility certificate (WBS)
+    category: housing_utilities
+  Wohngeld:
+    en: housing benefit subsidy
+    category: housing_utilities
+  Wohngeldbescheid:
+    en: housing benefit decision
+    category: housing_utilities
+  Stadtwerke:
+    en: municipal utility provider
+    category: housing_utilities
+  Stromliefervertrag:
+    en: electricity supply contract
+    category: housing_utilities
+  Gasliefervertrag:
+    en: gas supply contract
+    category: housing_utilities
+  Grundversorgung:
+    en: default basic energy supply
+    category: housing_utilities
+  Ersatzversorgung:
+    en: temporary fallback energy supply
+    category: housing_utilities
+  Zählernummer:
+    en: utility meter serial number
+    category: housing_utilities
+  Zählerstand:
+    en: meter reading
+    category: housing_utilities
+  Ablesetermin:
+    en: meter reading appointment
+    category: housing_utilities
+  Selbstablesung:
+    en: customer self-read submission
+    category: housing_utilities
+  Anfangszählerstand:
+    en: opening meter reading
+    category: housing_utilities
+  Endzählerstand:
+    en: closing meter reading
+    category: housing_utilities
+  Verbrauch:
+    en: consumption volume
+    category: housing_utilities
+  Kilowattstunde:
+    en: kilowatt-hour (kWh)
+    category: housing_utilities
+  Kubikmeter:
+    en: cubic metre (m³)
+    category: housing_utilities
+  Grundpreis:
+    en: fixed standing base fee
+    category: housing_utilities
+  Arbeitspreis:
+    en: unit consumption price
+    category: housing_utilities
+  Netznutzungsentgelt:
+    en: grid usage charge
+    category: housing_utilities
+  Konzessionsabgabe:
+    en: municipal concession levy
+    category: housing_utilities
+  Stromsteuer:
+    en: electricity excise tax
+    category: housing_utilities
+  Abschlag:
+    en: monthly installment payment
+    category: housing_utilities
+  Abschlagsplan:
+    en: monthly installment schedule
+    category: housing_utilities
+  Abschlagsanpassung:
+    en: installment adjustment
+    category: housing_utilities
+  Jahresverbrauchsabrechnung:
+    en: annual utility consumption invoice
+    category: housing_utilities
+  Schlussrechnung:
+    en: final closing bill after move-out
+    category: housing_utilities
+  Versorgungsunterbrechung:
+    en: utility supply disconnection
+    category: housing_utilities
+  Anschlusssperre:
+    en: meter/connection lock
+    category: housing_utilities
+  Sperrankündigung:
+    en: 4-week utility cut-off warning
+    category: housing_utilities
+  Rundfunkbeitrag:
+    en: public broadcasting licence fee
+    category: housing_utilities
+  Beitragsservice:
+    en: ARD/ZDF/Deutschlandradio Fee Service
+    category: housing_utilities
+  Beitragsnummer:
+    en: broadcasting fee account number
+    category: housing_utilities
+  Befreiung vom Rundfunkbeitrag:
+    en: broadcasting fee exemption
+    category: housing_utilities
+  Wohnungsgeberbestätigung:
+    en: landlord confirmation of residence move-in
+    category: housing_utilities
+  Abmeldung:
+    en: deregistration of residence
+    category: housing_utilities
+  Abfallwirtschaftsbetrieb:
+    en: municipal waste management authority
+    category: housing_utilities
+  Restmülltonne:
+    en: residual waste bin
+    category: housing_utilities
+  Biotonne:
+    en: organic waste bin
+    category: housing_utilities
+  Sperrmüll:
+    en: bulky waste pickup
+    category: housing_utilities

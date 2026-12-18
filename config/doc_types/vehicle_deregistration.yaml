@@ -1,0 +1,26 @@
+id: vehicle_deregistration
+label: Vehicle deregistration notice (Außerbetriebsetzung)
+match:
+  any:
+  - term: Außerbetriebsetzungbescheinigung
+    w: 5.0
+  - term: Stilllegung
+    w: 4.5
+  - term: außer Betrieb gesetzt
+    w: 4.5
+  - term: Abmeldebestätigung
+    w: 4.5
+  none:
+  - term: Fehlender Versicherungsschutz
+    w: -3.0
+required_fields:
+- sender
+- vehicle_plate
+- letter_date
+validators: []
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: none
+guidance: Confirmation or order of vehicle deregistration; retain for motor tax and
+  insurance cancellation settlement.
+llm_focus: Extract plate, VIN, and effective deregistration date.

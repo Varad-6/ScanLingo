@@ -1,0 +1,563 @@
+version: '1.0'
+terms:
+  Finanzamt:
+    en: tax office
+    category: tax_finance
+  Finanzverwaltung:
+    en: tax administration
+    category: tax_finance
+  Oberfinanzdirektion:
+    en: regional finance directorate
+    category: tax_finance
+  Bundeszentralamt für Steuern:
+    en: Federal Central Tax Office
+    category: tax_finance
+  Steuerpflichtiger:
+    en: taxpayer
+    category: tax_finance
+  Steuerzahlerin:
+    en: female taxpayer
+    category: tax_finance
+  Steuerberater:
+    en: tax advisor
+    category: tax_finance
+  Einkommensteuererklärung:
+    en: income tax return
+    category: tax_finance
+  Umsatzsteuervoranmeldung:
+    en: preliminary VAT return
+    category: tax_finance
+  Umsatzsteuerjahreserklärung:
+    en: annual VAT return
+    category: tax_finance
+  Gewerbesteuererklärung:
+    en: trade tax return
+    category: tax_finance
+  Körperschaftsteuerbescheid:
+    en: corporate tax assessment
+    category: tax_finance
+  Vorauszahlungsbescheid:
+    en: tax advance payment notice
+    category: tax_finance
+  Einkommensteuerbescheid:
+    en: income tax assessment
+    category: tax_finance
+  Festsetzungsbescheid:
+    en: tax assessment decision
+    category: tax_finance
+  Schätzungsbescheid:
+    en: estimated tax assessment
+    category: tax_finance
+  Änderungsbescheid:
+    en: amended tax assessment
+    category: tax_finance
+  Aufhebungsbescheid:
+    en: revocation notice
+    category: tax_finance
+  Abhilfebescheid:
+    en: remedial tax decision
+    category: tax_finance
+  Einspruchsentscheidung:
+    en: tax objection ruling
+    category: tax_finance
+  Aussetzung der Vollziehung:
+    en: stay of tax enforcement
+    category: tax_finance
+  Stundung:
+    en: payment deferral
+    category: tax_finance
+  Stundungsantrag:
+    en: deferral application
+    category: tax_finance
+  Erlass:
+    en: tax remission / waiver
+    category: tax_finance
+  Ratenzahlung:
+    en: installment payment plan
+    category: tax_finance
+  Ratenzahlungsvereinbarung:
+    en: installment agreement
+    category: tax_finance
+  Vollstreckungsankündigung:
+    en: enforcement notice
+    category: tax_finance
+  Vollstreckungsaufschub:
+    en: enforcement postponement
+    category: tax_finance
+  Zwangsgeld:
+    en: coercive fine
+    category: tax_finance
+  Verspätungszuschlag:
+    en: late-filing surcharge
+    category: tax_finance
+  Zinsen zur Einkommensteuer:
+    en: tax interest
+    category: tax_finance
+  Nachzahlungszinsen:
+    en: back-payment interest
+    category: tax_finance
+  Erstattungszinsen:
+    en: refund interest
+    category: tax_finance
+  Steuererstattung:
+    en: tax refund
+    category: tax_finance
+  Steuerguthaben:
+    en: tax credit
+    category: tax_finance
+  Steuernachzahlung:
+    en: back-tax payment due
+    category: tax_finance
+  Steuervorauszahlung:
+    en: tax advance payment
+    category: tax_finance
+  Steuerschuld:
+    en: tax liability
+    category: tax_finance
+  Abgaben:
+    en: public levies / taxes
+    category: tax_finance
+  Abgabenbeträge:
+    en: tax / levy amounts
+    category: tax_finance
+  Solidaritätszuschlag:
+    en: solidarity surcharge
+    category: tax_finance
+  Kirchensteuer:
+    en: church tax
+    category: tax_finance
+  Kapitalertragsteuer:
+    en: capital gains withholding tax
+    category: tax_finance
+  Lohnsteuer:
+    en: wage withholding tax
+    category: tax_finance
+  Lohnsteuerbescheinigung:
+    en: annual wage tax statement
+    category: tax_finance
+  Steuerklasse:
+    en: tax bracket / class
+    category: tax_finance
+  Freibetrag:
+    en: tax-free allowance
+    category: tax_finance
+  Grundfreibetrag:
+    en: basic tax-free allowance
+    category: tax_finance
+  Werbungskosten:
+    en: income-related expenses
+    category: tax_finance
+  Sonderausgaben:
+    en: special deductible expenses
+    category: tax_finance
+  Außergewöhnliche Belastungen:
+    en: extraordinary financial burdens
+    category: tax_finance
+  Vorsorgeaufwendungen:
+    en: provident/insurance expenses
+    category: tax_finance
+  Vorsteuer:
+    en: input VAT
+    category: tax_finance
+  Vorsteuerabzug:
+    en: input VAT deduction
+    category: tax_finance
+  Mehrwertsteuer:
+    en: value-added tax
+    category: tax_finance
+  Steuersatz:
+    en: tax rate
+    category: tax_finance
+  Bemessungsgrundlage:
+    en: tax assessment base
+    category: tax_finance
+  zu versteuerndes Einkommen:
+    en: taxable income
+    category: tax_finance
+  Einkünfte aus nichtselbständiger Arbeit:
+    en: employment income
+    category: tax_finance
+  Einkünfte aus selbständiger Arbeit:
+    en: self-employment income
+    category: tax_finance
+  Einkünfte aus Gewerbebetrieb:
+    en: business trade income
+    category: tax_finance
+  Einkünfte aus Vermietung und Verpachtung:
+    en: rental income
+    category: tax_finance
+  Verlustvortrag:
+    en: tax loss carryforward
+    category: tax_finance
+  Veranlagung:
+    en: tax assessment
+    category: tax_finance
+  Einzelveranlagung:
+    en: individual tax assessment
+    category: tax_finance
+  Zusammenveranlagung:
+    en: joint spousal tax assessment
+    category: tax_finance
+  Vorbehalt der Nachprüfung:
+    en: subject to subsequent review
+    category: tax_finance
+  Vorläufigkeit:
+    en: provisional assessment
+    category: tax_finance
+  Prüfungsanordnung:
+    en: tax audit order
+    category: tax_finance
+  Betriebsprüfung:
+    en: business tax audit
+    category: tax_finance
+  Umsatzsteuersonderprüfung:
+    en: special VAT audit
+    category: tax_finance
+  Buchführungspflicht:
+    en: bookkeeping obligation
+    category: tax_finance
+  Belegnachweis:
+    en: documentary receipt proof
+    category: tax_finance
+  Belege:
+    en: supporting receipts / vouchers
+    category: tax_finance
+  Kontoauszug:
+    en: bank account statement
+    category: tax_finance
+  Kontostand:
+    en: account balance
+    category: tax_finance
+  Habensaldo:
+    en: credit balance
+    category: tax_finance
+  Sollsaldo:
+    en: debit balance
+    category: tax_finance
+  Sollstellung:
+    en: debit posting
+    category: tax_finance
+  Habenbuchung:
+    en: credit posting
+    category: tax_finance
+  Überweisung:
+    en: bank transfer
+    category: tax_finance
+  Überweisungsträger:
+    en: paper bank transfer slip
+    category: tax_finance
+  SEPA-Lastschriftmandat:
+    en: SEPA direct-debit mandate
+    category: tax_finance
+  Lastschrift:
+    en: direct debit
+    category: tax_finance
+  Rücklastschrift:
+    en: returned / bounced direct debit
+    category: tax_finance
+  Rücklastschriftgebühr:
+    en: bounced debit fee
+    category: tax_finance
+  Dauerauftrag:
+    en: standing transfer order
+    category: tax_finance
+  Zahlungseingang:
+    en: receipt of payment
+    category: tax_finance
+  Zahlungsziel:
+    en: payment term / due window
+    category: tax_finance
+  Zahlungsaufforderung:
+    en: payment demand
+    category: tax_finance
+  Zahlungsfrist:
+    en: payment deadline
+    category: tax_finance
+  Zahlungsverzug:
+    en: payment default / arrears
+    category: tax_finance
+  Verzugszinsen:
+    en: statutory default interest
+    category: tax_finance
+  Rechnungsbetrag:
+    en: invoice total
+    category: tax_finance
+  Rechnungsdatum:
+    en: invoice date
+    category: tax_finance
+  Rechnungsnummer:
+    en: invoice number
+    category: tax_finance
+  Gutschrift:
+    en: credit note
+    category: tax_finance
+  Guthaben:
+    en: credit balance
+    category: tax_finance
+  Mahngebühr:
+    en: reminder / dunning fee
+    category: tax_finance
+  Mahnstufe:
+    en: dunning reminder level
+    category: tax_finance
+  Letzte Mahnung:
+    en: final payment reminder
+    category: tax_finance
+  Zahlungserinnerung:
+    en: friendly payment reminder
+    category: tax_finance
+  Offener Posten:
+    en: open unpaid item
+    category: tax_finance
+  Forderung:
+    en: monetary claim
+    category: tax_finance
+  Hauptforderung:
+    en: principal claim
+    category: tax_finance
+  Nebenforderung:
+    en: ancillary claim / fees
+    category: tax_finance
+  Gesamtforderung:
+    en: total claim
+    category: tax_finance
+  Restbetrag:
+    en: remaining balance
+    category: tax_finance
+  Teilzahlung:
+    en: partial payment
+    category: tax_finance
+  Vorschuss:
+    en: advance payment
+    category: tax_finance
+  Kreditvertrag:
+    en: credit / loan agreement
+    category: tax_finance
+  Darlehen:
+    en: loan
+    category: tax_finance
+  Darlehensvertrag:
+    en: loan agreement
+    category: tax_finance
+  Darlehensrate:
+    en: loan installment
+    category: tax_finance
+  Tilgung:
+    en: principal repayment
+    category: tax_finance
+  Sollzinssatz:
+    en: borrowing interest rate
+    category: tax_finance
+  Effektivzins:
+    en: annual percentage rate (APR)
+    category: tax_finance
+  Kreditkündigung:
+    en: loan termination
+    category: tax_finance
+  Ratenrückstand:
+    en: overdue loan installments
+    category: tax_finance
+  Gesamtfälligstellung:
+    en: loan acceleration (full balance due)
+    category: tax_finance
+  Dispositionskredit:
+    en: overdraft facility
+    category: tax_finance
+  Kontoüberziehung:
+    en: account overdraft
+    category: tax_finance
+  Kontosperrung:
+    en: account freeze
+    category: tax_finance
+  Pfändungsschutzkonto:
+    en: garnishment-protected account (P-Konto)
+    category: tax_finance
+  P-Konto:
+    en: garnishment-protected bank account
+    category: tax_finance
+  Kontoführungsgebühr:
+    en: account maintenance fee
+    category: tax_finance
+  Schufa-Eintrag:
+    en: credit bureau entry
+    category: tax_finance
+  Basisscore:
+    en: credit bureau base score
+    category: tax_finance
+  Negativeintrag:
+    en: adverse credit entry
+    category: tax_finance
+  Datenkopie:
+    en: personal data disclosure copy
+    category: tax_finance
+  Bonitätsprüfung:
+    en: creditworthiness check
+    category: tax_finance
+  Wertstellung:
+    en: value date
+    category: tax_finance
+  Buchungstag:
+    en: booking date
+    category: tax_finance
+  Mandatsreferenz:
+    en: SEPA mandate reference
+    category: tax_finance
+  Kassenzeichen:
+    en: treasury reference number
+    category: tax_finance
+  Buchungszeichen:
+    en: accounting reference
+    category: tax_finance
+  Finanzkasse:
+    en: tax office treasury
+    category: tax_finance
+  Oberfinanzkasse:
+    en: regional treasury
+    category: tax_finance
+  Bargeldlos:
+    en: cashless payment
+    category: tax_finance
+  Beitragszahler:
+    en: fee / contribution payer
+    category: tax_finance
+  Erstattung:
+    en: reimbursement / refund
+    category: tax_finance
+  Überzahlung:
+    en: overpayment
+    category: tax_finance
+  Auszahlung:
+    en: disbursement / payout
+    category: tax_finance
+  Endbetrag:
+    en: final total amount
+    category: tax_finance
+  Nettobetrag:
+    en: net amount
+    category: tax_finance
+  Bruttobetrag:
+    en: gross amount
+    category: tax_finance
+  Zwischensumme:
+    en: subtotal
+    category: tax_finance
+  Summen:
+    en: totals / subtotals
+    category: tax_finance
+  Gesamtsumme:
+    en: grand total
+    category: tax_finance
+  Abzug:
+    en: deduction
+    category: tax_finance
+  Skonto:
+    en: early payment discount
+    category: tax_finance
+  Fälligkeit:
+    en: maturity / due date
+    category: tax_finance
+  sofort fällig:
+    en: immediately due
+    category: tax_finance
+  Fälligkeitsdatum:
+    en: due date
+    category: tax_finance
+  Verböserung:
+    en: upward tax reassessment on objection
+    category: tax_finance
+  Kleinbetragsregelung:
+    en: small-amount rounding rule
+    category: tax_finance
+  Steuernummer:
+    en: tax office number
+    category: tax_finance
+  Steuer-ID:
+    en: taxpayer identification number
+    category: tax_finance
+  Identifikationsnummer:
+    en: tax identification number
+    category: tax_finance
+  Umsatzsteuer-Identifikationsnummer:
+    en: EU VAT ID
+    category: tax_finance
+  Einkommensnachweis:
+    en: proof of income
+    category: tax_finance
+  Jahresabschluss:
+    en: annual financial statements
+    category: tax_finance
+  Gewinnermittlung:
+    en: profit determination
+    category: tax_finance
+  Einnahmen-Überschuss-Rechnung:
+    en: cash-basis profit calculation (EÜR)
+    category: tax_finance
+  Bilanz:
+    en: balance sheet
+    category: tax_finance
+  Säumnis:
+    en: payment delay / default
+    category: tax_finance
+  Monatsfrist:
+    en: one-month statutory period
+    category: tax_finance
+  Wochenfrist:
+    en: one-week period
+    category: tax_finance
+  Kalenderjahr:
+    en: calendar year
+    category: tax_finance
+  Wirtschaftsjahr:
+    en: fiscal / business year
+    category: tax_finance
+  Veranlagungszeitraum:
+    en: tax assessment period
+    category: tax_finance
+  Besteuerungszeitraum:
+    en: taxation period
+    category: tax_finance
+  Haftungsbescheid:
+    en: secondary liability notice
+    category: tax_finance
+  Aufteilungsbescheid:
+    en: tax allocation notice
+    category: tax_finance
+  Abgabenordnung:
+    en: General Fiscal Code (AO)
+    category: tax_finance
+  Finanzgericht:
+    en: Fiscal Court
+    category: tax_finance
+  Klageerhebung:
+    en: filing a court action
+    category: tax_finance
+  Anrechnung:
+    en: crediting / offsetting
+    category: tax_finance
+  Aufrechnung:
+    en: set-off against claims
+    category: tax_finance
+  Verrechnung:
+    en: clearing / offsetting
+    category: tax_finance
+  Kreditinstitut:
+    en: credit institution / bank
+    category: tax_finance
+  Empfängerkonto:
+    en: payee bank account
+    category: tax_finance
+  Kontoinhaber:
+    en: account holder
+    category: tax_finance
+  Bankverbindung:
+    en: bank account details
+    category: tax_finance
+  Sparkasse:
+    en: savings bank
+    category: tax_finance
+  Volksbank:
+    en: cooperative bank
+    category: tax_finance
+  Bundesbank:
+    en: German central bank
+    category: tax_finance

@@ -1,0 +1,7 @@
+id: no_action_closure
+title: "No action required — matter discontinued or closed per letter"
+owner_hint: "Recipient (Informational only)"
+fallback_summary_tpl: "{sender} informed you ({doc_type_label}, Ref: {subject_ref}) that the proceeding has been discontinued. No payment or response is required."
+steps:
+  - "No further action or payment is required unless you have other open correspondence."
+  - "Archive this closure notice with the earlier case reference ({subject_ref})."

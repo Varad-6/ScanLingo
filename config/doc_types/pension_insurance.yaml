@@ -1,0 +1,26 @@
+id: pension_insurance
+label: Statutory pension notice (Renteninformation / Rentenversicherung)
+match:
+  any:
+  - term: Deutsche Rentenversicherung
+    w: 5.5
+  - term: Renteninformation
+    w: 5.5
+  - term: Rentenauskunft
+    w: 5.0
+  - term: Versicherungsverlauf
+    w: 4.5
+  - term: Kontenklärung
+    w: 4.5
+  - term: Regelaltersgrenze
+    w: 4.0
+required_fields:
+- sender
+- insurance_number
+validators: []
+risk_triggers: []
+action_template: dispute_or_verify_assessment
+consult_hint: none
+guidance: Pension statement or account clarification (Kontenklärung); check contribution
+  periods for missing gaps.
+llm_focus: Summarize projected pension amounts or gaps in insurance history.

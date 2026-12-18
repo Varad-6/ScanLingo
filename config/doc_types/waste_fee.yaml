@@ -1,0 +1,28 @@
+id: waste_fee
+label: Waste disposal fee notice (Müllgebühren / Abfallwirtschaft)
+match:
+  any:
+  - term: Abfallgebühren
+    w: 5.5
+  - term: Müllgebühren
+    w: 5.5
+  - term: Abfallwirtschaft
+    w: 5.0
+  - term: Entsorgungsbetrieb
+    w: 4.0
+  - term: Restmülltonne
+    w: 4.0
+required_fields:
+- sender
+- kassenzeichen
+- amount_due
+- payment_due
+validators:
+- iban_mod97
+risk_triggers:
+- additional_fees
+action_template: pay_by_deadline_with_reference
+consult_hint: none
+guidance: Municipal waste disposal fee assessment; check Kassenzeichen and installment
+  due dates.
+llm_focus: State annual fee, Kassenzeichen, and SEPA/payment due dates.

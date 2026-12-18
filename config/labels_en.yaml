@@ -1,0 +1,86 @@
+version: 1
+language: en
+# English label dictionary used when uploaded scans are already machine-translated (e.g. phone translator overlays)
+labels:
+  sender:
+    - Sender
+    - Issuing authority
+    - Authority
+    - Organization
+    - Office
+  recipient:
+    - Recipient
+    - Addressee
+    - Mr
+    - Mrs
+    - Ms
+  letter_date:
+    - Date
+    - Letter date
+    - Date of issue
+    - Dated
+  due_date:
+    - Due date
+    - Payment due
+    - Pay by
+    - Deadline
+    - Valid until
+    - Proof by
+  statement_date:
+    - Account balance as of
+    - Statement date
+    - As of
+  aktenzeichen:
+    - Case number
+    - Case reference
+    - File number
+    - File reference
+    - Reference number
+    - Our reference
+    - Reference
+  customer_numbers:
+    - Customer number
+    - Customer No
+    - Customer ID
+    - Account number
+    - Insurance number
+    - Membership number
+  payment_reference:
+    - Payment reference
+    - Purpose of payment
+    - Reason for payment
+    - Transfer reference
+  iban:
+    - IBAN
+    - Account IBAN
+  bic:
+    - BIC
+    - SWIFT
+  contact_person:
+    - Case officer
+    - Contact person
+    - Processor
+    - Handled by
+  phone:
+    - Telephone
+    - Phone
+    - Tel
+    - Switchboard
+    - Direct line
+  fax:
+    - Fax
+    - Telefax
+  email:
+    - E-mail
+    - Email
+  opening_hours:
+    - Opening hours
+    - Office hours
+    - Visiting hours
+  total_amount:
+    - Total amount
+    - Total claim
+    - Total due
+    - Amount payable
+    - Balance due
+    - Remaining balance

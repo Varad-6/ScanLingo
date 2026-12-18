@@ -1,0 +1,7 @@
+id: prove_or_comply_alternatives
+title: "Provide required proof or complete alternative statutory step immediately"
+owner_hint: "Recipient / Holder"
+fallback_summary_tpl: "{sender} warns of missing compliance for {subject_ref}. Submit required proof or complete the alternative action by {deadline}."
+steps:
+  - "Review both stated alternatives carefully (Option A vs Option B)."
+  - "Avoid submitting excluded informal receipts listed in constraints."

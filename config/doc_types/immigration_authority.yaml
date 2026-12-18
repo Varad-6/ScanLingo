@@ -1,0 +1,27 @@
+id: immigration_authority
+label: Immigration authority general notice (Ausländerbehörde)
+match:
+  any:
+  - term: Ausländerbehörde
+    w: 5.0
+  - term: Ausländeramt
+    w: 5.0
+  - term: Aufenthaltsgesetz
+    w: 4.0
+  - term: AufenthG
+    w: 4.0
+  - term: Mitwirkungspflicht
+    w: 3.0
+required_fields:
+- sender
+- aktenzeichen
+- compliance_deadline
+validators: []
+risk_triggers:
+- immigration_or_criminal
+action_template: respond_immigration_appointment
+consult_hint: immigration_counsel_or_advisor
+guidance: Official immigration authority letter; comply with stated cooperation duties
+  and document deadlines promptly.
+llm_focus: List requested documents, statutory basis (AufenthG), and contact/appointment
+  window.

@@ -1,0 +1,116 @@
+version: 1
+regression_dir: backend/tests/regression
+total_files: 18
+unique_files: 17
+dev_count: 11
+test_count: 6
+duplicate_count: 1
+entries:
+- filename: Image (46).jpg
+  sha256: ecb7303bbc88ffe8a4866511468dc2d2113f148b6eb98e2270629617959f07ef
+  size_bytes: 140814
+  split: test
+  duplicate_of: null
+  label_file: tests/corpus/labels/ecb7303bbc88ffe8.yaml
+- filename: Image (47).jpg
+  sha256: 95615e500c761a1a66f2a6ac218812b646d46fca226536a8751322f439e703c7
+  size_bytes: 152200
+  split: test
+  duplicate_of: null
+  label_file: tests/corpus/labels/95615e500c761a1a.yaml
+- filename: Image (48).jpg
+  sha256: 9ae022905788fd04d0de4f1a53fae0e6d98e4940ca435d4988ac4f70fe1725d1
+  size_bytes: 251924
+  split: dev
+  duplicate_of: null
+  label_file: tests/corpus/labels/9ae022905788fd04.yaml
+- filename: Image (49).jpg
+  sha256: 89ea41fcd3c8e0adadd87b54bc8956a204a832ed0c01ce13dd481b81c7c37a23
+  size_bytes: 135936
+  split: dev
+  duplicate_of: null
+  label_file: tests/corpus/labels/89ea41fcd3c8e0ad.yaml
+- filename: Image (50).jpg
+  sha256: 89ea41fcd3c8e0adadd87b54bc8956a204a832ed0c01ce13dd481b81c7c37a23
+  size_bytes: 135936
+  split: duplicate
+  duplicate_of: Image (49).jpg
+  label_file: tests/corpus/labels/89ea41fcd3c8e0ad.yaml
+- filename: Image (51).jpg
+  sha256: f14f73906eadb655cb904342aeb48987d4633289c4415b756d2c15189af400d8
+  size_bytes: 121526
+  split: dev
+  duplicate_of: null
+  label_file: tests/corpus/labels/f14f73906eadb655.yaml
+- filename: Image (52).jpg
+  sha256: 86af5667cf778769eeddf71013564caef174f1107076270fe8a3bb10fde74760
+  size_bytes: 224856
+  split: dev
+  duplicate_of: null
+  label_file: tests/corpus/labels/86af5667cf778769.yaml
+- filename: Image (53).jpg
+  sha256: 934ce1e05715a10ac366ee71e4b813de0c1c94adeb357a25ec075637aceb3e9f
+  size_bytes: 122744
+  split: test
+  duplicate_of: null
+  label_file: tests/corpus/labels/934ce1e05715a10a.yaml
+- filename: Image (54).jpg
+  sha256: ac42c54e3e06ea9c20c4d3f3d85c09aa1cad301fb19950ea671bf2c52b45e719
+  size_bytes: 122353
+  split: dev
+  duplicate_of: null
+  label_file: tests/corpus/labels/ac42c54e3e06ea9c.yaml
+- filename: Image (55).jpg
+  sha256: 27ae11ecde918ee74a79f95260d100d4c5bcd4d6bec6cbb32e1036d7f37a3fcb
+  size_bytes: 260241
+  split: dev
+  duplicate_of: null
+  label_file: tests/corpus/labels/27ae11ecde918ee7.yaml
+- filename: Image (56).jpg
+  sha256: 9a0dc2d7f01195adb064dbdef7db35f30f85ceabf7e45e158402c7457dd82195
+  size_bytes: 260940
+  split: test
+  duplicate_of: null
+  label_file: tests/corpus/labels/9a0dc2d7f01195ad.yaml
+- filename: Image (57).jpg
+  sha256: 7b49ca56444b56ec78a4327fcfe26f2558b031dbc564c3c8c9f3a3ab356db2d5
+  size_bytes: 256691
+  split: dev
+  duplicate_of: null
+  label_file: tests/corpus/labels/7b49ca56444b56ec.yaml
+- filename: Image (58).jpg
+  sha256: ce03c3208770af320b4363898a21df8c2269b3cd5563e90e1562fc058ef51dbe
+  size_bytes: 246819
+  split: dev
+  duplicate_of: null
+  label_file: tests/corpus/labels/ce03c3208770af32.yaml
+- filename: Image (59).jpg
+  sha256: bc53e5988e8918f3a91dd8138434cca53248d0d10631874b49e10f1814b1332a
+  size_bytes: 157400
+  split: test
+  duplicate_of: null
+  label_file: tests/corpus/labels/bc53e5988e8918f3.yaml
+- filename: Image (60).jpg
+  sha256: 826008b5cfe6ca6ac4d4abf63b27c92385a9b92ff5b75ab12416890dc037d411
+  size_bytes: 191847
+  split: dev
+  duplicate_of: null
+  label_file: tests/corpus/labels/826008b5cfe6ca6a.yaml
+- filename: Image (61).jpg
+  sha256: c3530c64adebe1560014b408e4d4650e5fc90058f0c4773ad69775d451cb87b3
+  size_bytes: 125172
+  split: test
+  duplicate_of: null
+  label_file: tests/corpus/labels/c3530c64adebe156.yaml
+- filename: Image (62).jpg
+  sha256: e6fce8e60bacf4f8c8302f84d832058424fb6fb79bb1fa242d77cfd58bd1167a
+  size_bytes: 194459
+  split: dev
+  duplicate_of: null
+  label_file: tests/corpus/labels/e6fce8e60bacf4f8.yaml
+- filename: Image (63).jpg
+  sha256: f39fd183def616d2daea64cd2e52ae48876cdf89606902c3776e2c98cde15fb2
+  size_bytes: 147930
+  split: dev
+  duplicate_of: null
+  label_file: tests/corpus/labels/f39fd183def616d2.yaml

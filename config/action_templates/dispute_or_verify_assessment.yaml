@@ -1,0 +1,8 @@
+id: dispute_or_verify_assessment
+title: Verify assessment calculation and statutory objection window
+owner_hint: Recipient
+fallback_summary_tpl: "{sender} issued a {doc_label} (ref {reference}, {period}). {amount_summary} Review figures carefully before the {deadline_phrase} window expires."
+steps:
+  - "Compare assessed figures and periods against your submitted filings or meter/billing records."
+  - "Note whether the amount is payable or a refund/credit ({net_direction})."
+  - "If figures differ, prepare a written objection (Einspruch/Widerspruch) citing {reference} before the deadline."

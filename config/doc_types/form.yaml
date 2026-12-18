@@ -1,0 +1,22 @@
+id: form
+label: Generic official form / application sheet
+match:
+  any:
+    - {term: "Formular", w: 3.5}
+    - {term: "Antragsformular", w: 4.0}
+    - {term: "Zutreffendes ankreuzen", w: 4.5}
+    - {term: "[x]", w: 2.5}
+    - {term: "[ ]", w: 2.5}
+    - {term: "Unterschrift", w: 2.5}
+  none:
+    - {term: "Mahnung", w: -2.0}
+required_fields: [sender]
+extract:
+  amounts: []
+  deadlines: []
+validators: []
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: authority_info_line
+guidance: "Printable/fillable official form; verify checked boxes and handwritten entries against the original scan."
+llm_focus: "Summarize checked boxes, completed fields, signature lines, and submission instructions."

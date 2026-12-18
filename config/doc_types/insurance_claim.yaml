@@ -1,0 +1,26 @@
+id: insurance_claim
+label: Insurance claim decision (Schadenregulierung)
+match:
+  any:
+  - term: Schadennummer
+    w: 5.5
+  - term: Schadenfall
+    w: 4.5
+  - term: Schadenregulierung
+    w: 5.5
+  - term: Leistungsabrechnung
+    w: 4.5
+  - term: Erstattungsbetrag
+    w: 4.5
+required_fields:
+- sender
+- insurance_number
+- amount
+validators: []
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: consumer_centre
+guidance: Claim settlement or reimbursement notice; verify covered vs rejected line
+  items.
+llm_focus: Extract claim number, approved payout vs deductible, and any missing receipts
+  requested.

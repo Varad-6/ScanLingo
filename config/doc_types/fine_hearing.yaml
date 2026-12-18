@@ -1,0 +1,29 @@
+id: fine_hearing
+label: Hearing notice in administrative fine proceedings
+aliases: []
+match:
+  any:
+    - {term: "Anhörung im Bußgeldverfahren", w: 5.0}
+    - {term: "Hearing in fine proceedings", w: 5.0}
+    - {term: "Anhörungsbogen", w: 4.5}
+    - {term: "Online-Anhörung", w: 4.0}
+    - {term: "Ordnungswidrigkeit", w: 2.5}
+    - {term: "Festgestellte Geschwindigkeit", w: 2.5}
+    - {term: "Bußgeldstelle", w: 2.0}
+    - {term: "Zentrale Bußgeldstelle", w: 3.0}
+    - {term: "Central Fine Office", w: 3.0}
+    - {term: "OWiG", w: 2.0}
+  none:
+    - {term: "Bußgeldbescheid", w: -2.0}
+    - {term: "Verfahren wird eingestellt", w: -5.0}
+    - {term: "discontinued", w: -5.0}
+required_fields: [offence_date_or_time, vehicle_plate, speed_limit_and_measured, legal_basis_citations, evidence, return_deadline, portal_login]
+extract:
+  amounts: [fine]
+  deadlines: [response_deadline, compliance_deadline]
+validators: [iban_mod97]
+risk_triggers: [administrative_fine]
+action_template: verify_and_respond_hearing
+consult_hint: traffic_lawyer_or_adac
+guidance: "This is an official hearing form (Anhörungsbogen), not yet a final fine notice. Verify mandatory personal details; commenting on the allegation itself is optional."
+llm_focus: "Focus on offence timestamp/location, measured vs permitted values, statutory § citations, and hearing response portal/deadline."

@@ -1,0 +1,263 @@
+version: '1.0'
+terms:
+  Arbeitsvertrag:
+    en: employment contract
+    category: employment_social
+  Arbeitgeber:
+    en: employer
+    category: employment_social
+  Arbeitnehmer:
+    en: employee
+    category: employment_social
+  Betriebsrat:
+    en: works council
+    category: employment_social
+  Personalabteilung:
+    en: human resources department
+    category: employment_social
+  Personalakte:
+    en: personnel file
+    category: employment_social
+  Probezeit:
+    en: probationary employment period
+    category: employment_social
+  Befristeter Arbeitsvertrag:
+    en: fixed-term employment contract
+    category: employment_social
+  Unbefristetes Arbeitsverhältnis:
+    en: permanent employment
+    category: employment_social
+  Vollzeit:
+    en: full-time
+    category: employment_social
+  Teilzeit:
+    en: part-time
+    category: employment_social
+  Minijob:
+    en: marginal employment (538/556 EUR threshold)
+    category: employment_social
+  Arbeitszeit:
+    en: working hours
+    category: employment_social
+  Überstunden:
+    en: overtime hours
+    category: employment_social
+  Urlaubsanspruch:
+    en: annual leave entitlement
+    category: employment_social
+  Resturlaub:
+    en: remaining vacation days
+    category: employment_social
+  Elternzeit:
+    en: parental leave
+    category: employment_social
+  Elterngeld:
+    en: state parental allowance
+    category: employment_social
+  Mutterschutz:
+    en: statutory maternity protection
+    category: employment_social
+  Krankmeldung:
+    en: sick leave notification
+    category: employment_social
+  Arbeitsunfähigkeitsbescheinigung:
+    en: medical certificate of incapacity for work
+    category: employment_social
+  Entgeltfortzahlung:
+    en: continued wage payment during illness
+    category: employment_social
+  Gehaltsabrechnung:
+    en: monthly salary slip
+    category: employment_social
+  Entgeltabrechnung:
+    en: remuneration statement
+    category: employment_social
+  Lohnabrechnung:
+    en: wage statement
+    category: employment_social
+  Bruttoentgelt:
+    en: gross salary
+    category: employment_social
+  Nettoauszahlung:
+    en: net payout
+    category: employment_social
+  Auszahlungsbetrag:
+    en: disbursed net amount
+    category: employment_social
+  Sozialversicherungsbeiträge:
+    en: social security contributions
+    category: employment_social
+  Rentenversicherungsnummer:
+    en: pension insurance number
+    category: employment_social
+  Steuer-ID:
+    en: taxpayer ID
+    category: employment_social
+  Sonderzahlung:
+    en: bonus / special payment
+    category: employment_social
+  Urlaubsgeld:
+    en: holiday bonus
+    category: employment_social
+  Weihnachtsgeld:
+    en: Christmas bonus
+    category: employment_social
+  Abfindung:
+    en: severance pay
+    category: employment_social
+  Kündigungsschutzklage:
+    en: unfair dismissal court claim (3-week deadline)
+    category: employment_social
+  Kündigung des Arbeitsverhältnisses:
+    en: employment termination notice
+    category: employment_social
+  ordentliche Kündigung:
+    en: ordinary termination with notice
+    category: employment_social
+  außerordentliche Kündigung:
+    en: extraordinary / summary termination
+    category: employment_social
+  fristlose Kündigung:
+    en: immediate termination without notice
+    category: employment_social
+  Änderungskündigung:
+    en: termination coupled with modified re-offer
+    category: employment_social
+  Aufhebungsvertrag:
+    en: mutual termination agreement
+    category: employment_social
+  Freistellung:
+    en: garden leave / release from work duties
+    category: employment_social
+  Arbeitszeugnis:
+    en: employment reference letter
+    category: employment_social
+  Zwischenzeugnis:
+    en: interim employment reference
+    category: employment_social
+  Abmahnung:
+    en: formal written workplace warning
+    category: employment_social
+  Pflichtverletzung:
+    en: breach of contractual duty
+    category: employment_social
+  Wiederholungsfall:
+    en: repeat violation
+    category: employment_social
+  Agentur für Arbeit:
+    en: Federal Employment Agency
+    category: employment_social
+  Arbeitslosengeld:
+    en: unemployment insurance benefit (ALG I)
+    category: employment_social
+  Arbeitssuchendmeldung:
+    en: job-seeker registration duty (§ 38 SGB III)
+    category: employment_social
+  Arbeitslosmeldung:
+    en: personal unemployment registration
+    category: employment_social
+  Sperrzeit:
+    en: benefit blocking / suspension period
+    category: employment_social
+  Arbeitsbescheinigung:
+    en: employer earnings certificate for unemployment claim
+    category: employment_social
+  Vermittlungsvorschlag:
+    en: job placement referral
+    category: employment_social
+  Eingliederungsvereinbarung:
+    en: integration/re-employment agreement
+    category: employment_social
+  Bürgergeld:
+    en: Citizen's Benefit basic income support
+    category: employment_social
+  Jobcenter:
+    en: municipal/federal Jobcenter
+    category: employment_social
+  Bedarfsgemeinschaft:
+    en: household benefit unit
+    category: employment_social
+  BG-Nummer:
+    en: Jobcenter benefit unit reference
+    category: employment_social
+  Regelbedarf:
+    en: standard monthly subsistence allowance
+    category: employment_social
+  Kosten der Unterkunft:
+    en: housing & heating allowance (KdU)
+    category: employment_social
+  Bewilligungsbescheid:
+    en: benefit approval decision
+    category: employment_social
+  Änderungsbescheid:
+    en: benefit adjustment notice
+    category: employment_social
+  Aufhebungs- und Erstattungsbescheid:
+    en: benefit revocation and clawback demand
+    category: employment_social
+  Leistungsminderung:
+    en: benefit reduction / sanction
+    category: employment_social
+  Sanktion:
+    en: benefit penalty reduction
+    category: employment_social
+  Weiterbewilligungsantrag:
+    en: renewal application for benefits
+    category: employment_social
+  Kurzarbeitergeld:
+    en: short-time work allowance
+    category: employment_social
+  Insolvenzgeld:
+    en: employer-insolvency wage compensation
+    category: employment_social
+  Kindergeld:
+    en: child benefit
+    category: employment_social
+  Familienkasse:
+    en: Family Benefits Office
+    category: employment_social
+  Kinderzuschlag:
+    en: low-income child supplement
+    category: employment_social
+  Unterhaltsvorschuss:
+    en: advance maintenance payment
+    category: employment_social
+  Deutsche Rentenversicherung:
+    en: German Statutory Pension Insurance
+    category: employment_social
+  Renteninformation:
+    en: annual statutory pension projection
+    category: employment_social
+  Rentenauskunft:
+    en: detailed statutory pension statement
+    category: employment_social
+  Versicherungsverlauf:
+    en: contribution & career history
+    category: employment_social
+  Kontenklärung:
+    en: pension contribution record verification
+    category: employment_social
+  Regelaltersgrenze:
+    en: standard statutory retirement age
+    category: employment_social
+  Erwerbsminderungsrente:
+    en: reduced-earning-capacity / disability pension
+    category: employment_social
+  Hinterbliebenenrente:
+    en: survivor's / widow's pension
+    category: employment_social
+  Entgeltpunkte:
+    en: pension earnings points
+    category: employment_social
+  Wartezeit:
+    en: qualifying insurance years
+    category: employment_social
+  Berufsgenossenschaft:
+    en: statutory occupational accident insurer
+    category: employment_social
+  Arbeitsunfall:
+    en: workplace accident
+    category: employment_social
+  Wegeunfall:
+    en: commuting accident
+    category: employment_social

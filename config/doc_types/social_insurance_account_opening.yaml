@@ -1,0 +1,22 @@
+id: social_insurance_account_opening
+label: Social insurance opening of contribution account
+match:
+  any:
+    - {term: "Eröffnung eines Beitragskontos", w: 6.0}
+    - {term: "opening of a contribution account", w: 6.0}
+    - {term: "opening of contribution account", w: 6.0}
+    - {term: "Beitragskonto wurde eröffnet", w: 5.5}
+    - {term: "Betriebsnummer", w: 3.0}
+    - {term: "Krankenkasse", w: 2.5}
+  none:
+    - {term: "Mahnung", w: -3.0}
+required_fields: [sender, letter_date]
+extract:
+  amounts: []
+  deadlines: []
+validators: []
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: authority_info_line
+guidance: "Confirmation that a statutory social/health insurance contribution account was opened."
+llm_focus: "Note account opening confirmation, assigned insurance/company numbers, and next reporting duties."

@@ -1,0 +1,353 @@
+version: '1.0'
+terms:
+  Abs.:
+    en: paragraph / subsection (Absatz)
+    category: abbreviations
+  i.V.m.:
+    en: in conjunction with (in Verbindung mit)
+    category: abbreviations
+  iVm:
+    en: in conjunction with (in Verbindung mit)
+    category: abbreviations
+  Nr.:
+    en: number / item (Nummer)
+    category: abbreviations
+  Zi.:
+    en: room / office number (Zimmer)
+    category: abbreviations
+  Spl.:
+    en: passenger seats (Sitzplätze)
+    category: abbreviations
+  amtl.:
+    en: official (amtlich)
+    category: abbreviations
+  Az.:
+    en: case reference number (Aktenzeichen)
+    category: abbreviations
+  StNr.:
+    en: tax number (Steuernummer)
+    category: abbreviations
+  IdNr.:
+    en: tax identification number (Steuer-ID)
+    category: abbreviations
+  USt.:
+    en: value-added tax / VAT (Umsatzsteuer)
+    category: abbreviations
+  ESt.:
+    en: income tax (Einkommensteuer)
+    category: abbreviations
+  KSt.:
+    en: corporate tax (Körperschaftsteuer)
+    category: abbreviations
+  GewSt.:
+    en: trade tax (Gewerbesteuer)
+    category: abbreviations
+  Vj.:
+    en: quarter of year (Vierteljahr)
+    category: abbreviations
+  zzgl.:
+    en: plus / excluding (zuzüglich)
+    category: abbreviations
+  inkl.:
+    en: including (inklusive)
+    category: abbreviations
+  mtl.:
+    en: monthly (monatlich)
+    category: abbreviations
+  jährl.:
+    en: annual (jährlich)
+    category: abbreviations
+  ca.:
+    en: approximately (circa)
+    category: abbreviations
+  bzw.:
+    en: or respectively (beziehungsweise)
+    category: abbreviations
+  ggf.:
+    en: if applicable (gegebenenfalls)
+    category: abbreviations
+  u.a.:
+    en: among other things (unter anderem)
+    category: abbreviations
+  vgl.:
+    en: compare / see (vergleiche)
+    category: abbreviations
+  o.Ä.:
+    en: or similar (oder Ähnliches)
+    category: abbreviations
+  z.B.:
+    en: for example (zum Beispiel)
+    category: abbreviations
+  d.h.:
+    en: that is (das heißt)
+    category: abbreviations
+  s.o.:
+    en: see above (siehe oben)
+    category: abbreviations
+  s.u.:
+    en: see below (siehe unten)
+    category: abbreviations
+  Bl.:
+    en: sheet / page (Blatt)
+    category: abbreviations
+  S.:
+    en: page / sentence (Seite / Satz)
+    category: abbreviations
+  Tel.:
+    en: telephone (Telefon)
+    category: abbreviations
+  lt.:
+    en: according to (laut)
+    category: abbreviations
+  v.:
+    en: dated / of (vom)
+    category: abbreviations
+  geb.:
+    en: born / née (geboren)
+    category: abbreviations
+  verh.:
+    en: married (verheiratet)
+    category: abbreviations
+  led.:
+    en: single (ledig)
+    category: abbreviations
+  gem.:
+    en: pursuant to / according to (gemäß)
+    category: abbreviations
+  insbes.:
+    en: in particular (insbesondere)
+    category: abbreviations
+  betr.:
+    en: subject / regarding (betreffend)
+    category: abbreviations
+  evtl.:
+    en: possibly (eventuell)
+    category: abbreviations
+  zzt.:
+    en: currently (zurzeit)
+    category: abbreviations
+  max.:
+    en: maximum (maximal)
+    category: abbreviations
+  mind.:
+    en: at least (mindestens)
+    category: abbreviations
+  p.a.:
+    en: per year (pro Jahr)
+    category: abbreviations
+  e.V.:
+    en: registered association (eingetragener Verein)
+    category: abbreviations
+  GmbH:
+    en: limited liability company (Gesellschaft mit beschränkter Haftung)
+    category: abbreviations
+  UG:
+    en: entrepreneurial limited company (Unternehmergesellschaft)
+    category: abbreviations
+  AG:
+    en: public limited company / local court
+    category: abbreviations
+  KG:
+    en: limited partnership (Kommanditgesellschaft)
+    category: abbreviations
+  OHG:
+    en: general partnership (Offene Handelsgesellschaft)
+    category: abbreviations
+  GbR:
+    en: civil-law partnership (Gesellschaft bürgerlichen Rechts)
+    category: abbreviations
+  Kfz:
+    en: motor vehicle (Kraftfahrzeug)
+    category: abbreviations
+  PKW:
+    en: passenger car (Personenkraftwagen)
+    category: abbreviations
+  LKW:
+    en: heavy goods vehicle / truck (Lastkraftwagen)
+    category: abbreviations
+  HU:
+    en: main technical inspection (Hauptuntersuchung)
+    category: abbreviations
+  AU:
+    en: emissions inspection (Abgasuntersuchung)
+    category: abbreviations
+  eVB:
+    en: electronic insurance confirmation (elektronische Versicherungsbestätigung)
+    category: abbreviations
+  FIN:
+    en: vehicle identification number / VIN (Fahrgestellnummer)
+    category: abbreviations
+  Zul.:
+    en: registration / permissible (Zulassung / zulässig)
+    category: abbreviations
+  FR:
+    en: direction of travel (Fahrtrichtung)
+    category: abbreviations
+  km/h:
+    en: kilometres per hour
+    category: abbreviations
+  BKat:
+    en: traffic fine catalogue (Bußgeldkatalog)
+    category: abbreviations
+  ZPO:
+    en: Code of Civil Procedure (Zivilprozessordnung)
+    category: abbreviations
+  BGB:
+    en: German Civil Code (Bürgerliches Gesetzbuch)
+    category: abbreviations
+  StGB:
+    en: German Criminal Code (Strafgesetzbuch)
+    category: abbreviations
+  VwGO:
+    en: Administrative Court Procedure Act (Verwaltungsgerichtsordnung)
+    category: abbreviations
+  VwVfG:
+    en: Administrative Procedure Act (Verwaltungsverfahrensgesetz)
+    category: abbreviations
+  SGB:
+    en: German Social Code (Sozialgesetzbuch)
+    category: abbreviations
+  AufenthG:
+    en: Residence Act (Aufenthaltsgesetz)
+    category: abbreviations
+  BAföG:
+    en: Federal Training Assistance Act
+    category: abbreviations
+  AGB:
+    en: General Terms and Conditions (Allgemeine Geschäftsbedingungen)
+    category: abbreviations
+  SCHUFA:
+    en: German credit reference bureau
+    category: abbreviations
+  IBAN:
+    en: International Bank Account Number
+    category: abbreviations
+  BIC:
+    en: Bank Identifier Code (SWIFT)
+    category: abbreviations
+  SEPA:
+    en: Single Euro Payments Area
+    category: abbreviations
+  USt-IdNr.:
+    en: VAT identification number
+    category: abbreviations
+  PLZ:
+    en: postal code (Postleitzahl)
+    category: abbreviations
+  Postf.:
+    en: P.O. Box (Postfach)
+    category: abbreviations
+  Zi.-Nr.:
+    en: room number (Zimmernummer)
+    category: abbreviations
+  Aktenz.:
+    en: case reference (Aktenzeichen)
+    category: abbreviations
+  Gesch.-Z.:
+    en: official file reference (Geschäftszeichen)
+    category: abbreviations
+  lfd. Nr.:
+    en: serial number (laufende Nummer)
+    category: abbreviations
+  Pos.:
+    en: line item (Position)
+    category: abbreviations
+  MwSt.:
+    en: value-added tax (Mehrwertsteuer)
+    category: abbreviations
+  Brutto:
+    en: gross amount
+    category: abbreviations
+  Netto:
+    en: net amount
+    category: abbreviations
+  UStG:
+    en: VAT Act (Umsatzsteuergesetz)
+    category: abbreviations
+  EStG:
+    en: Income Tax Act (Einkommensteuergesetz)
+    category: abbreviations
+  KStG:
+    en: Corporate Tax Act (Körperschaftsteuergesetz)
+    category: abbreviations
+  AO:
+    en: General Fiscal Code (Abgabenordnung)
+    category: abbreviations
+  TKG:
+    en: Telecommunications Act (Telekommunikationsgesetz)
+    category: abbreviations
+  RBStV:
+    en: Interstate Broadcasting Fee Treaty
+    category: abbreviations
+  BMG:
+    en: Federal Registration Act (Bundesmeldegesetz)
+    category: abbreviations
+  VVG:
+    en: Insurance Contract Act (Versicherungsvertragsgesetz)
+    category: abbreviations
+  PflVG:
+    en: Compulsory Motor Insurance Act
+    category: abbreviations
+  KSchG:
+    en: Unfair Dismissal Protection Act
+    category: abbreviations
+  BetrVG:
+    en: Works Constitution Act
+    category: abbreviations
+  MuSchG:
+    en: Maternity Protection Act
+    category: abbreviations
+  TzBfG:
+    en: Part-Time and Fixed-Term Employment Act
+    category: abbreviations
+  WoGG:
+    en: Housing Benefit Act
+    category: abbreviations
+  BEEG:
+    en: Parental Allowance Act
+    category: abbreviations
+  StAG:
+    en: Nationality Act
+    category: abbreviations
+  AsylG:
+    en: Asylum Act
+    category: abbreviations
+  KfzStG:
+    en: Motor Vehicle Tax Act
+    category: abbreviations
+  ZollVG:
+    en: Customs Administration Act
+    category: abbreviations
+  FeV:
+    en: Driving Licence Ordinance
+    category: abbreviations
+  FZV:
+    en: Vehicle Registration Ordinance
+    category: abbreviations
+  Gewerbe:
+    en: commercial trade
+    category: abbreviations
+  HGB:
+    en: German Commercial Code
+    category: abbreviations
+  GewO:
+    en: Trade Regulation Act
+    category: abbreviations
+  UWG:
+    en: Unfair Competition Act
+    category: abbreviations
+  DSGVO:
+    en: GDPR (General Data Protection Regulation)
+    category: abbreviations
+  ELSTER:
+    en: German official electronic tax portal
+    category: abbreviations
+  eAT:
+    en: electronic residence permit card
+    category: abbreviations
+  BG-Nr.:
+    en: Jobcenter benefit unit number
+    category: abbreviations
+  AZR:
+    en: Central Register of Foreigners
+    category: abbreviations

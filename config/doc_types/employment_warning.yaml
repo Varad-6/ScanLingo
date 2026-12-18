@@ -1,0 +1,30 @@
+id: employment_warning
+label: Employer formal warning letter (Abmahnung)
+match:
+  any:
+  - term: Abmahnung
+    w: 5.5
+  - term: arbeitsvertragliche Pflichtverletzung
+    w: 5.0
+  - term: Personalakte
+    w: 4.0
+  - term: Wiederholungsfall
+    w: 4.0
+  none:
+  - term: Urheberrecht
+    w: -3.0
+  - term: Mietverhältnis
+    w: -3.0
+required_fields:
+- sender
+- recipient
+- letter_date
+validators: []
+risk_triggers:
+- termination_or_eviction
+action_template: review_employment_termination
+consult_hint: employment_lawyer_or_works_council
+guidance: Written workplace warning; consider submitting a factual written counter-statement
+  (Gegendarstellung).
+llm_focus: Describe alleged breach, warning of termination on recurrence, and response
+  options.

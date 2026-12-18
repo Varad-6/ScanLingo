@@ -1,0 +1,26 @@
+id: immigration_appointment
+label: Immigration appointment invitation (Termin Ausländerbehörde)
+match:
+  any:
+  - term: Ausländerbehörde
+    w: 3.0
+  - term: Vorsprache
+    w: 4.5
+  - term: Terminvereinbarung
+    w: 4.0
+  - term: persönlich vorzusprechen
+    w: 4.5
+  - term: Abnahme der Fingerabdrücke
+    w: 4.0
+required_fields:
+- sender
+- appointment
+- aktenzeichen
+validators: []
+risk_triggers: []
+action_template: respond_immigration_appointment
+consult_hint: immigration_counsel_or_advisor
+guidance: Mandatory in-person immigration appointment; check checklist of original
+  certificates/pay stubs to bring.
+llm_focus: Extract exact appointment date, time, room, and full checklist of required
+  documents.

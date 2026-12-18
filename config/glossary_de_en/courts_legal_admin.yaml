@@ -1,0 +1,434 @@
+version: '1.0'
+terms:
+  Amtsgericht:
+    en: Local Court
+    category: courts_legal_admin
+  Landgericht:
+    en: Regional Court
+    category: courts_legal_admin
+  Oberlandesgericht:
+    en: Higher Regional Court
+    category: courts_legal_admin
+  Verwaltungsgericht:
+    en: Administrative Court
+    category: courts_legal_admin
+  Arbeitsgericht:
+    en: Labour Court
+    category: courts_legal_admin
+  Sozialgericht:
+    en: Social Court
+    category: courts_legal_admin
+  Mahngericht:
+    en: Central Dunning Court
+    category: courts_legal_admin
+  Gerichtsvollzieher:
+    en: court bailiff / enforcement officer
+    category: courts_legal_admin
+  Gerichtskasse:
+    en: court treasury
+    category: courts_legal_admin
+  Gerichtskosten:
+    en: court fees
+    category: courts_legal_admin
+  Prozesskostenhilfe:
+    en: legal aid
+    category: courts_legal_admin
+  Beratungshilfe:
+    en: pre-litigation legal advice aid
+    category: courts_legal_admin
+  Ladung:
+    en: court summons
+    category: courts_legal_admin
+  Ladung zum Termin:
+    en: summons to hearing
+    category: courts_legal_admin
+  persönliches Erscheinen:
+    en: mandatory personal appearance
+    category: courts_legal_admin
+  Sitzungssaal:
+    en: courtroom
+    category: courts_legal_admin
+  mündliche Verhandlung:
+    en: oral court hearing
+    category: courts_legal_admin
+  Gütetermin:
+    en: conciliation hearing
+    category: courts_legal_admin
+  Hauptverhandlung:
+    en: main trial / hearing
+    category: courts_legal_admin
+  Beschluss:
+    en: court order / resolution
+    category: courts_legal_admin
+  Urteil:
+    en: court judgment
+    category: courts_legal_admin
+  Versäumnisurteil:
+    en: default judgment
+    category: courts_legal_admin
+  Anerkenntnisurteil:
+    en: judgment by acknowledgment
+    category: courts_legal_admin
+  Vergleich:
+    en: court settlement
+    category: courts_legal_admin
+  Mahnbescheid:
+    en: judicial dunning order (2-week objection window)
+    category: courts_legal_admin
+  Vollstreckungsbescheid:
+    en: judicial enforcement order
+    category: courts_legal_admin
+  Vollstreckungstitel:
+    en: enforceable legal title
+    category: courts_legal_admin
+  Vollstreckungsklausel:
+    en: enforceability clause
+    category: courts_legal_admin
+  Zwangsvollstreckung:
+    en: compulsory enforcement / execution
+    category: courts_legal_admin
+  Pfändung:
+    en: seizure / garnishment
+    category: courts_legal_admin
+  Lohnpfändung:
+    en: wage garnishment
+    category: courts_legal_admin
+  Kontopfändung:
+    en: bank account garnishment
+    category: courts_legal_admin
+  Pfändungs- und Überweisungsbeschluss:
+    en: attachment and transfer order
+    category: courts_legal_admin
+  Vermögensauskunft:
+    en: sworn statement of assets
+    category: courts_legal_admin
+  Schuldnerverzeichnis:
+    en: official debtor register
+    category: courts_legal_admin
+  Eidesstattliche Versicherung:
+    en: sworn affidavit / declaration in lieu of oath
+    category: courts_legal_admin
+  Zwangsvollstreckungsauftrag:
+    en: bailiff execution mandate
+    category: courts_legal_admin
+  Gütliche Erledigung:
+    en: amicable installment settlement
+    category: courts_legal_admin
+  Verhaftungsauftrag:
+    en: bailiff arrest order for refusal of asset disclosure
+    category: courts_legal_admin
+  Insolvenzverfahren:
+    en: insolvency proceedings
+    category: courts_legal_admin
+  Restschuldbefreiung:
+    en: discharge of residual debt
+    category: courts_legal_admin
+  Insolvenzverwalter:
+    en: insolvency administrator
+    category: courts_legal_admin
+  Inkasso:
+    en: debt collection agency
+    category: courts_legal_admin
+  Inkassobüro:
+    en: debt collection office
+    category: courts_legal_admin
+  Inkassokosten:
+    en: collection agency fees
+    category: courts_legal_admin
+  Forderungsaufstellung:
+    en: itemized statement of claim
+    category: courts_legal_admin
+  Abtretung:
+    en: assignment of claim
+    category: courts_legal_admin
+  Abtretungsurkunde:
+    en: deed of assignment
+    category: courts_legal_admin
+  Gläubiger:
+    en: creditor
+    category: courts_legal_admin
+  Schuldner:
+    en: debtor
+    category: courts_legal_admin
+  Vollmacht:
+    en: power of attorney
+    category: courts_legal_admin
+  Prozessbevollmächtigter:
+    en: authorized legal counsel
+    category: courts_legal_admin
+  Rechtsanwalt:
+    en: attorney-at-law
+    category: courts_legal_admin
+  Fachanwalt:
+    en: certified specialist lawyer
+    category: courts_legal_admin
+  Notar:
+    en: civil-law notary
+    category: courts_legal_admin
+  Kläger:
+    en: claimant / plaintiff
+    category: courts_legal_admin
+  Beklagter:
+    en: defendant
+    category: courts_legal_admin
+  Antragsteller:
+    en: applicant
+    category: courts_legal_admin
+  Antragsgegner:
+    en: respondent
+    category: courts_legal_admin
+  Beschwerdeführer:
+    en: appellant / complainant
+    category: courts_legal_admin
+  Beschuldigter:
+    en: accused (criminal procedure)
+    category: courts_legal_admin
+  Betroffener:
+    en: person concerned (administrative procedure)
+    category: courts_legal_admin
+  Zeuge:
+    en: witness
+    category: courts_legal_admin
+  Sachverständiger:
+    en: court-appointed expert
+    category: courts_legal_admin
+  Dolmetscher:
+    en: interpreter
+    category: courts_legal_admin
+  Rechtsbehelfsbelehrung:
+    en: notice of right to appeal
+    category: courts_legal_admin
+  Rechtsmittelbelehrung:
+    en: notice of legal appellate remedies
+    category: courts_legal_admin
+  Widerspruch:
+    en: administrative objection
+    category: courts_legal_admin
+  Widerspruchsbescheid:
+    en: administrative objection ruling
+    category: courts_legal_admin
+  Einspruch:
+    en: formal objection / protest
+    category: courts_legal_admin
+  Berufung:
+    en: first appeal on facts and law
+    category: courts_legal_admin
+  Revision:
+    en: appeal on points of law
+    category: courts_legal_admin
+  Sofortige Beschwerde:
+    en: immediate interlocutory appeal
+    category: courts_legal_admin
+  Rechtskraftvermerk:
+    en: certification of legal finality
+    category: courts_legal_admin
+  Notfrist:
+    en: statutory non-extendable deadline
+    category: courts_legal_admin
+  Ausschlussfrist:
+    en: statutory preclusive deadline
+    category: courts_legal_admin
+  Fristsetzung:
+    en: setting a formal deadline
+    category: courts_legal_admin
+  Fristablauf:
+    en: expiry of deadline
+    category: courts_legal_admin
+  Wiedereinsetzung in den vorigen Stand:
+    en: reinstatement after missed deadline
+    category: courts_legal_admin
+  Zustellung:
+    en: formal legal service
+    category: courts_legal_admin
+  Postzustellungsurkunde:
+    en: yellow-envelope formal service record
+    category: courts_legal_admin
+  Einschreiben:
+    en: registered mail
+    category: courts_legal_admin
+  Einwurfeinschreiben:
+    en: letterbox registered mail
+    category: courts_legal_admin
+  Einschreiben mit Rückschein:
+    en: registered mail with return receipt
+    category: courts_legal_admin
+  Zugang:
+    en: receipt of letter
+    category: courts_legal_admin
+  Bekanntgabe:
+    en: official notification date
+    category: courts_legal_admin
+  Drei-Tages-Fiktion:
+    en: statutory 3-day postal delivery presumption
+    category: courts_legal_admin
+  Anhörung:
+    en: formal hearing / opportunity to respond
+    category: courts_legal_admin
+  Stellungnahme:
+    en: written statement / comment
+    category: courts_legal_admin
+  Stellung nehmen:
+    en: to comment / respond
+    category: courts_legal_admin
+  Gegendarstellung:
+    en: counter-statement
+    category: courts_legal_admin
+  Bescheid:
+    en: official administrative decision
+    category: courts_legal_admin
+  Verwaltungsakt:
+    en: formal administrative act
+    category: courts_legal_admin
+  Rücknahme:
+    en: withdrawal / revocation of act
+    category: courts_legal_admin
+  Widerruf:
+    en: revocation / cancellation
+    category: courts_legal_admin
+  Nichtigkeit:
+    en: legal nullity / invalidity
+    category: courts_legal_admin
+  Aufhebung:
+    en: annulment / setting aside
+    category: courts_legal_admin
+  Verjährung:
+    en: statute of limitations / expiry
+    category: courts_legal_admin
+  Hemmung der Verjährung:
+    en: suspension of limitation period
+    category: courts_legal_admin
+  Unterbrechung:
+    en: interruption
+    category: courts_legal_admin
+  Schadensersatz:
+    en: damages / compensation
+    category: courts_legal_admin
+  Unterlassungserklärung:
+    en: cease-and-desist undertaking
+    category: courts_legal_admin
+  Abmahnung:
+    en: formal warning / cease-and-desist letter
+    category: courts_legal_admin
+  Vertragsstrafe:
+    en: contractual penalty
+    category: courts_legal_admin
+  Geldstrafe:
+    en: criminal fine
+    category: courts_legal_admin
+  Strafanzeige:
+    en: criminal complaint filed with police/prosecutor
+    category: courts_legal_admin
+  Strafbefehl:
+    en: summary criminal penalty order
+    category: courts_legal_admin
+  Staatsanwaltschaft:
+    en: Public Prosecutor's Office
+    category: courts_legal_admin
+  Ermittlungsverfahren:
+    en: criminal investigation proceedings
+    category: courts_legal_admin
+  Einstellung des Verfahrens:
+    en: discontinuance / dismissal of proceedings
+    category: courts_legal_admin
+  Ordnungsgeld:
+    en: disciplinary / coercive court fine
+    category: courts_legal_admin
+  Ordnungshaft:
+    en: coercive court detention
+    category: courts_legal_admin
+  Streitwert:
+    en: amount in dispute
+    category: courts_legal_admin
+  Gebührenbescheid:
+    en: official fee assessment
+    category: courts_legal_admin
+  Amtshilfe:
+    en: inter-agency administrative assistance
+    category: courts_legal_admin
+  Aktenzeichen:
+    en: case file reference number
+    category: courts_legal_admin
+  Geschäftszeichen:
+    en: official reference number
+    category: courts_legal_admin
+  Mitwirkungspflicht:
+    en: statutory duty to cooperate
+    category: courts_legal_admin
+  Glaubhaftmachung:
+    en: prima facie substantiation
+    category: courts_legal_admin
+  Nachweis:
+    en: proof / documentary evidence
+    category: courts_legal_admin
+  Beweislast:
+    en: burden of proof
+    category: courts_legal_admin
+  Anlagen:
+    en: enclosures / attachments
+    category: courts_legal_admin
+  Beglaubigte Kopie:
+    en: certified copy
+    category: courts_legal_admin
+  Originalvorlage:
+    en: presentation of original documents
+    category: courts_legal_admin
+  Unterschrift:
+    en: signature
+    category: courts_legal_admin
+  Dienstsiegel:
+    en: official authority seal
+    category: courts_legal_admin
+  Landratsamt:
+    en: District Office (Landratsamt)
+    category: courts_legal_admin
+  Stadtverwaltung:
+    en: City Administration
+    category: courts_legal_admin
+  Kreisverwaltung:
+    en: District Administration
+    category: courts_legal_admin
+  Gemeindeverwaltung:
+    en: Municipal Administration
+    category: courts_legal_admin
+  Bezirksamt:
+    en: Borough Office
+    category: courts_legal_admin
+  Rechtsamt:
+    en: Legal Department
+    category: courts_legal_admin
+  Ordnungsgemäß:
+    en: duly / in proper form
+    category: courts_legal_admin
+  Verpflichtet:
+    en: legally obliged
+    category: courts_legal_admin
+  Zulässig:
+    en: admissible / permitted
+    category: courts_legal_admin
+  Unzulässig:
+    en: inadmissible / not permitted
+    category: courts_legal_admin
+  Gegenstandslos:
+    en: moot / void
+    category: courts_legal_admin
+  Unverzüglich:
+    en: without undue delay
+    category: courts_legal_admin
+  Umgehend:
+    en: immediately / promptly
+    category: courts_legal_admin
+  Vorsorglich:
+    en: as a precautionary measure
+    category: courts_legal_admin
+  Ausdrücklich:
+    en: explicitly
+    category: courts_legal_admin
+  Vorbehaltlich:
+    en: subject to
+    category: courts_legal_admin
+  Rückwirkung:
+    en: retroactive effect
+    category: courts_legal_admin
+  Unbeschadet:
+    en: without prejudice to
+    category: courts_legal_admin

@@ -1,0 +1,23 @@
+id: residence_deregistration
+label: Residence deregistration (Abmeldung / Wohnungsabmeldung)
+match:
+  any:
+  - term: Abmeldebestätigung
+    w: 5.5
+  - term: Abmeldung einer Wohnung
+    w: 5.5
+  - term: Abmeldung ins Ausland
+    w: 5.5
+  - term: Abmeldedatum
+    w: 4.0
+required_fields:
+- sender
+- recipient
+- effective_date
+validators: []
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: none
+guidance: Address deregistration record; useful for cancelling broadcasting fees,
+  utilities, and insurances when leaving Germany.
+llm_focus: Verify deregistration date and destination details.

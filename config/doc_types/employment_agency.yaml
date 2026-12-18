@@ -1,0 +1,26 @@
+id: employment_agency
+label: Federal Employment Agency notice (Arbeitsagentur Bescheid / Sperrzeit)
+match:
+  any:
+  - term: Agentur für Arbeit
+    w: 5.0
+  - term: Arbeitslosengeld
+    w: 4.5
+  - term: Sperrzeit
+    w: 4.5
+  - term: Bewilligungsbescheid
+    w: 3.5
+  - term: SGB III
+    w: 3.5
+required_fields:
+- sender
+- customer_numbers
+- objection_deadline
+validators: []
+risk_triggers: []
+action_template: dispute_or_verify_assessment
+consult_hint: employment_lawyer_or_works_council
+guidance: Unemployment benefit or blocking-period decision; check benefit amount and
+  1-month Widerspruch deadline.
+llm_focus: Extract daily/monthly benefit rate, approval period, or blocking-period
+  reasoning.

@@ -1,0 +1,26 @@
+id: insurance_policy_notice
+label: Insurance policy / premium notice (Versicherungspolice)
+match:
+  any:
+  - term: Versicherungsschein
+    w: 5.0
+  - term: Nachtrag zum Versicherungsschein
+    w: 5.5
+  - term: Versicherungspolice
+    w: 5.0
+  - term: Beitragsrechnung
+    w: 4.0
+  - term: VVG
+    w: 3.0
+required_fields:
+- sender
+- insurance_number
+- amount_due
+validators: []
+risk_triggers: []
+action_template: check_utility_or_housing_notice
+consult_hint: none
+guidance: Insurance policy issuance, amendment, or annual premium notice; check special
+  cancellation right on premium hikes.
+llm_focus: State policy number, coverage type, annual/monthly premium, and effective
+  dates.

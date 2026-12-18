@@ -1,0 +1,30 @@
+id: employment_termination
+label: Employment termination notice (Kündigung Arbeitsvertrag)
+match:
+  any:
+  - term: Kündigung des Arbeitsverhältnisses
+    w: 6.0
+  - term: ordentliche Kündigung
+    w: 5.0
+  - term: fristlose Kündigung
+    w: 5.5
+  - term: Arbeitsverhältnis
+    w: 3.5
+  - term: Arbeitssuchendmeldung
+    w: 4.0
+  - term: Kündigungsschutzklage
+    w: 4.5
+required_fields:
+- sender
+- recipient
+- effective_date
+- compliance_deadline
+validators: []
+risk_triggers:
+- termination_or_eviction
+action_template: review_employment_termination
+consult_hint: employment_lawyer_or_works_council
+guidance: Formal termination notice; register with Agentur für Arbeit promptly and
+  note the 3-week KSchG § 4 window.
+llm_focus: Extract termination effective date, type (ordinary vs summary), severance
+  mention, and agency registration hint.

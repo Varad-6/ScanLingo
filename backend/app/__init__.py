@@ -1,0 +1,1 @@
+"""ScanLingo FastAPI backend package."""

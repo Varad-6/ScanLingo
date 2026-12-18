@@ -1,0 +1,8 @@
+id: check_utility_or_housing_notice
+title: Verify readings, lease terms, and adjustment calculation
+owner_hint: Tenant / Customer
+fallback_summary_tpl: "{sender} issued a {doc_label}. {amount_summary} Check meter readings, allocation keys, and stated response deadline ({deadline_phrase})."
+steps:
+  - "Compare stated meter readings or annual breakdown against your records."
+  - "Check whether an adjustment/payment or credit/refund applies ({net_direction})."
+  - "Update standing transfer orders (Dauerauftrag) only if new installment amounts are confirmed."

@@ -1,0 +1,35 @@
+{
+  "doc_type": "tax_reminder",
+  "sender": "Finanzamt Heidelberg",
+  "recipient": "Balaram Prasad Pattanaik",
+  "recipient_address": "Zum Mainzern 5, 69190 Walldorf",
+  "steuernummer": "32326/00850",
+  "tax_type": "Umsatzsteuer",
+  "period": "2. Vj. 2025",
+  "due_date_iso": "2025-11-27",
+  "statement_date_iso": "2025-12-08",
+  "tax_amount_eur": 940.5,
+  "late_fee_eur": 9.0,
+  "total_amount_eur": 949.5,
+  "late_fee_check_passed": true,
+  "payment_reference": "3293260085016",
+  "creditor_id": "DE20FA000000031231",
+  "relative_deadline": "innerhalb einer Woche",
+  "ibans": [
+    {
+      "iban": "DE50660000000067001510",
+      "bic": "MARKDEF1660",
+      "bank": "Bundesbank Fil. Karlsruhe"
+    },
+    {
+      "iban": "DE30600501017421500168",
+      "bic": "SOLADEST600",
+      "bank": "LBBW/BW-Bank Stuttgart"
+    }
+  ],
+  "urls": [
+    "https://kontakt.fv-bwl.de",
+    "https://www.fa-heidelberg.de"
+  ],
+  "statement_date_not_deadline": true
+}

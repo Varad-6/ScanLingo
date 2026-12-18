@@ -1,0 +1,25 @@
+id: credit_bureau_schufa
+label: Credit bureau report/warning (SCHUFA / Auskunftei)
+match:
+  any:
+  - term: SCHUFA
+    w: 5.5
+  - term: Datenkopie
+    w: 4.0
+  - term: Negativeintrag
+    w: 5.0
+  - term: Creditreform
+    w: 4.5
+  - term: Basisscore
+    w: 4.5
+required_fields:
+- sender
+- letter_date
+validators: []
+risk_triggers:
+- collection_agency
+action_template: dispute_or_verify_assessment
+consult_hint: consumer_centre_or_debt_counsel
+guidance: Credit bureau disclosure or warning of negative entry; verify accuracy and
+  dispute incorrect items promptly.
+llm_focus: Summarize score/entry details and any dispute/correction option.

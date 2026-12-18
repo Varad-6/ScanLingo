@@ -1,0 +1,26 @@
+id: education_bafoeg
+label: University / BAföG / school letter (Immatrikulation / BAföG)
+match:
+  any:
+  - term: BAföG
+    w: 5.5
+  - term: Immatrikulation
+    w: 5.5
+  - term: Studienbescheinigung
+    w: 5.5
+  - term: Semesterbeitrag
+    w: 5.0
+  - term: Studierendenwerk
+    w: 5.0
+  - term: Exmatrikulation
+    w: 5.0
+required_fields:
+- sender
+- compliance_deadline
+validators: []
+risk_triggers: []
+action_template: verify_and_respond_hearing
+consult_hint: none
+guidance: University enrollment, BAföG funding, or semester fee notice; remit semester
+  fees before re-registration cutoff.
+llm_focus: Identify student/grant ID, semester deadline, and any requested transcripts.

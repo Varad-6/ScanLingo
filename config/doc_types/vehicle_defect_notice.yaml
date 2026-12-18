@@ -1,0 +1,26 @@
+id: vehicle_defect_notice
+label: Vehicle defects notice / inspection proof demand (Mängelmeldung Kfz)
+match:
+  any:
+    - {term: "Mängelmeldung", w: 6.0}
+    - {term: "Mängelkarte", w: 6.0}
+    - {term: "festgestellte Mängel", w: 5.0}
+    - {term: "Mängelbeseitigung", w: 5.5}
+    - {term: "vehicle defects", w: 5.5}
+    - {term: "defects notice", w: 5.5}
+    - {term: "rectify", w: 2.5}
+    - {term: "Prüfstelle", w: 3.0}
+    - {term: "Fachwerkstatt", w: 3.0}
+    - {term: "Nachweis der Mängelbeseitigung", w: 5.5}
+  none:
+    - {term: "Haftpflichtversicherung", w: -2.0}
+required_fields: [sender, vehicle_plate, compliance_deadline]
+extract:
+  amounts: [fee]
+  deadlines: [compliance_deadline]
+validators: []
+risk_triggers: [compulsory_deregistration, administrative_fine]
+action_template: prove_or_comply_alternatives
+consult_hint: authority_info_line
+guidance: "Vehicle defect rectification notice (Mängelbericht). Submit proof of repair via police station, recognized technical inspection body, or certified workshop by the stated deadline."
+llm_focus: "Extract defects noted, proof deadline, acceptable inspection options, and consequence if overdue."

@@ -1,0 +1,31 @@
+id: broadcasting_fee
+label: Public broadcasting fee notice (Rundfunkbeitrag / Beitragsservice)
+match:
+  any:
+  - term: Rundfunkbeitrag
+    w: 5.5
+  - term: Beitragsservice
+    w: 5.5
+  - term: Beitragsnummer
+    w: 5.0
+  - term: ARD ZDF Deutschlandradio
+    w: 5.5
+  - term: Festsetzungsbescheid
+    w: 4.0
+  - term: RBStV
+    w: 4.0
+required_fields:
+- sender
+- amount_due
+- payment_due
+- iban
+validators:
+- iban_mod97
+risk_triggers:
+- enforcement
+- additional_fees
+action_template: pay_by_deadline_with_reference
+consult_hint: authority_info_line
+guidance: Broadcasting fee statement or enforcement decision; quote the 9-digit Beitragsnummer
+  on transfer or file exemption proof.
+llm_focus: Extract Beitragsnummer, quarterly/overdue total, and payment reference.

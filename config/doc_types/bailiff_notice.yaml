@@ -1,0 +1,27 @@
+id: bailiff_notice
+label: Bailiff notice (Gerichtsvollzieher)
+match:
+  any:
+  - term: Gerichtsvollzieher
+    w: 6.0
+  - term: Vermögensauskunft
+    w: 5.5
+  - term: Zwangsvollstreckungsauftrag
+    w: 5.5
+  - term: Gütliche Erledigung
+    w: 4.5
+required_fields:
+- sender
+- aktenzeichen
+- appointment
+- total_amount
+validators: []
+risk_triggers:
+- enforcement
+- collection_agency
+action_template: respond_immigration_appointment
+consult_hint: consumer_centre_or_debt_counsel
+guidance: Bailiff summons (Vermögensauskunft/payment); non-attendance risks arrest
+  warrant/Schufa entry — contact bailiff before the appointment.
+llm_focus: Extract bailiff appointment date/location, case ID, and total enforcement
+  claim.

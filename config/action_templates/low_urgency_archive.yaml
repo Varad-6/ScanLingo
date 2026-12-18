@@ -1,0 +1,7 @@
+id: low_urgency_archive
+title: Informational or marketing notice — review and archive
+owner_hint: Recipient
+fallback_summary_tpl: "{sender} sent an informational/promotional {doc_label}. No immediate statutory obligation detected."
+steps:
+  - "Confirm whether any active contract or consent applies."
+  - "Archive or discard; no urgent payment or statutory response is indicated."

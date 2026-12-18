@@ -1,0 +1,36 @@
+id: utility_bill
+label: Electricity/Gas/Water utility bill (Strom/Gas/Wasser)
+match:
+  any:
+  - term: Stadtwerke
+    w: 4.0
+  - term: Stromabrechnung
+    w: 5.0
+  - term: Gasabrechnung
+    w: 5.0
+  - term: Wasserabrechnung
+    w: 5.0
+  - term: Zählernummer
+    w: 4.0
+  - term: Zählerstand
+    w: 4.0
+  - term: Abschlagsplan
+    w: 4.0
+  - term: kWh
+    w: 2.5
+required_fields:
+- sender
+- meter_number
+- amount
+- payment_due
+validators:
+- iban_mod97
+risk_triggers:
+- service_suspension
+- additional_fees
+action_template: check_utility_or_housing_notice
+consult_hint: consumer_centre
+guidance: Energy/water consumption bill or installment update; verify meter reading
+  and note whether balance is a credit or payment.
+llm_focus: Extract meter number, consumption kWh/m3, back-payment vs Guthaben, and
+  future monthly Abschlag.

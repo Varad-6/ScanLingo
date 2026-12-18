@@ -1,0 +1,27 @@
+id: employment_contract_payroll
+label: Employment contract / payslip (Arbeitsvertrag / Gehaltsabrechnung)
+match:
+  any:
+  - term: Gehaltsabrechnung
+    w: 5.5
+  - term: Entgeltabrechnung
+    w: 5.5
+  - term: Lohnabrechnung
+    w: 5.5
+  - term: Arbeitsvertrag
+    w: 5.0
+  - term: Bruttoentgelt
+    w: 4.0
+  - term: Auszahlungsbetrag
+    w: 3.5
+required_fields:
+- sender
+- recipient
+- amount
+validators: []
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: none
+guidance: Payroll statement or employment agreement; verify tax class, social deductions,
+  and net payout.
+llm_focus: Summarize gross pay, deductions, net payout, and period.

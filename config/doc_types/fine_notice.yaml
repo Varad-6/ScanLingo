@@ -1,0 +1,37 @@
+id: fine_notice
+label: Administrative fine notice (Bußgeldbescheid)
+match:
+  any:
+  - term: Bußgeldbescheid
+    w: 5.5
+  - term: Geldbuße
+    w: 3.5
+  - term: Gebühren und Auslagen
+    w: 3.5
+  - term: Einspruch innerhalb von zwei Wochen
+    w: 4.0
+  - term: Rechtskraft
+    w: 2.5
+  none:
+  - term: Anhörung im Bußgeldverfahren
+    w: -3.0
+  - term: Verwarnungsgeld
+    w: -2.0
+required_fields:
+- sender
+- aktenzeichen
+- total_amount
+- objection_deadline
+- iban
+validators:
+- sum_of_parts_equals_total
+- iban_mod97
+risk_triggers:
+- administrative_fine
+- enforcement
+action_template: pay_by_deadline_with_reference
+consult_hint: traffic_lawyer_or_adac
+guidance: Enforceable fine notice (Bußgeldbescheid). Remit exact fine + administrative
+  fees or file written Einspruch within 2 weeks.
+llm_focus: Extract fine vs administrative fees/expenses, points/driving ban if mentioned,
+  and 2-week objection notice.

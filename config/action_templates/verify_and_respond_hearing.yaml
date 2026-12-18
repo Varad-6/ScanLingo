@@ -1,0 +1,7 @@
+id: verify_and_respond_hearing
+title: "Verify mandatory personal details and decide whether to comment on the allegation"
+owner_hint: "Driver / Keeper"
+fallback_summary_tpl: "{sender} issued a hearing notice (ref {reference}) regarding {subject_ref}. Mandatory personal details must be verified/returned {relative_deadline}; commenting on the allegation is optional."
+steps:
+  - "Check and correct personal identity fields on the form or official online portal."
+  - "Optionally submit a written statement regarding the allegation, or seek traffic counsel first."

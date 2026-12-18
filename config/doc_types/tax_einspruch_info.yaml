@@ -1,0 +1,25 @@
+id: tax_einspruch_info
+label: Tax objection decision/info (Einspruchsentscheidung)
+match:
+  any:
+  - term: Einspruchsentscheidung
+    w: 5.0
+  - term: Ihr Einspruch vom
+    w: 4.5
+  - term: Abhilfebescheid
+    w: 4.5
+  - term: Verböserung
+    w: 3.5
+required_fields:
+- sender
+- steuernummer
+- objection_deadline
+validators: []
+risk_triggers:
+- additional_fees
+action_template: dispute_or_verify_assessment
+consult_hint: tax_advisor_or_consumer_centre
+guidance: Status or decision regarding a tax objection; note court appeal (Klage Finanzgericht)
+  time limit.
+llm_focus: Summarize whether the objection succeeded partially/fully and state any
+  court appeal window.

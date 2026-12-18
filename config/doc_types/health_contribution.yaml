@@ -1,0 +1,33 @@
+id: health_contribution
+label: Health insurance contribution notice (Beitragsbescheid Krankenkasse)
+match:
+  any:
+  - term: Krankenkasse
+    w: 4.0
+  - term: Beitragsbescheid
+    w: 5.0
+  - term: Krankenversicherung
+    w: 3.5
+  - term: Pflegeversicherung
+    w: 3.0
+  - term: Zusatzbeitrag
+    w: 3.5
+  - term: SGB V
+    w: 3.0
+  none:
+  - term: Mahnung
+    w: -2.5
+required_fields:
+- sender
+- insurance_number
+- amount_due
+- period
+validators: []
+risk_triggers:
+- additional_fees
+action_template: dispute_or_verify_assessment
+consult_hint: authority_info_line
+guidance: Monthly/retroactive health and long-term care contribution assessment; check
+  income assumptions used.
+llm_focus: State contribution rate, assessed income basis, monthly total, and Widerspruch
+  deadline.

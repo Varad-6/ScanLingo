@@ -1,0 +1,27 @@
+id: loan_termination
+label: Loan arrears or credit termination (Kreditkündigung / Darlehen)
+match:
+  any:
+  - term: Kreditkündigung
+    w: 6.0
+  - term: Darlehensvertrag
+    w: 4.5
+  - term: Gesamtfälligstellung
+    w: 5.5
+  - term: Ratenrückstand
+    w: 5.0
+  - term: § 498 BGB
+    w: 5.0
+required_fields:
+- sender
+- total_amount
+- compliance_deadline
+validators: []
+risk_triggers:
+- collection_agency
+- additional_fees
+action_template: pay_by_deadline_with_reference
+consult_hint: consumer_centre_or_debt_counsel
+guidance: Critical loan default or termination warning (§ 498 BGB); paying arrears
+  within 2 weeks may cure termination risk.
+llm_focus: Extract overdue arrears vs total loan acceleration warning and cure deadline.

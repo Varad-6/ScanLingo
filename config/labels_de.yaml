@@ -1,0 +1,56 @@
+version: "1.0"
+canonical_labels:
+  sender: ["Absender", "Behörde", "Aussteller"]
+  office: ["Amt", "Abteilung", "Sachgebiet", "Fachbereich", "Dienststelle"]
+  office_address: ["Dienstgebäude", "Hausanschrift", "Besucheradresse", "Standort"]
+  return_address: ["Postanschrift", "Rücksendeadresse"]
+  recipient: ["Empfänger", "Adressat", "Kunde", "Beitragszahler"]
+  contact_person: ["Auskunft erteilt", "Bearbeiter/in", "Bearbeiterin", "Bearbeiter/lin", "Bearbeiter", "Sachbearbeiter/in", "Sachbearbeiter", "Ansprechpartner/in", "Ansprechpartner", "Kontaktperson"]
+  letter_date: ["Datum", "Schreiben vom", "Ausstellungsdatum", "Bescheiddatum", "Rechnungsdatum"]
+  opening_hours: ["Öffnungszeiten", "Sprechzeiten", "Besuchszeiten", "Geschäftszeiten"]
+  phone: ["Telefon", "Telefon-Zentrale", "Tel.", "Tel.-Nr.", "Durchwahl", "Rufnummer"]
+  fax: ["Telefax", "Fax", "Fax-Zentrale", "Fax-Nr."]
+  email: ["E-Mail", "Email", "E-Mail Bearbeiter/in", "Kontakt-Mail"]
+  website: ["Internet", "Webseite", "Homepage", "Online-Portal", "Portal"]
+  aktenzeichen: ["Aktenzeichen", "Az.", "Geschäftszeichen", "Ihr Zeichen", "Unser Zeichen", "Vorgangsnummer"]
+  steuernummer: ["Steuernummer", "St.-Nr.", "StNr"]
+  steuer_id: ["Steuer-ID", "Steuerliche Identifikationsnummer", "IdNr."]
+  kundennummer: ["Kundennummer", "Kunden-Nr.", "Kd.-Nr.", "Kundenreferenznummer"]
+  vertragsnummer: ["Vertragsnummer", "Vertrags-Nr.", "Policennummer"]
+  versicherungsnummer: ["Versicherungsnummer", "Vers.-Nr.", "Mitgliedsnummer", "Rentenversicherungsnummer"]
+  rechnungsnummer: ["Rechnungsnummer", "Rechnungs-Nr.", "Rg.-Nr.", "Belegnummer"]
+  kassenzeichen: ["Kassenzeichen", "Buchungszeichen"]
+  mandatsreferenz: ["Mandatsreferenz", "Mandats-Nr."]
+  creditor_id: ["Gläubiger-ID", "Gläubiger-Identifikationsnummer"]
+  zaehlernummer: ["Zählernummer", "Zähler-Nr.", "Messlokation"]
+  bg_nummer: ["BG-Nummer", "Bedarfsgemeinschaftsnummer"]
+  azr_nummer: ["AZR-Nummer", "Ausländerzentralregister"]
+  fin: ["FIN", "Fahrgestellnummer", "VIN"]
+  evb_nummer: ["eVB-Nummer", "eVB"]
+  kennzeichen: ["amtl. Kennzeichen", "Kfz-Kennzeichen", "Kennzeichen", "amtliches Kennzeichen"]
+  vehicle_make: ["Fabrikat", "Hersteller", "Marke"]
+  vehicle_type: ["Fahrzeugtyp", "Typ", "Modell"]
+  vehicle_class: ["Fahrzeugart", "Aufbauart"]
+  verwendungszweck: ["Verwendungszweck", "Verwendungszweck bei Zahlung", "Zahlungsreferenz", "Betreff bei Zahlung"]
+  bank_holder: ["Kontoinhaber", "Empfänger (Konto)"]
+  iban: ["IBAN"]
+  bic: ["BIC", "SWIFT-BIC"]
+  requested_documents:
+    - key: "Versicherungsbestätigung"
+      label_en: "New third-party liability insurance confirmation (Versicherungsbestätigung)"
+    - key: "Fahrzeugpapiere"
+      label_en: "Vehicle registration documents (Fahrzeugpapiere)"
+    - key: "Kennzeichenschilder"
+      label_en: "Vehicle number plates (Kennzeichenschilder)"
+    - key: "Anhörungsbogen"
+      label_en: "Completed hearing form (Anhörungsbogen)"
+    - key: "Belege"
+      label_en: "Requested supporting receipts (Belege)"
+    - key: "Reisepass"
+      label_en: "Valid passport / travel document (Reisepass)"
+    - key: "Arbeitsvertrag"
+      label_en: "Employment contract (Arbeitsvertrag)"
+    - key: "Gehaltsabrechnung"
+      label_en: "Recent payslips (Gehaltsabrechnung)"
+    - key: "Wohnungsgeberbestätigung"
+      label_en: "Landlord residence confirmation (Wohnungsgeberbestätigung)"

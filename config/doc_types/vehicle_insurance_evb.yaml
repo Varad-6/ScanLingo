@@ -1,0 +1,27 @@
+id: vehicle_insurance_evb
+label: Motor insurance / eVB notice (Kfz-Versicherung)
+match:
+  any:
+  - term: Kfz-Haftpflichtversicherung
+    w: 4.5
+  - term: eVB-Nummer
+    w: 5.0
+  - term: Schadenfreiheitsklasse
+    w: 4.5
+  - term: Teilkasko
+    w: 3.5
+  - term: Vollkasko
+    w: 3.5
+  none:
+  - term: Zulassungsbehörde
+    w: -3.0
+required_fields:
+- sender
+- insurance_number
+- amount_due
+validators: []
+risk_triggers: []
+action_template: check_utility_or_housing_notice
+consult_hint: none
+guidance: Motor insurance policy billing, No-Claims Bonus update, or eVB confirmation.
+llm_focus: Extract policy number, vehicle plate, eVB code if stated, and premium balance.

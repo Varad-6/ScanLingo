@@ -1,0 +1,23 @@
+id: residence_certificate
+label: Registration confirmation certificate (Meldebestätigung / Meldebescheinigung)
+match:
+  any:
+  - term: Meldebestätigung
+    w: 5.5
+  - term: Meldebescheinigung
+    w: 5.5
+  - term: Amtliche Meldebestätigung
+    w: 6.0
+  - term: Einzugsdatum
+    w: 3.0
+required_fields:
+- sender
+- recipient
+- effective_date
+validators: []
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: none
+guidance: Official address registration certificate; keep the original safely for
+  banks, employers, and authorities.
+llm_focus: Verify spelling of name, birth date, and registered address.

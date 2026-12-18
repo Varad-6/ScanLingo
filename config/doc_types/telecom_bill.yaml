@@ -1,0 +1,31 @@
+id: telecom_bill
+label: Telecom / mobile / internet bill (Telekommunikation)
+match:
+  any:
+  - term: Mobilfunkrechnung
+    w: 5.5
+  - term: Festnetzrechnung
+    w: 5.5
+  - term: Kundennummer
+    w: 2.0
+  - term: Verbindungskosten
+    w: 4.5
+  - term: TKG
+    w: 3.5
+  - term: Tarifoption
+    w: 4.0
+required_fields:
+- sender
+- customer_numbers
+- amount_due
+- payment_due
+validators: []
+risk_triggers:
+- service_suspension
+- additional_fees
+action_template: check_utility_or_housing_notice
+consult_hint: consumer_centre
+guidance: Telecom invoice or tariff change; check 8-week itemized-bill objection rule
+  under TKG.
+llm_focus: Extract billing period, monthly total, direct-debit date, and contract
+  renewal terms.

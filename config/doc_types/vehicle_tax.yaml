@@ -1,0 +1,30 @@
+id: vehicle_tax
+label: Motor vehicle tax notice (Kraftfahrzeugsteuerbescheid)
+match:
+  any:
+  - term: Kraftfahrzeugsteuer
+    w: 5.0
+  - term: Kfz-Steuer
+    w: 5.0
+  - term: Hauptzollamt
+    w: 3.5
+  - term: SEPA-Lastschriftmandat
+    w: 2.5
+  - term: CO2-Ausstoß
+    w: 2.5
+required_fields:
+- sender
+- amount_due
+- payment_due
+- vehicle_plate
+validators:
+- iban_mod97
+risk_triggers:
+- additional_fees
+- enforcement
+action_template: pay_by_deadline_with_reference
+consult_hint: tax_advisor_or_consumer_centre
+guidance: Federal customs (Hauptzollamt) motor vehicle tax notice; check whether SEPA
+  direct debit covers the annual charge.
+llm_focus: Identify plate, annual tax amount, SEPA mandate debit date or manual payment
+  reference.

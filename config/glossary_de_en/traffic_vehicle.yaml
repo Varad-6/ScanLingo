@@ -1,0 +1,383 @@
+version: '1.0'
+terms:
+  Straßenverkehrsamt:
+    en: Road Traffic Office
+    category: traffic_vehicle
+  Zulassungsstelle:
+    en: vehicle registration office
+    category: traffic_vehicle
+  Fahrzeugzulassung:
+    en: vehicle registration
+    category: traffic_vehicle
+  Zulassungsbescheinigung:
+    en: vehicle registration certificate
+    category: traffic_vehicle
+  Fahrzeugschein:
+    en: vehicle registration document Part I
+    category: traffic_vehicle
+  Fahrzeugbrief:
+    en: vehicle title document Part II
+    category: traffic_vehicle
+  Kennzeichenschild:
+    en: vehicle number plate
+    category: traffic_vehicle
+  Wunschkennzeichen:
+    en: personalized number plate
+    category: traffic_vehicle
+  Saisonkennzeichen:
+    en: seasonal number plate
+    category: traffic_vehicle
+  Kurzzeitkennzeichen:
+    en: temporary transfer plate
+    category: traffic_vehicle
+  Ausfuhrkennzeichen:
+    en: export number plate
+    category: traffic_vehicle
+  Rote Nummer:
+    en: dealer test plate
+    category: traffic_vehicle
+  Umweltplakette:
+    en: emissions zone sticker
+    category: traffic_vehicle
+  Feinstaubplakette:
+    en: particulate emissions sticker
+    category: traffic_vehicle
+  Hauptuntersuchung:
+    en: mandatory vehicle inspection (HU/TÜV)
+    category: traffic_vehicle
+  Abgasuntersuchung:
+    en: exhaust emissions test
+    category: traffic_vehicle
+  Nachuntersuchung:
+    en: follow-up defect inspection
+    category: traffic_vehicle
+  Wiedervorführung:
+    en: re-presentation for vehicle check
+    category: traffic_vehicle
+  erhebliche Mängel:
+    en: major safety defects
+    category: traffic_vehicle
+  geringe Mängel:
+    en: minor defects
+    category: traffic_vehicle
+  verkehrsunsicher:
+    en: unroadworthy
+    category: traffic_vehicle
+  Betriebserlaubnis:
+    en: vehicle operating permit
+    category: traffic_vehicle
+  Fahrzeugtyp:
+    en: vehicle type code
+    category: traffic_vehicle
+  Fahrzeugart:
+    en: vehicle body/class type
+    category: traffic_vehicle
+  Fabrikat:
+    en: vehicle manufacturer / make
+    category: traffic_vehicle
+  Fahrgestellnummer:
+    en: vehicle identification number (VIN)
+    category: traffic_vehicle
+  Erstzulassung:
+    en: date of initial registration
+    category: traffic_vehicle
+  Halter:
+    en: registered vehicle keeper
+    category: traffic_vehicle
+  Halterhaftung:
+    en: registered keeper liability
+    category: traffic_vehicle
+  Halterfeststellung:
+    en: keeper identification
+    category: traffic_vehicle
+  Fahrer:
+    en: driver
+    category: traffic_vehicle
+  Fahrerbenennung:
+    en: naming the driver
+    category: traffic_vehicle
+  Fahrerermittlung:
+    en: driver investigation
+    category: traffic_vehicle
+  Fahrtenbuch:
+    en: logbook duty
+    category: traffic_vehicle
+  Fahrtenbuchauflage:
+    en: mandatory logbook order
+    category: traffic_vehicle
+  Bußgeldstelle:
+    en: fine office
+    category: traffic_vehicle
+  Zentrale Bußgeldstelle:
+    en: central traffic fine office
+    category: traffic_vehicle
+  Ordnungsamt:
+    en: public order office
+    category: traffic_vehicle
+  Polizeipräsidium:
+    en: police headquarters
+    category: traffic_vehicle
+  Kraftfahrt-Bundesamt:
+    en: Federal Motor Transport Authority (KBA)
+    category: traffic_vehicle
+  Fahreignungsregister:
+    en: driving fitness points register (Flensburg)
+    category: traffic_vehicle
+  Punkte in Flensburg:
+    en: penalty points
+    category: traffic_vehicle
+  Fahrverbot:
+    en: temporary driving ban
+    category: traffic_vehicle
+  Regelfahrverbot:
+    en: standard statutory driving ban
+    category: traffic_vehicle
+  Führerschein:
+    en: driver's licence
+    category: traffic_vehicle
+  Fahrerlaubnis:
+    en: driving entitlement
+    category: traffic_vehicle
+  Entziehung der Fahrerlaubnis:
+    en: revocation of driving licence
+    category: traffic_vehicle
+  Abgabe des Führerscheins:
+    en: surrender of driver's licence
+    category: traffic_vehicle
+  Probezeit:
+    en: probationary driving period
+    category: traffic_vehicle
+  Aufbauseminar:
+    en: mandatory remedial driving course
+    category: traffic_vehicle
+  MPU:
+    en: medical-psychological assessment
+    category: traffic_vehicle
+  Verwarnung:
+    en: written traffic warning
+    category: traffic_vehicle
+  Verwarnungsgeld:
+    en: minor warning fine
+    category: traffic_vehicle
+  Verwarnungsgeldangebot:
+    en: warning fine offer
+    category: traffic_vehicle
+  Geldbuße:
+    en: administrative fine
+    category: traffic_vehicle
+  Bußgeldbescheid:
+    en: formal fine notice
+    category: traffic_vehicle
+  Bußgeldverfahren:
+    en: administrative fine proceedings
+    category: traffic_vehicle
+  Anhörungsbogen:
+    en: hearing questionnaire
+    category: traffic_vehicle
+  Zeugenfragebogen:
+    en: witness questionnaire
+    category: traffic_vehicle
+  Tatort:
+    en: location of offence
+    category: traffic_vehicle
+  Tatzeit:
+    en: time of offence
+    category: traffic_vehicle
+  Tattag:
+    en: date of offence
+    category: traffic_vehicle
+  Tatvorwurf:
+    en: alleged offence
+    category: traffic_vehicle
+  Ordnungswidrigkeit:
+    en: administrative offence (not a criminal conviction)
+    category: traffic_vehicle
+  Verkehrsordnungswidrigkeit:
+    en: traffic administrative offence
+    category: traffic_vehicle
+  Geschwindigkeitsüberschreitung:
+    en: speeding offence
+    category: traffic_vehicle
+  zulässige Höchstgeschwindigkeit:
+    en: permissible speed limit
+    category: traffic_vehicle
+  festgestellte Geschwindigkeit:
+    en: measured speed
+    category: traffic_vehicle
+  Toleranzabzug:
+    en: measurement tolerance deduction
+    category: traffic_vehicle
+  innerhalb geschlossener Ortschaften:
+    en: inside built-up area
+    category: traffic_vehicle
+  außerhalb geschlossener Ortschaften:
+    en: outside built-up area
+    category: traffic_vehicle
+  Autobahn:
+    en: motorway
+    category: traffic_vehicle
+  Bundesstraße:
+    en: federal highway
+    category: traffic_vehicle
+  Landesstraße:
+    en: state road
+    category: traffic_vehicle
+  Kreisstraße:
+    en: district road
+    category: traffic_vehicle
+  Baustelle:
+    en: roadworks zone
+    category: traffic_vehicle
+  Überholverbot:
+    en: no-overtaking zone
+    category: traffic_vehicle
+  Rotlichtverstoß:
+    en: red-light violation
+    category: traffic_vehicle
+  Abstandsverstoß:
+    en: tailgating / safe-distance violation
+    category: traffic_vehicle
+  Handyverstoß:
+    en: mobile-phone use violation
+    category: traffic_vehicle
+  Parkverstoß:
+    en: parking violation
+    category: traffic_vehicle
+  Halteverbot:
+    en: no-stopping zone
+    category: traffic_vehicle
+  Abschleppkosten:
+    en: towing charges
+    category: traffic_vehicle
+  Beweismittel:
+    en: evidence
+    category: traffic_vehicle
+  Beweisfoto:
+    en: speed-camera photo
+    category: traffic_vehicle
+  Frontfoto:
+    en: front driver photo
+    category: traffic_vehicle
+  Messgerät:
+    en: speed measurement device
+    category: traffic_vehicle
+  Eichschein:
+    en: calibration certificate
+    category: traffic_vehicle
+  Eichung:
+    en: device calibration
+    category: traffic_vehicle
+  Zeuge:
+    en: witness
+    category: traffic_vehicle
+  Zeugnisverweigerungsrecht:
+    en: right to refuse witness testimony
+    category: traffic_vehicle
+  Aussageverweigerungsrecht:
+    en: right to remain silent
+    category: traffic_vehicle
+  Schweigerecht:
+    en: right to silence
+    category: traffic_vehicle
+  Pflichtangaben zur Person:
+    en: mandatory personal identity details (§ 111 OWiG)
+    category: traffic_vehicle
+  Einsicht in die Beweisbilder:
+    en: inspection of photographic evidence
+    category: traffic_vehicle
+  Akteneinsicht:
+    en: inspection of case file
+    category: traffic_vehicle
+  Gebühren und Auslagen:
+    en: administrative fees and expenses
+    category: traffic_vehicle
+  Zustellungsurkunde:
+    en: formal proof of delivery
+    category: traffic_vehicle
+  Rechtskraft:
+    en: legal finality / enforceability
+    category: traffic_vehicle
+  Einspruch:
+    en: formal objection / appeal
+    category: traffic_vehicle
+  Einspruchsfrist:
+    en: two-week objection period
+    category: traffic_vehicle
+  Wiedereinsetzung:
+    en: restoration to former status
+    category: traffic_vehicle
+  Amtsgericht als Bußgeldgericht:
+    en: Local Court traffic division
+    category: traffic_vehicle
+  Kfz-Steuer:
+    en: motor vehicle tax
+    category: traffic_vehicle
+  CO2-Ausstoß:
+    en: CO2 emissions rating
+    category: traffic_vehicle
+  Hubraum:
+    en: engine displacement
+    category: traffic_vehicle
+  Kraftfahrzeug-Haftpflichtversicherung:
+    en: compulsory motor third-party liability insurance
+    category: traffic_vehicle
+  Versicherungsschutz:
+    en: insurance coverage
+    category: traffic_vehicle
+  fehlender Versicherungsschutz:
+    en: missing compulsory insurance coverage
+    category: traffic_vehicle
+  Deckungszusage:
+    en: temporary insurance cover confirmation
+    category: traffic_vehicle
+  Versicherungsbestätigung:
+    en: insurance confirmation certificate
+    category: traffic_vehicle
+  Außerbetriebsetzung:
+    en: deregistration (taking vehicle out of service)
+    category: traffic_vehicle
+  zwangsweise Außerbetriebsetzung:
+    en: compulsory official deregistration
+    category: traffic_vehicle
+  Stilllegung:
+    en: vehicle immobilization / decommissioning
+    category: traffic_vehicle
+  Entstempelung:
+    en: removal of official registration seals
+    category: traffic_vehicle
+  Prämienquittung:
+    en: insurance premium receipt
+    category: traffic_vehicle
+  Bankeinzugsbeleg:
+    en: bank direct-debit receipt
+    category: traffic_vehicle
+  Schadenfreiheitsklasse:
+    en: no-claims bonus class
+    category: traffic_vehicle
+  Teilkasko:
+    en: partial comprehensive insurance
+    category: traffic_vehicle
+  Vollkasko:
+    en: comprehensive vehicle insurance
+    category: traffic_vehicle
+  Maut:
+    en: highway toll
+    category: traffic_vehicle
+  Ersatzfreiheitsstrafe:
+    en: substitute imprisonment (or coercive detention in fine enforcement)
+    category: traffic_vehicle
+  Erzwingungshaft:
+    en: coercive detention for unpaid fine
+    category: traffic_vehicle
+  Abgeschleppt:
+    en: towed away
+    category: traffic_vehicle
+  Verwahrstelle:
+    en: vehicle impound facility
+    category: traffic_vehicle
+  Zulassungspflicht:
+    en: mandatory vehicle registration duty
+    category: traffic_vehicle
+  Unfallflucht:
+    en: leaving scene of an accident (§ 142 StGB)
+    category: traffic_vehicle

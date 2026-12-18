@@ -1,0 +1,2376 @@
+version: '1.0'
+terms:
+  Betreff:
+    en: subject / regarding
+    category: correspondence
+  Bezug:
+    en: reference / prior letter
+    category: correspondence
+  Ihr Schreiben vom:
+    en: your letter dated
+    category: correspondence
+  Unser Schreiben vom:
+    en: our letter dated
+    category: correspondence
+  Sehr geehrte Damen und Herren:
+    en: Dear Sir or Madam
+    category: correspondence
+  Sehr geehrter Herr:
+    en: Dear Mr.
+    category: correspondence
+  Sehr geehrte Frau:
+    en: Dear Ms./Mrs.
+    category: correspondence
+  Mit freundlichen Grüßen:
+    en: Sincerely / Yours faithfully
+    category: correspondence
+  Hochachtungsvoll:
+    en: Yours respectfully
+    category: correspondence
+  Im Auftrag:
+    en: on behalf of (pp.)
+    category: correspondence
+  In Vertretung:
+    en: acting as deputy for
+    category: correspondence
+  Maschinell erstellt:
+    en: automatically generated (valid without signature)
+    category: correspondence
+  Ohne Unterschrift gültig:
+    en: valid without handwritten signature
+    category: correspondence
+  Vertraulich:
+    en: confidential
+    category: correspondence
+  Persönlich:
+    en: personal / private
+    category: correspondence
+  Eilt:
+    en: urgent
+    category: correspondence
+  Sofort:
+    en: immediately
+    category: correspondence
+  Postanschrift:
+    en: postal mailing address
+    category: correspondence
+  Hausanschrift:
+    en: street / physical office address
+    category: correspondence
+  Besucheradresse:
+    en: visitor address
+    category: correspondence
+  Rücksendeadresse:
+    en: return address
+    category: correspondence
+  Postfach:
+    en: P.O. Box
+    category: correspondence
+  Durchwahl:
+    en: direct phone extension
+    category: correspondence
+  Telefon-Zentrale:
+    en: central switchboard
+    category: correspondence
+  Fax-Zentrale:
+    en: central fax
+    category: correspondence
+  Bearbeiter:
+    en: case handler / officer
+    category: correspondence
+  Sachbearbeiter:
+    en: case officer / clerk
+    category: correspondence
+  Sachbearbeiterin:
+    en: female case officer
+    category: correspondence
+  Ansprechpartner:
+    en: contact person
+    category: correspondence
+  Fachbereich:
+    en: specialist department
+    category: correspondence
+  Sachgebiet:
+    en: administrative unit
+    category: correspondence
+  Dienststelle:
+    en: authority office branch
+    category: correspondence
+  Behörde:
+    en: public authority
+    category: correspondence
+  Körperschaft des öffentlichen Rechts:
+    en: statutory public body
+    category: correspondence
+  Anstalt des öffentlichen Rechts:
+    en: public-law institution
+    category: correspondence
+  Bitte Rückseite beachten:
+    en: please see reverse side
+    category: correspondence
+  Siehe Rückseite:
+    en: see reverse side
+    category: correspondence
+  Umseitig:
+    en: overleaf / on reverse page
+    category: correspondence
+  Anlage:
+    en: enclosure / attachment
+    category: correspondence
+  Rückantwort:
+    en: reply slip
+    category: correspondence
+  Rücksendung:
+    en: return transmission / dispatch
+    category: correspondence
+  Einreichen:
+    en: to submit / file
+    category: correspondence
+  Vorlegen:
+    en: to present / produce
+    category: correspondence
+  Nachreichen:
+    en: to submit belatedly / follow up with
+    category: correspondence
+  Ausfüllen:
+    en: to complete / fill out
+    category: correspondence
+  Unterschreiben:
+    en: to sign
+    category: correspondence
+  Ankreuzen:
+    en: to tick / mark with a cross
+    category: correspondence
+  Zutreffendes ankreuzen:
+    en: check applicable boxes
+    category: correspondence
+  Unzutreffendes streichen:
+    en: cross out inapplicable items
+    category: correspondence
+  Druckschrift:
+    en: block capitals
+    category: correspondence
+  Originaldokument:
+    en: original document
+    category: correspondence
+  Abschrift:
+    en: transcript / official copy
+    category: correspondence
+  Zweitschrift:
+    en: duplicate issue
+    category: correspondence
+  Ersatzausfertigung:
+    en: replacement copy
+    category: correspondence
+  Vertrag:
+    en: contract / agreement
+    category: contracts
+  Vertragsabschluss:
+    en: conclusion of contract
+    category: contracts
+  Vertragsbeginn:
+    en: contract start date
+    category: contracts
+  Vertragsende:
+    en: contract end date
+    category: contracts
+  Vertragsverlängerung:
+    en: contract renewal / extension
+    category: contracts
+  Automatische Verlängerung:
+    en: automatic renewal
+    category: contracts
+  Kündigungsbestätigung:
+    en: cancellation confirmation
+    category: contracts
+  Fristgerechte Kündigung:
+    en: timely ordinary cancellation
+    category: contracts
+  Sonderkündigung:
+    en: extraordinary / special termination
+    category: contracts
+  Rücktritt vom Vertrag:
+    en: rescission / withdrawal from contract
+    category: contracts
+  Mängelrüge:
+    en: notice of defect
+    category: contracts
+  Gewährleistung:
+    en: statutory warranty
+    category: contracts
+  Nacherfüllung:
+    en: subsequent remedial performance
+    category: contracts
+  Garantie:
+    en: manufacturer / commercial guarantee
+    category: contracts
+  Lieferfrist:
+    en: delivery deadline
+    category: contracts
+  Lieferverzug:
+    en: delay in delivery
+    category: contracts
+  Annahmeverzug:
+    en: default of acceptance
+    category: contracts
+  Eigentumsvorbehalt:
+    en: retention of title
+    category: contracts
+  Leistungsbeschreibung:
+    en: specification of services
+    category: contracts
+  Honorar:
+    en: professional fee
+    category: contracts
+  Kostenvoranschlag:
+    en: non-binding cost estimate
+    category: contracts
+  Auftragsbestätigung:
+    en: order confirmation
+    category: contracts
+  Lieferschein:
+    en: delivery note
+    category: contracts
+  Leistungsdatum:
+    en: date of service / supply
+    category: contracts
+  Zahlungsbedingungen:
+    en: payment terms
+    category: contracts
+  Zahlungsart:
+    en: method of payment
+    category: contracts
+  Vorkasse:
+    en: prepayment / cash in advance
+    category: contracts
+  Rechnungskauf:
+    en: purchase on invoice
+    category: contracts
+  Nachnahme:
+    en: cash on delivery
+    category: contracts
+  Kreditkarte:
+    en: credit card
+    category: contracts
+  Abbuchung:
+    en: account debit
+    category: contracts
+  Wertgutschein:
+    en: value voucher
+    category: contracts
+  Kulanz:
+    en: goodwill gesture (without legal obligation)
+    category: contracts
+  Ausschlussklausel:
+    en: exclusion clause
+    category: contracts
+  Schriftform:
+    en: written form requirement
+    category: contracts
+  Textform:
+    en: text form (email / letter without wet ink)
+    category: contracts
+  Salvatorische Klausel:
+    en: severability clause
+    category: contracts
+  Gerichtsstand:
+    en: legal venue / jurisdiction
+    category: contracts
+  Erfüllungsort:
+    en: place of performance
+    category: contracts
+  Datenschutzerklärung:
+    en: privacy notice / GDPR statement
+    category: contracts
+  Einwilligung:
+    en: explicit consent
+    category: contracts
+  Widerruf der Einwilligung:
+    en: withdrawal of consent
+    category: contracts
+  Datenlöschung:
+    en: erasure of personal data
+    category: contracts
+  Auskunftsrecht:
+    en: right of data access
+    category: contracts
+  Schweigepflicht:
+    en: statutory confidentiality obligation
+    category: contracts
+  Haftungsausschluss:
+    en: disclaimer / limitation of liability
+    category: contracts
+  Vorsatz:
+    en: willful intent
+    category: contracts
+  Grobe Fahrlässigkeit:
+    en: gross negligence
+    category: contracts
+  Leichte Fahrlässigkeit:
+    en: slight / simple negligence
+    category: contracts
+  Höhere Gewalt:
+    en: force majeure
+    category: contracts
+  Steuerbescheinigung:
+    en: tax withholding certificate
+    category: tax
+  Freistellungsauftrag:
+    en: tax exemption order on savings
+    category: tax
+  Nichtveranlagungsbescheinigung:
+    en: non-assessment certificate (NV)
+    category: tax
+  Sparer-Pauschbetrag:
+    en: saver's tax-free allowance
+    category: tax
+  Kirchensteuersatz:
+    en: church tax rate
+    category: tax
+  Pauschbetrag:
+    en: lump-sum tax deduction
+    category: tax
+  Pendlerpauschale:
+    en: commuter distance allowance
+    category: tax
+  Homeoffice-Pauschale:
+    en: home-office flat allowance
+    category: tax
+  Kindergartenbeiträge:
+    en: childcare fee deduction
+    category: tax
+  Handwerkerleistungen:
+    en: craftsman household services deduction
+    category: tax
+  Haushaltsnahe Dienstleistungen:
+    en: household-related service deductions
+    category: tax
+  Spendenbescheinigung:
+    en: charitable donation receipt
+    category: tax
+  Zuwendungsbestätigung:
+    en: official donation confirmation
+    category: tax
+  Kleinunternehmerregelung:
+    en: small-business VAT exemption (§ 19 UStG)
+    category: tax
+  Regelbesteuerung:
+    en: standard VAT taxation
+    category: tax
+  Ist-Versteuerung:
+    en: cash-basis VAT accounting
+    category: tax
+  Soll-Versteuerung:
+    en: accrual-basis VAT accounting
+    category: tax
+  Innergemeinschaftliche Lieferung:
+    en: intra-EU supply
+    category: tax
+  Drittland:
+    en: non-EU third country
+    category: tax
+  Ausfuhrbescheinigung:
+    en: export proof certificate
+    category: tax
+  Zollwertanmeldung:
+    en: customs value declaration
+    category: tax
+  Ursprungszeugnis:
+    en: certificate of origin
+    category: tax
+  Warenverkehrsbescheinigung:
+    en: movement certificate EUR.1
+    category: tax
+  Tarifnummer:
+    en: customs HS tariff code
+    category: tax
+  Postverzollung:
+    en: postal customs clearance
+    category: tax
+  Abholschein:
+    en: parcel collection slip
+    category: tax
+  Zollfreibetrag:
+    en: duty-free allowance
+    category: tax
+  Freigrenze:
+    en: exemption threshold
+    category: tax
+  Antidumpingzoll:
+    en: anti-dumping duty
+    category: tax
+  Verbrauchsteuer:
+    en: excise duty
+    category: tax
+  Grundsteuerbescheid:
+    en: property tax assessment
+    category: tax
+  Grundsteuermessbescheid:
+    en: property tax base assessment
+    category: tax
+  Hebesatz:
+    en: municipal tax multiplier rate
+    category: tax
+  Einheitswert:
+    en: standard property valuation
+    category: tax
+  Grundbuch:
+    en: l
+    category: a
+  Grundbuchamt:
+    en: Land Registry Office
+    category: tax
+  Grundbuchauszug:
+    en: land register extract
+    category: tax
+  Grunderwerbsteuer:
+    en: real estate transfer tax
+    category: tax
+  Erbschaftsteuer:
+    en: inheritance tax
+    category: tax
+  Schenkungsteuer:
+    en: gift tax
+    category: tax
+  Zweitwohnungsteuer:
+    en: second-home municipal tax
+    category: tax
+  Hundesteuer:
+    en: municipal dog tax
+    category: tax
+  Vergnügungssteuer:
+    en: amusement tax
+    category: tax
+  Kurbeitrag:
+    en: spa / tourist visitor levy
+    category: tax
+  Gewerbeanmeldung:
+    en: business trade registration
+    category: admin
+  Gewerbeabmeldung:
+    en: business trade deregistration
+    category: admin
+  Gewerbeummeldung:
+    en: business trade re-registration
+    category: admin
+  Gewerbeschein:
+    en: trade registration certificate
+    category: admin
+  Industrie- und Handelskammer:
+    en: Chamber of Industry and Commerce (IHK)
+    category: admin
+  Handwerkskammer:
+    en: Chamber of Crafts (HWK)
+    category: admin
+  Berufsverbot:
+    en: occupational prohibition
+    category: admin
+  Konzession:
+    en: commercial concession / licence
+    category: admin
+  Gaststättenerlaubnis:
+    en: hospitality/restaurant licence
+    category: admin
+  Gesundheitszeugnis:
+    en: food-handling health instruction certificate
+    category: admin
+  Führungszeugnis:
+    en: police good-conduct certificate
+    category: admin
+  Erweitertes Führungszeugnis:
+    en: enhanced criminal record certificate
+    category: admin
+  Geburtsregister:
+    en: civil birth register
+    category: admin
+  Standesamt:
+    en: Civil Registry Office
+    category: admin
+  Eheschließung:
+    en: marriage registration
+    category: admin
+  Lebenspartnerschaft:
+    en: registered civil partnership
+    category: admin
+  Scheidungsurteil:
+    en: divorce decree
+    category: admin
+  Sorgerecht:
+    en: parental custody
+    category: admin
+  Unterhaltspflicht:
+    en: maintenance / alimony obligation
+    category: admin
+  Unterhaltsberechnung:
+    en: child/spousal maintenance calculation
+    category: admin
+  Jugendamt:
+    en: Youth Welfare Office
+    category: admin
+  Beistandschaft:
+    en: official youth welfare guardianship support
+    category: admin
+  Vormundschaft:
+    en: legal guardianship
+    category: admin
+  Betreuungsgericht:
+    en: Guardianship Court
+    category: admin
+  Betreuerausweis:
+    en: court-appointed carer ID
+    category: admin
+  Vorsorgevollmacht:
+    en: lasting power of attorney
+    category: admin
+  Patientenverfügung:
+    en: advance healthcare directive
+    category: admin
+  Nachlassgericht:
+    en: Probate Court
+    category: admin
+  Erbschein:
+    en: certificate of inheritance
+    category: admin
+  Testamentseröffnung:
+    en: official opening of will
+    category: admin
+  Girokonto:
+    en: current / checking account
+    category: banking
+  Tagesgeldkonto:
+    en: overnight call money account
+    category: banking
+  Festgeldkonto:
+    en: fixed-term deposit account
+    category: banking
+  Sparkonto:
+    en: savings account
+    category: banking
+  Gemeinschaftskonto:
+    en: joint bank account
+    category: banking
+  Vollmacht über Konto:
+    en: bank account power of attorney
+    category: banking
+  Kontovollmacht:
+    en: account authorization
+    category: banking
+  TAN-Verfahren:
+    en: two-factor transaction authentication
+    category: banking
+  photoTAN:
+    en: photo-based banking authentication
+    category: banking
+  Kartenverlust:
+    en: card loss notification
+    category: banking
+  Kartensperrung:
+    en: bank card block
+    category: banking
+  Umsatzanzeige:
+    en: transaction alert
+    category: banking
+  Scheck:
+    en: bank cheque
+    category: banking
+  Echtzeitüberweisung:
+    en: instant SEPA transfer
+    category: banking
+  Auslandsüberweisung:
+    en: international SWIFT wire transfer
+    category: banking
+  Fremdwährungsgebühr:
+    en: foreign currency conversion fee
+    category: banking
+  Entgeltaufstellung:
+    en: annual bank fee summary
+    category: banking
+  Entgeltinformation:
+    en: standardized bank fee disclosure
+    category: banking
+  Einlagensicherung:
+    en: deposit guarantee scheme
+    category: banking
+  Schließfach:
+    en: bank safe-deposit box
+    category: banking
+  Bürgschaft:
+    en: suretyship / bank guarantee
+    category: banking
+  Grundschuld:
+    en: land charge / mortgage lien
+    category: banking
+  Hypothek:
+    en: mortgage
+    category: banking
+  Löschungsbewilligung:
+    en: mortgage lien cancellation consent
+    category: banking
+  Vorfälligkeitsentschädigung:
+    en: early mortgage prepayment penalty
+    category: banking
+  Zinsbindung:
+    en: fixed-interest lock period
+    category: banking
+  Anschlussfinanzierung:
+    en: follow-up mortgage refinancing
+    category: banking
+  Restschuld:
+    en: outstanding loan principal
+    category: banking
+  Ratenplan:
+    en: repayment installment schedule
+    category: banking
+  Zinssatzänderung:
+    en: interest rate adjustment
+    category: banking
+  Sozialamt:
+    en: Social Welfare Office
+    category: social
+  Grundsicherung im Alter:
+    en: basic income support in old age / disability
+    category: social
+  Hilfe zum Lebensunterhalt:
+    en: subsistence social assistance
+    category: social
+  Hilfe zur Pflege:
+    en: long-term care financial aid
+    category: social
+  Eingliederungshilfe:
+    en: disability integration assistance
+    category: social
+  Schwerbehindertenausweis:
+    en: severely disabled person pass
+    category: social
+  Grad der Behinderung:
+    en: degree of disability (GdB)
+    category: social
+  Versorgungsamt:
+    en: Social Compensation & Disability Office
+    category: social
+  Blindengeld:
+    en: blindness allowance
+    category: social
+  Pflegestützpunkt:
+    en: local care advisory center
+    category: social
+  Pflegekasse:
+    en: long-term care insurance fund
+    category: social
+  Kurzzeitpflege:
+    en: short-term respite inpatient care
+    category: social
+  Verhinderungspflege:
+    en: substitute caregiver respite benefit
+    category: social
+  Pflegehilfsmittel:
+    en: nursing care aids
+    category: social
+  Wohnraumanpassung:
+    en: accessibility home modification grant
+    category: social
+  Rehabilitationsmaßnahme:
+    en: medical/vocational rehabilitation measure
+    category: social
+  Kurantrag:
+    en: medical spa/rehab application
+    category: social
+  Zuzahlung:
+    en: statutory patient co-payment
+    category: social
+  Belastungsgrenze:
+    en: annual co-payment ceiling (1% / 2%)
+    category: social
+  Befreiungsausweis:
+    en: co-payment exemption card
+    category: social
+  Rezeptgebühr:
+    en: prescription fee
+    category: social
+  Heilmittelverordnung:
+    en: allied therapy prescription (physio/speech)
+    category: social
+  Arztbrief:
+    en: medical specialist discharge / consultation report
+    category: social
+  Befundbericht:
+    en: diagnostic findings report
+    category: social
+  Laborbefund:
+    en: laboratory test results
+    category: social
+  Impfausweis:
+    en: vaccination record book
+    category: social
+  Krankenhausrechnung:
+    en: hospital inpatient bill
+    category: social
+  Chefarztbehandlung:
+    en: private chief-physician treatment surcharge
+    category: social
+  Wahlleistung:
+    en: optional private hospital accommodation/care
+    category: social
+  Beihilfe:
+    en: civil-servant healthcare reimbursement aid
+    category: social
+  Beihilfebescheid:
+    en: civil-servant medical aid decision
+    category: social
+  Kindertagesstätte:
+    en: daycare / kindergarten (Kita)
+    category: education
+  Kita-Gebühren:
+    en: municipal childcare fees
+    category: education
+  Elternbeitrag:
+    en: parental childcare contribution fee
+    category: education
+  Schulpflicht:
+    en: compulsory schooling obligation
+    category: education
+  Schulanmeldung:
+    en: primary/secondary school enrollment
+    category: education
+  Zeugnis:
+    en: school/academic report card
+    category: education
+  Abschlusszeugnis:
+    en: graduation certificate
+    category: education
+  Abiturzeugnis:
+    en: university-entrance school diploma
+    category: education
+  Ausbildungsvertrag:
+    en: vocational apprenticeship contract
+    category: education
+  Berufsschule:
+    en: vocational school
+    category: education
+  Auszubildender:
+    en: apprentice / trainee (Azubi)
+    category: education
+  Ausbildungsvergütung:
+    en: apprenticeship stipend
+    category: education
+  Praktikumsvertrag:
+    en: internship agreement
+    category: education
+  Wohnheim:
+    en: student dormitory
+    category: education
+  Mensakarte:
+    en: university cafeteria card
+    category: education
+  Gasthörer:
+    en: visiting auditor student
+    category: education
+  Prüfungsamt:
+    en: University Examinations Office
+    category: education
+  Prüfungsanmeldung:
+    en: exam registration
+    category: education
+  Rücktritt von der Prüfung:
+    en: withdrawal from examination
+    category: education
+  Attest:
+    en: official medical sick note
+    category: education
+  Fehlzeiten:
+    en: absences / missed sessions
+    category: education
+  Täuschungsversuch:
+    en: alleged exam cheating attempt
+    category: education
+  Stipendium:
+    en: scholarship grant
+    category: education
+  Förderungshöchstdauer:
+    en: maximum statutory BAföG funding duration
+    category: education
+  Einkommensanrechnung:
+    en: parental/personal income offset
+    category: education
+  Aktualisierungsantrag:
+    en: current-year income update request
+    category: education
+  Darlehensrückzahlung:
+    en: student loan repayment
+    category: education
+  Bundesverwaltungsamt:
+    en: Federal Office of Administration (BVA)
+    category: admin
+  Nachlass auf Rückzahlung:
+    en: early repayment discount
+    category: admin
+  Fahrschule:
+    en: driving school
+    category: traffic
+  Fahrprüfung:
+    en: practical/theory driving exam
+    category: traffic
+  Umschreibung der Fahrerlaubnis:
+    en: foreign licence conversion
+    category: traffic
+  Internationaler Führerschein:
+    en: international driving permit
+    category: traffic
+  Begleitetes Fahren:
+    en: accompanied driving at 17 (BF17)
+    category: traffic
+  Bewohnerparkausweis:
+    en: resident parking permit
+    category: traffic
+  Schwerbehindertenparkausweis:
+    en: disabled parking badge (blue)
+    category: traffic
+  Ersatzfahrzeug:
+    en: replacement rental car
+    category: traffic
+  Nutzungsausfall:
+    en: loss-of-use compensation
+    category: traffic
+  Wertminderung:
+    en: diminished vehicle resale value
+    category: traffic
+  Gutachter:
+    en: independent vehicle damage appraiser
+    category: traffic
+  Kostenvoranschlag Werkstatt:
+    en: repair shop cost estimate
+    category: traffic
+  Totalschaden:
+    en: total economic write-off
+    category: traffic
+  Wiederbeschaffungswert:
+    en: replacement market value
+    category: traffic
+  Restwert:
+    en: salvage residual value
+    category: traffic
+  Selbstbehalt:
+    en: policy deductible / excess
+    category: traffic
+  Werkstattbindung:
+    en: preferred-repair-network policy clause
+    category: traffic
+  Pannenhilfe:
+    en: roadside breakdown assistance
+    category: traffic
+  Abschleppdienst:
+    en: towing service
+    category: traffic
+  Umweltzone:
+    en: low-emission urban zone
+    category: traffic
+  Anwohnerausweis:
+    en: resident access permit
+    category: traffic
+  Bahncard:
+    en: national rail discount subscription
+    category: travel
+  Deutschlandticket:
+    en: monthly nationwide local transit pass
+    category: travel
+  Schwarzfahren:
+    en: fare evasion (travelling without valid ticket)
+    category: travel
+  Erhöhtes Beförderungsentgelt:
+    en: penalty fare notice (60 EUR public transit)
+    category: travel
+  Fluggastrechte:
+    en: EU air passenger delay/cancellation rights
+    category: travel
+  Ausgleichszahlung:
+    en: statutory delay compensation payment
+    category: travel
+  Bauamt:
+    en: Municipal Building & Planning Office
+    category: municipal
+  Baugenehmigung:
+    en: building permit
+    category: municipal
+  Bauantrag:
+    en: planning permission application
+    category: municipal
+  Bebauungsplan:
+    en: local zoning & development plan
+    category: municipal
+  Erschließungsbeitrag:
+    en: road/utility infrastructure development levy
+    category: municipal
+  Anliegerbeitrag:
+    en: frontager municipal street contribution
+    category: municipal
+  Kaminkehrer:
+    en: district chimney sweep safety inspection
+    category: municipal
+  Feuerstättenschau:
+    en: mandatory heating flue safety audit
+    category: municipal
+  Schornsteinfegerbescheid:
+    en: chimney-sweep compliance order
+    category: municipal
+  Wahlbenachrichtigung:
+    en: official election polling notification
+    category: municipal
+  Briefwahl:
+    en: postal voting
+    category: municipal
+  Wahlschein:
+    en: postal ballot certificate
+    category: municipal
+  Wählerverzeichnis:
+    en: electoral roll
+    category: municipal
+  Schöffenwahl:
+    en: lay judge selection roll
+    category: municipal
+  Volkszählung:
+    en: statutory census survey (Zensus)
+    category: municipal
+  Auskunftspflicht:
+    en: mandatory legal duty to provide survey/case data
+    category: municipal
+  Zwangsgeldandrohung:
+    en: warning of administrative coercive fine
+    category: municipal
+  Gebührenordnung:
+    en: official municipal/state fee schedule
+    category: municipal
+  Auslagenpauschale:
+    en: flat administrative disbursement fee
+    category: municipal
+  Säumige Zahlung:
+    en: delinquent / overdue payment
+    category: municipal
+  Vollstreckungsbehörde:
+    en: municipal enforcement authority
+    category: municipal
+  Stadtkasse:
+    en: city treasury / municipal cashier
+    category: municipal
+  Kreiskasse:
+    en: district treasury
+    category: municipal
+  Landeshauptkasse:
+    en: state central treasury
+    category: municipal
+  Bundeskasse:
+    en: federal central treasury
+    category: municipal
+  Kautionsbürgschaftsurkunde:
+    en: rent deposit guarantee certificate
+    category: housing
+  Zwischenablesung:
+    en: interim utility meter reading on tenant change
+    category: housing
+  Ableseprotokoll:
+    en: signed meter reading protocol
+    category: housing
+  Leerstand:
+    en: vacant / unoccupied property status
+    category: housing
+  Untermieter:
+    en: subtenant
+    category: housing
+  Erlaubnis zur Untervermietung:
+    en: landlord consent to sublet
+    category: housing
+  Mietschuldenfreiheitsbescheinigung:
+    en: rent-arrears clearance certificate
+    category: housing
+  Selbstauskunft:
+    en: prospective tenant application questionnaire
+    category: housing
+  Schufa-Bonitätsauskunft:
+    en: tenant creditworthiness certificate
+    category: housing
+  Hausgeld:
+    en: condominium monthly HOA service fee
+    category: housing
+  Wirtschaftsplan:
+    en: annual HOA budget plan
+    category: housing
+  Jahresabrechnung WEG:
+    en: annual condominium HOA reconciliation
+    category: housing
+  Eigentümerversammlung:
+    en: condominium owners' general assembly
+    category: housing
+  Beschlusssammlung:
+    en: register of HOA resolutions
+    category: housing
+  Instandhaltungsrücklage:
+    en: building maintenance reserve fund
+    category: housing
+  Sonderumlage:
+    en: special one-off building assessment levy
+    category: housing
+  Brandmelderprüfung:
+    en: annual smoke-detector safety check
+    category: housing
+  Trinkwasserprüfung:
+    en: Legionella drinking-water safety test
+    category: housing
+  Abmahnung Urheberrecht:
+    en: copyright file-sharing cease-and-desist demand
+    category: legal
+  Lizenzschaden:
+    en: claimed statutory copyright licence damages
+    category: legal
+  Modifizierte Unterlassungserklärung:
+    en: modified cease-and-desist declaration without admission
+    category: legal
+  Gegenstandswert:
+    en: assessed legal matter value for fee calculation
+    category: legal
+  Rechtsanwaltsvergütungsgesetz:
+    en: Lawyers' Remuneration Act (RVG)
+    category: legal
+  Geschäftsgebühr:
+    en: out-of-court lawyer representation fee
+    category: legal
+  Verfahrensgebühr:
+    en: litigation procedural lawyer fee
+    category: legal
+  Terminsgebühr:
+    en: court hearing attendance fee
+    category: legal
+  Einigungsgebühr:
+    en: settlement negotiation lawyer fee
+    category: legal
+  Schlichtungsstelle:
+    en: official consumer arbitration board
+    category: legal
+  Verbraucherzentrale:
+    en: Consumer Advice Centre
+    category: legal
+  Schuldnerberatung:
+    en: accredited debt counseling service
+    category: legal
+  Rechtsantragsstelle:
+    en: court registry legal-filing assistance desk
+    category: legal
+  Öffentliche Beglaubigung:
+    en: official signature authentication
+    category: legal
+  Beglaubigung:
+    en: official certification / authentication
+    category: legal
+  Übersetzungsbüro:
+    en: translation agency
+    category: legal
+  Vereidigter Übersetzer:
+    en: court-sworn certified translator
+    category: legal
+  Eidesstattliche Erklärung:
+    en: formal statutory declaration
+    category: legal
+  Klagabweisung:
+    en: dismissal of claim
+    category: legal
+  Anerkenntnis:
+    en: formal admission of liability/claim
+    category: legal
+  Prozesszinsen:
+    en: post-filing statutory litigation interest
+    category: legal
+  Kostenerstattung:
+    en: reimbursement of legal costs
+    category: legal
+  Kostenfestsetzungsbeschluss:
+    en: court order fixing recoverable legal fees
+    category: legal
+  Vollstreckungsgegenklage:
+    en: court action opposing enforcement of a title
+    category: legal
+  Räumungsschutzantrag:
+    en: application for eviction hardship suspension
+    category: legal
+  Vorpfändung:
+    en: preliminary attachment notice (§ 845 ZPO)
+    category: legal
+  Drittschuldnererklärung:
+    en: garnishee bank/employer disclosure (§ 840 ZPO)
+    category: legal
+  Pfändungsfreigrenze:
+    en: statutory monthly wage/account garnishment exemption limit
+    category: legal
+  Unterhaltsberechtigte:
+    en: legal dependants raising exemption limits
+    category: legal
+  Schuldrechtsanpassung:
+    en: debt-law adjustment
+    category: legal
+  Abtretungserklärung:
+    en: written assignment declaration
+    category: legal
+  Verzichtserklärung:
+    en: waiver declaration
+    category: legal
+  Einverständniserklärung:
+    en: written declaration of consent
+    category: legal
+  Freiwillige Selbstverpflichtung:
+    en: voluntary undertaking
+    category: legal
+  Gewerbeaufsichtsamt:
+    en: Trade & Occupational Safety Inspectorate
+    category: admin
+  Lebensmittelüberwachung:
+    en: Food Safety Control Authority
+    category: admin
+  Veterinäramt:
+    en: Veterinary Office
+    category: admin
+  Gesundheitsamt:
+    en: Public Health Department
+    category: admin
+  Denkmalschutzbehörde:
+    en: Heritage Monument Protection Authority
+    category: admin
+  Naturschutzbehörde:
+    en: Nature Conservation Authority
+    category: admin
+  Umweltamt:
+    en: Environmental Protection Office
+    category: admin
+  Wasserwirtschaftsamt:
+    en: Water Management Authority
+    category: admin
+  Forstamt:
+    en: Forestry Office
+    category: admin
+  Katasteramt:
+    en: Cadastral Surveying & Land Registry
+    category: admin
+  Flurkarte:
+    en: cadastral parcel map
+    category: admin
+  Sozialversicherungsausweis:
+    en: social insurance ID booklet/letter
+    category: employment
+  Versetzung:
+    en: workplace transfer / relocation
+    category: employment
+  Abordnung:
+    en: temporary secondment
+    category: employment
+  Elterngeldstelle:
+    en: Parental Allowance Authority
+    category: employment
+  Partnermonate:
+    en: shared parental-leave bonus months
+    category: employment
+  Basiselterngeld:
+    en: standard 12/14-month parental benefit
+    category: employment
+  ElterngeldPlus:
+    en: extended part-time parental benefit
+    category: employment
+  Mutterschutzfrist:
+    en: statutory maternity protection window (6w before / 8w after birth)
+    category: employment
+  Beschäftigungsverbot:
+    en: medical prenatal work prohibition (full pay kept)
+    category: employment
+  Schichtzulage:
+    en: shift-work pay supplement
+    category: employment
+  Nachtzuschlag:
+    en: night-shift pay bonus
+    category: employment
+  Feiertagszuschlag:
+    en: public-holiday pay bonus
+    category: employment
+  Bereitschaftsdienst:
+    en: on-call duty
+    category: employment
+  Rufbereitschaft:
+    en: remote standby duty
+    category: employment
+  Dienstplan:
+    en: work shift roster
+    category: employment
+  Arbeitszeiterfassung:
+    en: working-time tracking log
+    category: employment
+  Gleitzeitkonto:
+    en: flextime balance account
+    category: employment
+  Betriebszugehörigkeit:
+    en: length of company service / tenure
+    category: employment
+  Sozialauswahl:
+    en: statutory social selection criteria in layoffs (§ 1 KSchG)
+    category: employment
+  Tarifvertrag:
+    en: collective bargaining agreement
+    category: employment
+  Tarifbindung:
+    en: binding collective-agreement applicability
+    category: employment
+  Mindestlohn:
+    en: statutory national minimum wage
+    category: employment
+  Sachbezugswert:
+    en: taxable non-cash benefit-in-kind value
+    category: employment
+  Dienstwagen:
+    en: company car
+    category: employment
+  Fahrtenbuchmethode:
+    en: logbook method for company-car tax
+    category: employment
+  Entfernungspauschale:
+    en: statutory commuting mileage rate
+    category: employment
+  Vermögenswirksame Leistungen:
+    en: employer-assisted savings contribution (VL)
+    category: employment
+  Betriebliche Altersvorsorge:
+    en: occupational company pension scheme (bAV)
+    category: employment
+  Entgeltumwandlung:
+    en: salary sacrifice into company pension
+    category: employment
+  Direktversicherung:
+    en: direct employer-sponsored pension insurance
+    category: employment
+  Versetzungsantrag:
+    en: reassignment / transfer request
+    category: employment
+  Bildungsurlaub:
+    en: paid statutory educational leave
+    category: employment
+  Schwerbehindertenvertretung:
+    en: disabled employees' representative body
+    category: employment
+  Interessenausgleich:
+    en: reconciliation of interests (operational restructuring)
+    category: employment
+  Sozialplan:
+    en: redundancy social compensation plan
+    category: employment
+  Massenentlassungsanzeige:
+    en: collective redundancy agency filing (§ 17 KSchG)
+    category: employment
+  Transfergesellschaft:
+    en: outplacement transition company
+    category: employment
+  Altersteilzeit:
+    en: progressive pre-retirement part-time work
+    category: employment
+  Vorruhestand:
+    en: early retirement
+    category: employment
+  Regelsatz:
+    en: standard benefit rate
+    category: social
+  Mehrbedarf:
+    en: additional statutory need supplement
+    category: social
+  Erstausstattung:
+    en: initial household/maternity furnishing grant
+    category: social
+  Bildung und Teilhabe:
+    en: education and social participation package for children (BuT)
+    category: social
+  Warmwasserkosten:
+    en: decentralized hot-water allowance
+    category: social
+  Angemessenheitsgrenze:
+    en: local rent/housing reasonableness ceiling
+    category: social
+  Kostensenkungsaufforderung:
+    en: Jobcenter notice to reduce housing costs within 6 months
+    category: social
+  Vermögensprüfung:
+    en: asset means-test assessment
+    category: social
+  Schonvermögen:
+    en: protected exempt assets / savings allowance
+    category: social
+  Freibetrag Erwerbstätige:
+    en: earned-income exemption threshold on benefits
+    category: social
+  Zuflussprinzip:
+    en: cash-receipt month accounting principle
+    category: social
+  Darlehensweise Gewährung:
+    en: benefit granted strictly as a repayable loan
+    category: social
+  Rückforderung:
+    en: repayment clawback demand
+    category: social
+  Heizkostenbeihilfe:
+    en: heating-cost supplementary grant
+    category: social
+  Kautionsdarlehen:
+    en: Jobcenter interest-free rental-deposit loan
+    category: social
+  Umzugsgenehmigung:
+    en: prior Jobcenter approval for relocation costs
+    category: social
+  Eingliederungszuschuss:
+    en: employer wage-integration subsidy
+    category: social
+  Existenzgründungszuschuss:
+    en: self-employment startup grant
+    category: social
+  Umschulung:
+    en: funded vocational retraining
+    category: social
+  Bildungsgutschein:
+    en: state-funded training voucher
+    category: social
+  Aktivierungsgutschein:
+    en: job-coaching voucher (AVGS)
+    category: social
+  Krankenhaustagegeld:
+    en: daily hospital confinement insurance allowance
+    category: insurance
+  Pflegetagegeld:
+    en: private daily care allowance
+    category: insurance
+  Beitragsfreistellung:
+    en: converting policy to paid-up / premium-free status
+    category: insurance
+  Rückkaufswert:
+    en: life insurance policy surrender value
+    category: insurance
+  Überschussbeteiligung:
+    en: policyholder profit-sharing bonus
+    category: insurance
+  Garantiezins:
+    en: guaranteed actuarial interest rate
+    category: insurance
+  Beitragsrückerstattung:
+    en: no-claims annual premium rebate
+    category: insurance
+  Wartezeit Versicherung:
+    en: initial policy waiting period
+    category: insurance
+  Vorvertragliche Anzeigepflicht:
+    en: pre-contractual health/risk disclosure duty (§ 19 VVG)
+    category: insurance
+  Obliegenheit:
+    en: insured's contractual duty after loss/claim
+    category: insurance
+  Leistungsausschluss:
+    en: policy coverage exclusion
+    category: insurance
+  Unterversicherung:
+    en: under-insurance proportional payout reduction
+    category: insurance
+  Neuwertentschädigung:
+    en: replacement-as-new payout
+    category: insurance
+  Zeitwertentschädigung:
+    en: depreciated actual cash value payout
+    category: insurance
+  Kfz-Schutzbrief:
+    en: motor roadside breakdown cover endorsement
+    category: insurance
+  Insassenunfallversicherung:
+    en: vehicle passenger accident cover
+    category: insurance
+  Auslandskrankenversicherung:
+    en: foreign travel health insurance
+    category: insurance
+  Reiserücktrittsversicherung:
+    en: trip cancellation insurance
+    category: insurance
+  Gepäckversicherung:
+    en: baggage insurance
+    category: insurance
+  Tierhalterhaftpflicht:
+    en: dog/horse owner liability insurance
+    category: insurance
+  Glasversicherung:
+    en: architectural/window glass insurance
+    category: insurance
+  Elementarschadenversicherung:
+    en: natural disaster / flood insurance endorsement
+    category: insurance
+  Wohngebäude:
+    en: residential building
+    category: insurance
+  Versicherungsnehmer:
+    en: policyholder
+    category: insurance
+  Versicherungsvertreter:
+    en: tied insurance agent
+    category: insurance
+  Versicherungsmakler:
+    en: independent insurance broker
+    category: insurance
+  Versicherungsvermittlerregister:
+    en: statutory insurance intermediary register
+    category: insurance
+  BaFin:
+    en: Federal Financial Supervisory Authority (BaFin)
+    category: banking
+  Ombudsmann:
+    en: independent industry ombudsman
+    category: legal
+  Streitschlichtung:
+    en: out-of-court dispute resolution
+    category: legal
+  Einlagensicherungsfonds:
+    en: private banking deposit protection fund
+    category: banking
+  Verwahrentgelt:
+    en: negative-interest deposit custody fee
+    category: banking
+  Wertpapierabrechnung:
+    en: securities trade execution statement
+    category: banking
+  Depotauszug:
+    en: custody securities portfolio statement
+    category: banking
+  Dividendenabrechnung:
+    en: dividend payout & tax statement
+    category: banking
+  Verlustverrechnungstopf:
+    en: capital-loss tax offset bucket
+    category: banking
+  Abgeltungsteuer:
+    en: 25% flat withholding tax on investment income
+    category: banking
+  Quellensteuer:
+    en: foreign withholding tax
+    category: banking
+  Steuerbescheinigung Bank:
+    en: annual investment tax certificate
+    category: banking
+  Vorabpauschale:
+    en: annual fund tax lump-sum prepayment
+    category: banking
+  Grundgebühr:
+    en: fixed monthly base charge
+    category: telecom
+  Mindestvertragslaufzeit:
+    en: minimum initial contract term (typically 24 months)
+    category: telecom
+  Kündigungsfrist Telekom:
+    en: 1-month statutory post-initial notice period (TKG)
+    category: telecom
+  Anschlussgebühr:
+    en: one-off connection activation fee
+    category: telecom
+  Routermiete:
+    en: monthly router hardware rental fee
+    category: telecom
+  Sperrgebühr:
+    en: reconnection / line-barring fee
+    category: telecom
+  Prepaid-Guthaben:
+    en: prepaid SIM credit balance
+    category: telecom
+  Guthabenverfall:
+    en: credit expiration notice
+    category: telecom
+  Roaming-Gebühren:
+    en: international mobile roaming charges
+    category: telecom
+  Datenautomatik:
+    en: automatic paid mobile data top-up feature
+    category: telecom
+  Glasfaseranschluss:
+    en: fiber-optic broadband connection
+    category: telecom
+  Störungsmeldung:
+    en: technical line fault report
+    category: telecom
+  Minderungsrecht TKG:
+    en: statutory telecom fee reduction for severe speed shortfall
+    category: telecom
+  Umzugsmitteilung:
+    en: address-move service transfer notice
+    category: telecom
+  Sonderkündigung Umzug:
+    en: 3-month special cancellation if service unavailable at new address
+    category: telecom
+  Verbraucherpreisindex:
+    en: Federal Consumer Price Index (VPI)
+    category: economics
+  Statistisches Bundesamt:
+    en: Federal Statistical Office (Destatis)
+    category: admin
+  Datenschutzbeauftragter:
+    en: Data Protection Officer
+    category: admin
+  Landesdatenschutzbeauftragter:
+    en: State Data Protection Commissioner
+    category: admin
+  Zensus:
+    en: statutory national census
+    category: admin
+  Befragung:
+    en: official statistical survey
+    category: admin
+  Auskunftsersuchen:
+    en: formal information request
+    category: admin
+  Ordnungswidrigkeitsverfahren:
+    en: administrative offence proceeding
+    category: legal
+  Verwarnungsverfahren:
+    en: minor warning fine procedure
+    category: legal
+  Bußgeldkatalogverordnung:
+    en: Traffic Fine Catalogue Ordinance (BKatV)
+    category: traffic
+  Geschwindigkeitsmessung:
+    en: speed enforcement measurement
+    category: traffic
+  Lichtschrankenmessung:
+    en: light-barrier speed trap
+    category: traffic
+  Lasermessung:
+    en: laser speed measurement
+    category: traffic
+  Nachfahrmessung:
+    en: following-vehicle speed measurement
+    category: traffic
+  Videomessung:
+    en: video-assisted distance/speed measurement
+    category: traffic
+  Fahrstreifen:
+    en: traffic lane
+    category: traffic
+  Gegenverkehr:
+    en: oncoming traffic
+    category: traffic
+  Überholen:
+    en: overtaking maneuver
+    category: traffic
+  Vorfahrt:
+    en: right of way
+    category: traffic
+  Vorfahrtsverstoß:
+    en: failure to yield right of way
+    category: traffic
+  Unfallbeteiligter:
+    en: person involved in a traffic collision
+    category: traffic
+  Unfallaufnahme:
+    en: police accident report
+    category: traffic
+  Verwarnung ohne Verwarnungsgeld:
+    en: verbal/written caution without fine
+    category: traffic
+  Tatbestandsnummer:
+    en: standard federal traffic offence code (TBNR)
+    category: traffic
+  Bundeseinheitlicher Tatbestandskatalog:
+    en: Federal Uniform Traffic Offence Catalogue
+    category: traffic
+  Aufenthaltskarte:
+    en: residence card for EU family members
+    category: immigration
+  Daueraufenthaltskarte:
+    en: permanent residence card for EU family
+    category: immigration
+  Freizügigkeitsbescheinigung:
+    en: EU freedom-of-movement status record
+    category: immigration
+  Blaue Karte:
+    en: EU Blue Card high-skilled permit
+    category: immigration
+  Vorabzustimmung:
+    en: pre-approval by Federal Employment Agency / immigration office
+    category: immigration
+  Beschäftigungserlaubnis:
+    en: work authorization permit
+    category: immigration
+  Ausbildungsduldung:
+    en: vocational-training toleration permit (§ 60c AufenthG)
+    category: immigration
+  Beschäftigungsduldung:
+    en: employment toleration permit (§ 60d AufenthG)
+    category: immigration
+  Chancen-Aufenthaltsrecht:
+    en: 18-month pathway-to-residence permit (§ 104c AufenthG)
+    category: immigration
+  Reiseausweis für Ausländer:
+    en: alien's travel document
+    category: immigration
+  Reiseausweis für Flüchtlinge:
+    en: 1951 Convention Refugee Travel Document (blue passport)
+    category: immigration
+  Wohnsitzauflage:
+    en: statutory municipal residence condition (§ 12a AufenthG)
+    category: immigration
+  Streichung der Wohnsitzauflage:
+    en: lifting of municipal residence restriction
+    category: immigration
+  Verlängerungsantrag:
+    en: permit extension application
+    category: immigration
+  Überbrückungsbestätigung:
+    en: interim bridge confirmation before eAT pickup
+    category: immigration
+  Elektronischer Identitätsnachweis:
+    en: eID online authentication function
+    category: immigration
+  Sperrkennwort:
+    en: eID card blocking password
+    category: immigration
+  PUK-Nummer:
+    en: eID card unblock code (PUK)
+    category: immigration
+  Geheimnummer:
+    en: personal PIN code
+    category: immigration
+  Meldepflicht:
+    en: statutory address registration obligation (within 14 days)
+    category: immigration
+  Meldefrist:
+    en: statutory registration window
+    category: immigration
+  Ummeldung:
+    en: change of address registration within city
+    category: immigration
+  Wohnsitzwechsel:
+    en: change of legal residence
+    category: immigration
+  Nebenwohnsitz:
+    en: secondary residence
+    category: immigration
+  Erstwohnsitz:
+    en: primary residence
+    category: immigration
+  Zweitwohnsitzbescheid:
+    en: second-home tax decision
+    category: immigration
+  Kirchenaustritt:
+    en: official withdrawal from registered church tax membership
+    category: admin
+  Kirchenaustrittsbescheinigung:
+    en: certificate of church withdrawal
+    category: admin
+  Gewerbesteuerbescheid:
+    en: municipal trade tax assessment
+    category: tax
+  Gewerbesteuermessbescheid:
+    en: trade tax base assessment
+    category: tax
+  Umsatzsteuerbescheid:
+    en: annual VAT assessment
+    category: tax
+  Lohnsteuerermäßigung:
+    en: wage-tax allowance reduction
+    category: tax
+  Steuervorauszahlungen:
+    en: quarterly tax prepayments
+    category: tax
+  Steuerbescheid Erläuterungen:
+    en: tax office assessment explanatory notes
+    category: tax
+  Abweichung von der Steuererklärung:
+    en: deviation from submitted tax return figures
+    category: tax
+  Nicht anerkannte Aufwendungen:
+    en: disallowed deductible expenses
+    category: tax
+  Nachzahlungstermin:
+    en: back-tax payment due date
+    category: tax
+  Erstattungsbetrag Steuer:
+    en: tax refund payout amount
+    category: tax
+  Verrechnungsscheck:
+    en: crossed account-payee cheque
+    category: tax
+  Bankverbindung ändern:
+    en: update registered bank account
+    category: tax
+  Vollstreckungsschuldner:
+    en: enforcement debtor
+    category: tax
+  Vollstreckungsgläubiger:
+    en: enforcing creditor authority
+    category: tax
+  Rückstandsaufstellung:
+    en: itemized statement of tax arrears
+    category: tax
+  Zahlungsabwicklung:
+    en: payment settlement handling
+    category: tax
+  Skontofrist:
+    en: early payment discount period
+    category: contracts
+  Nettopreis:
+    en: net price excluding VAT
+    category: contracts
+  Bruttopreis:
+    en: gross price including VAT
+    category: contracts
+  Umsatzsteuerausweis:
+    en: VAT breakdown line item
+    category: contracts
+  Kleinbetragsrechnung:
+    en: simplified small-amount invoice (<= 250 EUR)
+    category: contracts
+  Steuerschuldnerschaft des Leistungsempfängers:
+    en: reverse-charge VAT mechanism (§ 13b UStG)
+    category: contracts
+  Dauerrechnung:
+    en: recurring standing invoice for rent/services
+    category: contracts
+  Stornorechnung:
+    en: invoice cancellation / credit reversal document
+    category: contracts
+  Korrekturrechnung:
+    en: corrected invoice
+    category: contracts
+  Abschlagsrechnung:
+    en: progress / interim installment invoice
+    category: contracts
+  Schlussrechnung Werkvertrag:
+    en: final contractor settlement invoice
+    category: contracts
+  Zahlungserinnerung zweite Mahnung:
+    en: second overdue payment notice
+    category: contracts
+  Übergabe an Rechtsanwalt:
+    en: escalation to external legal counsel
+    category: contracts
+  Übergabe an Inkasso:
+    en: handover to debt collection agency
+    category: contracts
+  Mahnsperre:
+    en: temporary dunning hold placed on account
+    category: contracts
+  Widerspruch gegen Mahnung:
+    en: written dispute of overdue reminder
+    category: contracts
+  Zahlungsplan:
+    en: agreed installment schedule
+    category: contracts
+  Stundungsvereinbarung:
+    en: formal payment deferral agreement
+    category: contracts
+  Vergleichsangebot:
+    en: settlement offer (reduced lump sum)
+    category: contracts
+  Schuldenbereinigungsplan:
+    en: consumer insolvency debt settlement plan
+    category: contracts
+  Pfändungstabelle:
+    en: statutory garnishment exemption table (§ 850c ZPO)
+    category: legal
+  Existenzminimum:
+    en: protected basic subsistence level
+    category: legal
+  Sozialhilfeträger:
+    en: social assistance authority
+    category: social
+  Wohngeldtabelle:
+    en: statutory housing allowance calculation table
+    category: social
+  Mietstufe:
+    en: municipal rent-level category for housing benefit
+    category: social
+  Kinderfreibetrag:
+    en: child tax allowance
+    category: tax
+  Entlastungsbetrag für Alleinerziehende:
+    en: single-parent tax relief (Tax Class II)
+    category: tax
+  Haushaltszugehörigkeit:
+    en: child household residency condition
+    category: tax
+  Schulbescheinigung:
+    en: school attendance certificate
+    category: education
+  Studienplatzbescheid:
+    en: university admission letter
+    category: education
+  Zulassungsbescheid:
+    en: formal admission offer decision
+    category: education
+  Ablehnungsbescheid:
+    en: formal rejection notice
+    category: admin
+  Wartelistebescheid:
+    en: waiting-list status notice
+    category: education
+  Widerspruchsbelehrung:
+    en: instructions for lodging an administrative objection
+    category: admin
+  Klagefrist:
+    en: statutory court filing deadline (1 month)
+    category: admin
+  Bestandskraft:
+    en: administrative finality (after 1-month objection expiry)
+    category: admin
+  Sozialversicherungspflicht:
+    en: mandatory social insurance coverage
+    category: employment
+  Rentenversicherungspflicht:
+    en: mandatory pension contribution status
+    category: employment
+  Krankenversicherungspflicht:
+    en: universal mandatory health coverage in Germany
+    category: insurance
+  Basistarif:
+    en: regulated statutory-equivalent private health base tariff
+    category: insurance
+  Notlagentarif:
+    en: private health emergency arrears tariff
+    category: insurance
+  Tarifwechselrecht:
+    en: statutory right to switch to cheaper internal insurance tariff (§ 204 VVG)
+    category: insurance
+  Altersrückstellungen:
+    en: accrued aging reserves in private health insurance
+    category: insurance
+  Risikozuschlag:
+    en: health risk premium surcharge
+    category: insurance
+  Gesundheitsprüfung:
+    en: medical underwriting review
+    category: insurance
+  Anwartschaftsversicherung:
+    en: option/suspension health policy retaining entry age/health
+    category: insurance
+  Sterbegeldversicherung:
+    en: funeral expense insurance
+    category: insurance
+  Risikolebensversicherung:
+    en: term life insurance
+    category: insurance
+  Kapitallebensversicherung:
+    en: endowment life insurance
+    category: insurance
+  Direktzusage:
+    en: direct employer pension promise
+    category: employment
+  Pensionskasse:
+    en: occupational pension fund
+    category: employment
+  Riester-Rente:
+    en: state-subsidized Riester private pension
+    category: tax
+  Rürup-Rente:
+    en: basis pension contract for self-employed
+    category: tax
+  Zulagenstelle:
+    en: Central Pension Subsidy Agency (ZfA)
+    category: tax
+  Dauerzulagenantrag:
+    en: standing pension allowance application
+    category: tax
+  Steuervorauszahlungsplan:
+    en: annual tax prepayment schedule
+    category: tax
+  Einkommensteuervorauszahlung:
+    en: quarterly income tax prepayment
+    category: tax
+  Solidaritätszuschlagbescheid:
+    en: solidarity surcharge assessment notice
+    category: tax
+  Freistellungsbescheid:
+    en: charitable/tax exemption decision
+    category: tax
+  Gemeinnützigkeit:
+    en: recognized non-profit charitable status
+    category: tax
+  Unbedenklichkeitsbescheinigung:
+    en: official tax/social compliance clearance certificate
+    category: admin
+  Steuerliche Unbedenklichkeitsbescheinigung:
+    en: tax clearance certificate
+    category: tax
+  Gewerbezentralregister:
+    en: Central Trade Register
+    category: admin
+  Handelsregister:
+    en: Commercial Register
+    category: admin
+  Registergericht:
+    en: Commercial Registration Court
+    category: admin
+  Vereinsregister:
+    en: Register of Associations
+    category: admin
+  Satzung:
+    en: articles of association / bylaws
+    category: admin
+  Gesellschafterbeschluss:
+    en: shareholders' resolution
+    category: contracts
+  Prokura:
+    en: statutory commercial power of attorney
+    category: contracts
+  Geschäftsführer:
+    en: managing director
+    category: contracts
+  Vorstand:
+    en: executive management board
+    category: contracts
+  Aufsichtsrat:
+    en: supervisory board
+    category: contracts
+  Insolvenzantrag:
+    en: insolvency petition
+    category: legal
+  Gläubigerversammlung:
+    en: creditors' meeting
+    category: legal
+  Forderungsanmeldung:
+    en: filing a creditor claim in insolvency
+    category: legal
+  Insolvenztabelle:
+    en: insolvency register of verified claims
+    category: legal
+  Wohlverhaltensphase:
+    en: 3-year good-conduct phase before debt discharge
+    category: legal
+  Versagung der Restschuldbefreiung:
+    en: denial of residual debt discharge
+    category: legal
+  Abtretungsfrist:
+    en: income-assignment period in consumer insolvency
+    category: legal
+  Verbraucherinsolvenz:
+    en: consumer personal bankruptcy
+    category: legal
+  Regelinsolvenz:
+    en: business / standard insolvency
+    category: legal
+  Zwangsversteigerung:
+    en: court-ordered compulsory property auction
+    category: legal
+  Zwangsverwaltung:
+    en: court-ordered property receivership
+    category: legal
+  Arrestbeschluss:
+    en: pre-judgment asset freeze order
+    category: legal
+  Einstweilige Verfügung:
+    en: preliminary court injunction
+    category: legal
+  Schutzschrift:
+    en: protective brief filed against anticipated injunction
+    category: legal
+  Streitverkündung:
+    en: third-party litigation notice
+    category: legal
+  Zeugenladung:
+    en: witness subpoena / court summons
+    category: legal
+  Zeugenentschädigung:
+    en: witness travel & lost-earnings reimbursement (JVEG)
+    category: legal
+  Vereidigung:
+    en: swearing-in under oath
+    category: legal
+  Aussagepflicht:
+    en: statutory witness duty to testify
+    category: legal
+  Beweisaufnahme:
+    en: evidentiary hearing / taking of evidence
+    category: legal
+  Beweisbeschluss:
+    en: court evidentiary order
+    category: legal
+  Schriftsatzfrist:
+    en: court deadline for written legal briefs
+    category: legal
+  Replik:
+    en: claimant's reply brief
+    category: legal
+  Duplik:
+    en: defendant's rejoinder brief
+    category: legal
+  Klageschrift:
+    en: statement of claim
+    category: legal
+  Klageerwiderung:
+    en: statement of defence
+    category: legal
+  Streitwertbeschluss:
+    en: order fixing amount in dispute
+    category: legal
+  Vergleichsvorschlag:
+    en: judicial settlement proposal
+    category: legal
+  Prozessvergleich:
+    en: recorded judicial settlement
+    category: legal
+  Sofortiges Anerkenntnis:
+    en: immediate admission saving litigation costs (§ 93 ZPO)
+    category: legal
+  Versäumnisentscheidung:
+    en: default decision
+    category: legal
+  Einspruchsfrist Versäumnisurteil:
+    en: two-week period to contest default judgment
+    category: legal
+  Zwangsgeldbeschluss:
+    en: court coercive penalty order
+    category: legal
+  Ordnungsmittel:
+    en: judicial sanctions (fine/detention for breaching injunction)
+    category: legal
+  Haftungsbeschränkung:
+    en: limitation of legal liability
+    category: legal
+  Verjährungseinrede:
+    en: plea of statute-of-limitations expiry
+    category: legal
+  Verjährungsfrist:
+    en: statutory limitation period (regular 3 years end-of-year)
+    category: legal
+  Titelübernahme:
+    en: transfer of enforceable judgment title
+    category: legal
+  Vollstreckungsabwehrklage:
+    en: action opposing execution after new payment/settlement
+    category: legal
+  Abzahlungsvergleich:
+    en: installment settlement agreement
+    category: legal
+  Stundungszinsen:
+    en: statutory deferral interest (AO § 234)
+    category: tax
+  Hinterziehungszinsen:
+    en: tax evasion interest (AO § 235)
+    category: tax
+  Aussetzungszinsen:
+    en: interest during stayed tax enforcement (AO § 237)
+    category: tax
+  Erstattungsanspruch:
+    en: statutory refund entitlement
+    category: tax
+  Kontenabruf:
+    en: automated tax/welfare bank account existence lookup (§ 93 AO)
+    category: tax
+  Steuerschuldner:
+    en: liable taxpayer debtor
+    category: tax
+  Duldungsbescheid:
+    en: notice requiring acceptance of enforcement
+    category: tax
+  Pfändungsverfügung:
+    en: tax authority administrative seizure order
+    category: tax
+  Einziehungsverfügung:
+    en: tax authority third-party collection order
+    category: tax
+  Lohnsteuerjahresausgleich:
+    en: annual employer wage-tax reconciliation
+    category: tax
+  Faktorverfahren:
+    en: spousal IV-Faktor wage-tax splitting method
+    category: tax
+  Steuerklassenwechsel:
+    en: tax bracket change application
+    category: tax
+  Ehegattensplitting:
+    en: marital income-splitting tax regime
+    category: tax
+  Unterhaltsleistungen:
+    en: deductible maintenance payments
+    category: tax
+  Versorgungsfreibetrag:
+    en: pension tax-free allowance
+    category: tax
+  Altersentlastungsbetrag:
+    en: old-age tax relief deduction
+    category: tax
+  Krankheitskosten:
+    en: deductible medical expenses
+    category: tax
+  Pflegepauschbetrag:
+    en: home caregiver flat tax allowance
+    category: tax
+  Behinderten-Pauschbetrag:
+    en: disability flat tax deduction
+    category: tax
+  Steuerberatungskosten:
+    en: tax-advisor fee deduction
+    category: tax
+  Gewerbesteuerzerlegung:
+    en: inter-municipal trade-tax apportionment
+    category: tax
+  Dauerfristverlängerung:
+    en: permanent 1-month VAT filing extension
+    category: tax
+  Sondervorauszahlung:
+    en: annual VAT 1/11 advance prepayment
+    category: tax
+  Zusammenfassende Meldung:
+    en: EU EC Sales List VAT filing (ZM)
+    category: tax
+  Differenzbesteuerung:
+    en: margin-scheme VAT (§ 25a UStG)
+    category: tax
+  Steuerfreie Ausfuhrlieferung:
+    en: VAT-exempt export supply
+    category: tax
+  Erwerbsschwellenprüfung:
+    en: EU intra-community acquisition threshold audit
+    category: tax
+  Einfuhrabgabenbescheid:
+    en: import duty assessment decision
+    category: customs
+  Zollabfertigungsgebühr:
+    en: carrier customs brokerage fee
+    category: customs
+  Postabfertigung:
+    en: postal customs processing
+    category: customs
+  Rücksendung an Absender:
+    en: return to foreign sender
+    category: customs
+  Vernichtungsantrag:
+    en: request to destroy refused customs goods
+    category: customs
+  Einfuhrverbot:
+    en: import prohibition / restricted goods notice
+    category: customs
+  Artenschutz:
+    en: CITES protected species customs hold
+    category: customs
+  Produktsicherheit:
+    en: CE product-safety compliance customs hold
+    category: customs
+  Markenpiraterie:
+    en: suspected trademark counterfeit seizure notice
+    category: customs
+  Zollamtliche Überwachung:
+    en: goods held under customs supervision
+    category: customs
+  Anmeldepflicht:
+    en: statutory customs or municipal registration duty
+    category: admin
+  Wohnsitzanmeldung:
+    en: mandatory residential registration
+    category: immigration
+  Führungszeugnis Belegart O:
+    en: official-purpose police certificate sent directly to authority
+    category: admin
+  Führungszeugnis Belegart N:
+    en: personal police certificate sent to home address
+    category: admin
+  Apostilleantrag:
+    en: request for Hague Apostille certification
+    category: admin
+  Legalisation:
+    en: consular embassy document legalization
+    category: admin
+  Amtliche Beglaubigung:
+    en: official municipal certification of copies
+    category: admin
+  Notarielle Beurkundung:
+    en: notarial deed execution
+    category: legal
+  Grundbucheintragung:
+    en: land register title recording
+    category: legal
+  Auflassungsvormerkung:
+    en: priority notice of conveyance in land register
+    category: legal
+  Vorkaufsrecht:
+    en: statutory right of pre-emption
+    category: legal
+  Wegerecht:
+    en: easement / right of way
+    category: housing
+  Nießbrauch:
+    en: usufruct lifelong property use right
+    category: legal
+  Wohnrecht:
+    en: lifelong residential right of occupancy
+    category: housing
+  Pachtvertrag:
+    en: commercial/agricultural lease agreement
+    category: contracts
+  Untervermietungserlaubnis:
+    en: landlord sublet authorization
+    category: housing
+  Abnahmeprotokoll:
+    en: formal completion / handover acceptance record
+    category: housing
+  Mängelbeseitigungsfrist:
+    en: deadline to remedy reported defect
+    category: housing
+  Ersatzvornahme:
+    en: self-remedy and cost recovery after missed repair deadline
+    category: housing
+  Zurückbehaltungsrecht:
+    en: right to withhold partial payment pending cure
+    category: housing
+  Aufrechnungsverbot:
+    en: contractual bar on set-off
+    category: contracts
+  Schönheitsreparaturklausel:
+    en: cosmetic redecoration contract clause
+    category: housing
+  Endrenovierung:
+    en: end-of-tenancy redecoration clause
+    category: housing
+  Kleinreparaturklausel:
+    en: minor-repair tenant cost limit clause
+    category: housing
+  Gartenpflege:
+    en: garden maintenance obligation
+    category: housing
+  Haustierhaltung:
+    en: keeping pets in rented apartment
+    category: housing
+  Gewerbliche Nutzung:
+    en: commercial use of residential unit
+    category: housing
+  Lärmbelästigung:
+    en: noise disturbance complaint
+    category: housing
+  Abmahnung Mietvertrag:
+    en: landlord formal lease-breach warning
+    category: housing
+  Fristlose Wohnungskündigung:
+    en: summary eviction notice for serious breach/arrears
+    category: housing
+  Schonfristzahlung:
+    en: statutory rent-arrears cure payment within 2 months of eviction claim (§ 569
+      BGB)
+    category: housing
+  Zwangsräumung:
+    en: bailiff-executed eviction
+    category: housing
+  Berliner Räumung:
+    en: possession-only landlord eviction procedure
+    category: housing
+  Vermieterpfandrecht:
+    en: landlord statutory lien on tenant furnishings
+    category: housing
+  Kautionsrückzahlung:
+    en: repayment of rental security deposit
+    category: housing
+  Abrechnungsfrist Nebenkosten:
+    en: 12-month statutory deadline for landlord utility statement (§ 556 BGB)
+    category: housing
+  Ausschlussfrist Nebenkosten:
+    en: post-12-month landlord claim bar on late utility statements
+    category: housing
+  Einwendungsfrist:
+    en: 12-month tenant objection window against utility bill
+    category: housing
+  Leerstandsverteilung:
+    en: vacancy share allocation rule
+    category: housing
+  Warmwasserzähler:
+    en: hot water consumption meter
+    category: housing
+  Kaltwasserzähler:
+    en: cold water consumption meter
+    category: housing
+  Heizkostenverteiler:
+    en: radiator heat cost allocator
+    category: housing
+  Wärmemengenzähler:
+    en: thermal energy meter
+    category: housing
+  Brennstoffkosten:
+    en: heating fuel procurement costs
+    category: housing
+  Schornsteinreinigung:
+    en: chimney sweeping fee
+    category: housing
+  Niederschlagswasser:
+    en: stormwater / rainwater drainage fee
+    category: housing
+  Gebäudehaftpflicht:
+    en: property owner liability insurance
+    category: housing
+  Sach- und Haftpflichtversicherung:
+    en: property and liability insurance
+    category: housing
+  Hauswart:
+    en: building superintendent
+    category: housing
+  Treppenhausbeleuchtung:
+    en: common-hallway lighting electricity cost
+    category: housing
+  Kabelanschluss:
+    en: building cable TV connection (non-pass-through since July 2024)
+    category: housing
+  Glasfaserbereitstellungsentgelt:
+    en: fiber infrastructure provision levy
+    category: housing
+  Winterstrom:
+    en: winter-rate electricity tariff
+    category: utilities
+  Heizstrom:
+    en: storage-heating / heat-pump electricity tariff
+    category: utilities
+  Nachtspeicherheizung:
+    en: night-storage heating
+    category: utilities
+  Zweitarifzähler:
+    en: dual-rate day/night electricity meter
+    category: utilities
+  Einspeisevergütung:
+    en: solar PV grid feed-in tariff payout
+    category: utilities
+  Photovoltaik:
+    en: rooftop solar photovoltaic system
+    category: utilities
+  Steckerfertiges Solargerät:
+    en: balcony plug-in solar kit (Balkonkraftwerk)
+    category: utilities
+  Messstellenbetrieb:
+    en: metering point operation service
+    category: utilities
+  Intelligentes Messsystem:
+    en: smart electricity meter system (iMSys)
+    category: utilities
+  Moderne Messeinrichtung:
+    en: digital electricity meter
+    category: utilities
+  Lieferantenwechsel:
+    en: energy supplier switch notification
+    category: utilities
+  Kündigungsbestätigung Strom:
+    en: electricity contract cancellation confirmation
+    category: utilities
+  Preisgarantie:
+    en: fixed-price energy tariff guarantee period
+    category: utilities
+  Strompreisbremse:
+    en: statutory electricity price cap adjustment
+    category: utilities
+  Gaspreisbremse:
+    en: statutory gas price cap adjustment
+    category: utilities
+  Mehrverbrauch:
+    en: higher-than-estimated utility usage
+    category: utilities
+  Minderverbrauch:
+    en: lower-than-estimated utility usage
+    category: utilities
+  Verbrauchsprognose:
+    en: projected annual consumption estimate
+    category: utilities
+  Abschlagserhöhung:
+    en: monthly utility installment increase
+    category: utilities
+  Abschlagssenkung:
+    en: monthly utility installment reduction
+    category: utilities
+  Sperrbeauftragter:
+    en: utility disconnection field agent
+    category: utilities
+  Entsperrungskosten:
+    en: meter reconnection fee
+    category: utilities
+  Abwendungsvereinbarung:
+    en: mandatory hardship installment plan avoiding utility shutoff
+    category: utilities

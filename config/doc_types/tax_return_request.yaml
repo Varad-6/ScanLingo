@@ -1,0 +1,31 @@
+id: tax_return_request
+label: Tax return filing request (Erinnerung Steuererklärung)
+match:
+  any:
+  - term: Erinnerung an die Abgabe
+    w: 4.5
+  - term: Steuererklärung abzugeben
+    w: 4.5
+  - term: Abgabe der Steuererklärung
+    w: 4.5
+  - term: Verspätungszuschlag
+    w: 3.5
+  - term: Zwangsgeld
+    w: 3.5
+  none:
+  - term: Säumniszuschlag
+    w: -2.0
+required_fields:
+- sender
+- steuernummer
+- compliance_deadline
+validators: []
+risk_triggers:
+- additional_fees
+- enforcement
+action_template: verify_and_respond_hearing
+consult_hint: tax_advisor_or_consumer_centre
+guidance: The tax office requests an overdue tax return; submit electronically via
+  ELSTER or file a timely extension request.
+llm_focus: Identify tax year, filing deadline, and threatened late-filing surcharge/coercive
+  fine.

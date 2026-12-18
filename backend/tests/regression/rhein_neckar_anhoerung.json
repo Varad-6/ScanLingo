@@ -1,0 +1,39 @@
+{
+  "doc_type": "fine_hearing",
+  "sender": "Rhein-Neckar-Kreis",
+  "office": "Rechtsamt 30.02.01 Verkehrs-O.wi.",
+  "recipient": "Balaram Prasad Pattanaik",
+  "aktenzeichen": "505.66.071138.9",
+  "letter_date_iso": "2026-03-23",
+  "offence_date_iso": "2026-03-14",
+  "offence_time": "19:08",
+  "offence_location": "69190 Walldorf, L723 vor Kreuzung L598/B291 FR A5",
+  "vehicle_plate": "HD-RP 1423",
+  "speed_limit_kmh": 70,
+  "speed_measured_kmh": 89,
+  "speed_over_kmh": 19,
+  "evidence": "Foto, TraffiStar S350",
+  "witness": "Ostrowski, Wiesloch",
+  "contact_person": "Frau Ekici, Zi. 143",
+  "relative_deadline": "innerhalb einer Woche ab Zugang",
+  "portal_url": "https://owiportal.komm.one/OAWeb/08226000",
+  "portal_login": "505.66.071138.9",
+  "portal_pin_raw": "427186",
+  "ibans": [
+    {
+      "iban": "DE10672500200000048038",
+      "bic": "SOLADES1HDB"
+    }
+  ],
+  "department_code_not_date": "30.02.01",
+  "citations": [
+    "§ 41 Abs. 1 iVm Anlage 2",
+    "§ 49 StVO",
+    "§ 24 Abs. 1, 3 Nr. 5 StVG",
+    "11.3.3 BKat",
+    "§ 55 OWiG",
+    "§ 46 Abs. 1 OWiG",
+    "§ 163 b StPO",
+    "§ 111 OWiG"
+  ]
+}

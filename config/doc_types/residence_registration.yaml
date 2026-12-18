@@ -1,0 +1,25 @@
+id: residence_registration
+label: Address registration notice (Anmeldung / Meldebehörde)
+match:
+  any:
+  - term: Meldebehörde
+    w: 4.5
+  - term: Einwohnermeldeamt
+    w: 4.5
+  - term: Anmeldung einer Wohnung
+    w: 5.0
+  - term: Wohnungsgeberbestätigung
+    w: 4.5
+  - term: Bundesmeldegesetz
+    w: 4.0
+required_fields:
+- sender
+- recipient
+- effective_date
+validators: []
+risk_triggers: []
+action_template: review_informational_or_refund
+consult_hint: none
+guidance: Residence registration procedure under BMG; landlord confirmation and passport
+  are typically required.
+llm_focus: Highlight registration address, move-in date, and required documents.

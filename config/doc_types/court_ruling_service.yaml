@@ -1,0 +1,25 @@
+id: court_ruling_service
+label: Court ruling / formal service (Beschluss / Urteil / Zustellung)
+match:
+  any:
+  - term: Beschluss
+    w: 4.5
+  - term: Urteil
+    w: 4.5
+  - term: Postzustellungsurkunde
+    w: 5.0
+  - term: Rechtsmittelbelehrung
+    w: 4.5
+  - term: Sofortige Beschwerde
+    w: 4.5
+required_fields:
+- sender
+- aktenzeichen
+- objection_deadline
+validators: []
+risk_triggers: []
+action_template: dispute_or_verify_assessment
+consult_hint: tenants_association_or_lawyer
+guidance: Served court order or judgment; inspect the yellow envelope service date
+  as statutory appeal clocks start from delivery.
+llm_focus: Summarize ruling decision, cost order, and Rechtsmittel appeal deadline.

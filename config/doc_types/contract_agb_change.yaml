@@ -1,0 +1,24 @@
+id: contract_agb_change
+label: Contract / T&C amendment notice (AGB- / Vertragsänderung)
+match:
+  any:
+  - term: AGB-Änderung
+    w: 5.5
+  - term: Änderung unserer Allgemeinen Geschäftsbedingungen
+    w: 6.0
+  - term: Sonderkündigungsrecht
+    w: 5.0
+  - term: Preisanpassung
+    w: 4.5
+  - term: Zustimmungsfiktion
+    w: 4.5
+required_fields:
+- sender
+- effective_date
+validators: []
+risk_triggers: []
+action_template: check_utility_or_housing_notice
+consult_hint: consumer_centre
+guidance: Notice amending contract terms or tariffs; check whether active consent
+  is needed or a special termination window applies.
+llm_focus: Summarize price/term change, effective date, and special termination window.
